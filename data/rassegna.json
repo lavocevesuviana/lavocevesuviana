@@ -1,5 +1,225 @@
 [
  {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/kNqDu193VM753JWlQYWhv4ZgctyH5YGxMigpPu83.jpg",
+  "titolo": "Niente pioggia, ma una settimana di freddo e vento in Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/11/niente-pioggia-ma-una-settimana-di-freddo-e-vento-in-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 19:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2023/11/Alfa-Romeo-Tonale-Carabinieri.webp",
+  "titolo": "Boscotrecase, rapina in gelateria dopo il furto di un’auto: arrestato 28enne",
+  "link": "https://www.vesuvianonews.it/boscotrecase-rapina-gelateria-furto-auto-arrestato-28enne/",
+  "fonte": "Vesuviano News",
+  "data": "Sun, 29 Nov 2026 18:50:13 +0000",
+  "comuni": [
+   "Boscotrecase"
+  ],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/pS1ygh68FbgWdtxZW7fiLalZSPRtgZhc9ciI2YcY.jpg",
+  "titolo": "Concorso docenti, 37mila assunzioni",
+  "link": "https://www.ilfattovesuviano.it/2026/11/concorso-docenti-37mila-assunzioni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 18:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KX2V84S23PJVB4ARE2S0JR.jpg",
+  "titolo": "Omicidio a Venezia, ricercato tra il Nolano e il Vallo di Lauro",
+  "link": "https://www.ilfattovesuviano.it/2026/11/omicidio-a-venezia-ricercato-tra-il-nolano-e-il-vallo-di-lauro",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 17:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/11/juve-stabia-fine-corsa-per-de-giorgio-esonero-dopo-il-ko-di-carrara-nazc.jpg",
+  "titolo": "Juve Stabia, fine corsa per De Giorgio: esonero dopo il ko di Carrara",
+  "link": "https://www.cronachedellacampania.it/2026/11/juve-stabia-fine-corsa-giorgio-esonero-dopo-ko-carrara/",
+  "fonte": "Cronache della Campania",
+  "data": "Sun, 29 Nov 2026 17:28:16 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/11/sddefault-1.jpg",
+  "titolo": "Napoli Under 18, brilla il talento di Salvatore Piccolo: a soli 16 anni segna da tre partite consecutive",
+  "link": "https://www.vesuvianonews.it/salvatore-piccolo-napoli-under-18-gol/",
+  "fonte": "Vesuviano News",
+  "data": "Sun, 29 Nov 2026 17:20:49 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KBJVNV0PBZZY7WSR0MNGC5.jpg",
+  "titolo": "Ritrovato a Napoli scooter rubato 29 anni fa a Palermo",
+  "link": "https://www.ilfattovesuviano.it/2026/11/ritrovato-a-napoli-scooter-rubato-29-anni-fa-a-milano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 17:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/11/29/096f49cb2ae9af8a55aa7e755371441c.jpg",
+  "titolo": "A Venezia 'presepe urbano' dedicato a Pompei. Anche Banksy nell'opera di Petrucci",
+  "link": "https://www.ansa.it/campania/notizie/2026/11/29/a-venezia-presepe-urbano-dedicato-a-pompei.-anche-banksy-nellopera-di-petrucci_dcf5d232-e5f0-4149-a312-f9656c4e14d7.html",
+  "fonte": "ANSA Campania",
+  "data": "Sun, 29 Nov 2026 17:50:36 +0100",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2024/05/vigili_del_fuoco_notte_01.jpg",
+  "titolo": "Pomigliano. Paura nel traffico del sabato sera: auto a gas prende fuoco, scongiurato il peggio",
+  "link": "https://www.laprovinciaonline.info/pomigliano-paura-nel-traffico-del-sabato-sera-auto-a-gas-prende-fuoco-scongiurato-il-peggio/",
+  "fonte": "La Provincia Online",
+  "data": "Sun, 29 Nov 2026 16:49:05 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/11/Assunta-Di-Gennaro-in-Petrazzuolo-.jpg",
+  "titolo": "Lutto nel mondo del giornalismo napoletano: è scomparsa Assunta Di Gennaro, pilastro di “Napoli Magazine”",
+  "link": "https://www.laprovinciaonline.info/lutto-nel-mondo-del-giornalismo-napoletano-e-scomparsa-assunta-di-gennaro-pilastro-di-napoli-magazine/",
+  "fonte": "La Provincia Online",
+  "data": "Sun, 29 Nov 2026 16:13:46 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KSPB1FDGNHCWC51YA62ZSG.jpg",
+  "titolo": "Suor Palmarita è sola nel convento: i presepi per salvarlo",
+  "link": "https://www.ilfattovesuviano.it/2026/11/suor-palmarita-e-sola-nel-convento-i-presepi-per-salvarlo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 16:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KF2QPSJT8BNK65JH029P23.jpg",
+  "titolo": "Mamma strangola la figlia di 8 anni con una collana, rianimata dal papà",
+  "link": "https://www.ilfattovesuviano.it/2026/11/mamma-strangola-la-figlia-di-8-anni-con-una-collana-rianimata-dal-papa",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 15:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KWTXF9AHAWT27MKSSWYYW1.jpg",
+  "titolo": "Michelle stroncata dalla pizza: il dolore della mamma, il tutù e le amiche in lacrime",
+  "link": "https://www.ilfattovesuviano.it/2026/11/michelle-stroncata-dalla-pizza-il-dolore-della-mamma-il-tutu-e-le-amiche-in-lacrime",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 15:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/6a8f7717-ba6a-4817-8b5e-4dcc165599d4.jpeg",
+  "titolo": "Morte di Michelle, Pelliccia: “Ai suoi genitori l’abbraccio di tutta Casalnuovo”",
+  "link": "https://www.ilmediano.com/morte-di-michelle-pelliccia-ai-suoi-genitori-labbraccio-di-tutta-casalnuovo/",
+  "fonte": "Il Mediano",
+  "data": "Sun, 29 Nov 2026 14:42:42 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KD3013VBD35VKT4WXA5YEF.jpg",
+  "titolo": "Brucia carro funebre, i dipendenti scappano",
+  "link": "https://www.ilfattovesuviano.it/2026/11/brucia-carro-funebre-i-dipendenti-scappano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 14:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KAGDAYF0QJ3WD0MAQ22HC4.jpg",
+  "titolo": "Investito da scooter mentre getta la spazzatura, il \"pirata\" scappa",
+  "link": "https://www.ilfattovesuviano.it/2026/11/investito-da-scooter-mentre-getta-la-spazzatura-il-pirata-scappa",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 13:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/4F5DE2kCtVZJ8YywfUk4E06bLsj27dAfCOXLuNc3.jpg",
+  "titolo": "Accoltellato al fianco in strada",
+  "link": "https://www.ilfattovesuviano.it/2026/11/accoltellato-al-fianco-in-strada",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 13:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KC1TR4H806SN32Z9EXXW2H.jpg",
+  "titolo": "Sequestrati 129 Kobra nei Paesi Vesuviani",
+  "link": "https://www.ilfattovesuviano.it/2026/11/sequestrati-129-kobra-nei-paesi-vesuviani",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 12:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KE0BQ8ZAZ4GRGJA24TFG4B.jpg",
+  "titolo": "GTA VI è un videogioco, la criminalità dei Paesi Vesuviani purtroppo no",
+  "link": "https://www.ilfattovesuviano.it/2026/11/gta-vi-e-un-videogioco-la-criminalita-dei-paesi-vesuviani-purtroppo-no",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/11/Amalfi-screening-mammografici-gratuiti.jpeg",
+  "titolo": "«La prevenzione ti salva la vita»: ad Amalfi gli screening mammografici gratuiti per il tumore al seno",
+  "link": "https://www.laprovinciaonline.info/la-prevenzione-ti-salva-la-vita-ad-amalfi-gli-screening-mammografici-gratuiti-per-il-tumore-al-seno/",
+  "fonte": "La Provincia Online",
+  "data": "Sun, 29 Nov 2026 11:47:43 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fpetardi-kobra-ad-ercolano-gli-stessi-che-provocarono-la-morte-di-tre-persone-arrestati-padre-e-figlio%2F&action_name=Petardi%20Kobra%20ad%20Ercolano%2C%20gli%20stessi%20che%20provocarono%20la%20morte%20di%20tre%20persone%3A%20arrestati%20padre%20e%20figlio&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Petardi Kobra ad Ercolano, gli stessi che provocarono la morte di tre persone: arrestati padre e figlio",
+  "link": "https://internapoli.it/petardi-kobra-ad-ercolano-gli-stessi-che-provocarono-la-morte-di-tre-persone-arrestati-padre-e-figlio/",
+  "fonte": "Internapoli",
+  "data": "Sun, 29 Nov 2026 11:30:38 +0000",
+  "comuni": [
+   "Ercolano"
+  ],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/01M8KBDRR7X0YPACB93QT3GKH2.jpg",
+  "titolo": "Ecco il freddo, prima neve sulla Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/11/ecco-il-freddo-prima-neve-sulla-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 11:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/11/covers/WskZjUrGpYLn4AMK9szjsrjBxWr0o6WUMoe2yJ4w.jpg",
+  "titolo": "Non si ferma all'alt e investe una donna",
+  "link": "https://www.ilfattovesuviano.it/2026/11/non-si-ferma-allalt-e-investe-una-donna",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Sun, 29 Nov 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
+ },
+ {
   "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/11/natale-napoli-piazza-municipio.png",
   "titolo": "A Napoli una festa per celebrare l’arrivo del Natale: tra luci, Natività e grande albero",
   "link": "https://www.vesuviolive.it/ultime-notizie/548281-natale-2026-napoli-luminarie-piazza-municipio/",
@@ -188,6 +408,16 @@
   "visto": "2026-11-29T11:00:01+00:00"
  },
  {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2020/04/clinica-villa-dei-fiori-acerra.jpg",
+  "titolo": "Cena in pizzeria si trasforma in tragedia: muore a 14 anni",
+  "link": "https://www.ilmediano.com/cena-in-pizzeria-si-trasforma-in-tragedia-muore-a-14-anni/",
+  "fonte": "Il Mediano",
+  "data": "Sun, 29 Nov 2026 08:15:40 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
   "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/16391382260146/kobra-ercolano-fuochi-d-artificio.jpg",
   "titolo": "I petardi della morte nel garage: arrestati padre e figlio",
   "link": "https://www.napolitoday.it/cronaca/fuochi-artificio-ercolano-arrestati-padre-figlio.html",
@@ -226,6 +456,25 @@
    "Ercolano"
   ],
   "visto": "2026-11-29T11:00:01+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/VRIBUSAGRAGNANO.jpg",
+  "titolo": "Viribus Unitis sconfitta a Gragnano: terzo stop stagionale per i rossoblù",
+  "link": "https://www.ilmediano.com/viribus-unitis-sconfitta-a-gragnano-terzo-stop-stagionale-per-i-rossoblu/",
+  "fonte": "Il Mediano",
+  "data": "Sun, 29 Nov 2026 07:18:31 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/cappellapontano.jpg",
+  "titolo": "Giovanni Pontano donò a Napoli anche una preziosa cappella, “un libro di pietra”",
+  "link": "https://www.ilmediano.com/giovanni-pontano-dono-a-napoli-anche-una-preziosa-cappella-un-libro-di-pietra/",
+  "fonte": "Il Mediano",
+  "data": "Sun, 29 Nov 2026 07:11:22 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
  },
  {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/via-nazionale-purgatorio-villa-del-cardinale-sera-2024-e1795874390481-1024x593.jpg",
@@ -439,6 +688,18 @@
   "visto": "2026-11-28T21:40:21+00:00"
  },
  {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/SANTANASTASIA.jpg",
+  "titolo": "Sant’Anastasia si accende di Natale: una festa per tutti, in ogni quartiere della città",
+  "link": "https://www.ilmediano.com/santanastasia-si-accende-di-natale-una-festa-per-tutti-in-ogni-quartiere-della-citta/",
+  "fonte": "Il Mediano",
+  "data": "Sat, 28 Nov 2026 18:55:22 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/PHOTO-2026-11-28-19-32-55-1024x682.jpg",
   "titolo": "Sorrento, che cuore! I rossoneri pareggiano al 94’ in dieci uomini",
   "link": "https://www.metropolisweb.it/2026/11/28/sorrento-che-cuore-i-rossoneri-pareggiano-al-94-in-dieci-uomini/",
@@ -466,6 +727,27 @@
   "data": "Sat, 28 Nov 2026 18:22:48 +0000",
   "comuni": [],
   "visto": "2026-11-29T02:38:55+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2023/06/ambulanza-1.jpg",
+  "titolo": "Poggiomarino, scontro tra camion e scooter: ragazzo rimasto ferito nell’impatto",
+  "link": "https://www.ilmediano.com/poggiomarino-scontro-tra-camion-e-scooter-ragazzo-rimasto-ferito-nellimpatto/",
+  "fonte": "Il Mediano",
+  "data": "Sat, 28 Nov 2026 18:21:26 +0000",
+  "comuni": [
+   "Poggiomarino"
+  ],
+  "visto": "2026-11-29T19:08:26+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/FABOZZIERICCIVITTIME.jpg",
+  "titolo": "A1, le vittime dello schianto tra Acerra e Afragola sono due oncologi: Vincenzo Ricci e Teresa Fabozzi",
+  "link": "https://www.ilmediano.com/a1-le-vittime-dello-schianto-tra-acerra-e-afragola-sono-due-oncologi-vincenzo-ricci-e-teresa-fabozzi/",
+  "fonte": "Il Mediano",
+  "data": "Sat, 28 Nov 2026 18:17:57 +0000",
+  "comuni": [],
+  "visto": "2026-11-29T19:08:26+00:00"
  },
  {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-28-alle-19.03.50.png",
