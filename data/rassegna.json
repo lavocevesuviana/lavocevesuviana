@@ -1,5 +1,446 @@
 [
  {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Rirlh43sq81Aa86Bh19IPgAyvFgQRmtW48t5Svod.jpg",
+  "titolo": "Brucia auto in strada, era stata rubata poche ore prima",
+  "link": "https://www.ilfattovesuviano.it/2026/12/brucia-auto-in-strada-era-stata-rubata-poche-ore-prima",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/nativita-napoli.jpeg",
+  "titolo": "Natività in piazza a Napoli, Capuano: “L’arte di San Gregorio Armeno patrimonio vivo”",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548880-nativita-in-piazza-a-napoli-capuano-larte-di-san-gregorio-armeno-patrimonio-vivo/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 11:31:38 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/4F5DE2kCtVZJ8YywfUk4E06bLsj27dAfCOXLuNc3.jpg",
+  "titolo": "Somma Vesuviana, gli spaccano la testa con una mazza di ferro e lo derubano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/somma-vesuviana-gli-spaccano-la-testa-con-una-mazza-di-ferro-e-lo-derubano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 11:30:00 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-07-alle-11.18.57-1024x645.png",
+  "titolo": "San Gennaro Vesuviano, Res Publica alla terza edizione: «Investiamo sui giovani»",
+  "link": "https://www.metropolisweb.it/2026/12/07/san-gennaro-vesuviano-res-publica-alla-terza-edizione-investiamo-sui-giovani/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 11:19:54 +0000",
+  "comuni": [
+   "San Gennaro Vesuviano"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/20261204_204441-1024x768.jpg",
+  "titolo": "All’Aguglia di Bacoli nasce il Tortano marinaro",
+  "link": "https://www.metropolisweb.it/2026/12/07/allaguglia-di-bacoli-nasce-il-tortano-marinaro/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 11:19:35 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2025/06/poliziaLocale_pomigliano2.jpg",
+  "titolo": "Pomigliano, le rubano la Panda mentre è a cena: la Municipale la ritrova in pochi minuti",
+  "link": "https://www.ilmediano.com/pomigliano-le-rubano-la-panda-mentre-e-a-cena-la-municipale-la-ritrova-in-pochi-minuti/",
+  "fonte": "Il Mediano",
+  "data": "Mon, 07 Dec 2026 11:17:31 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2015/12/logo-2.png",
+  "titolo": "Comunali a Napoli, nasce il Tavolo del Centro: cinque forze riformiste al lavoro su un programma comune",
+  "link": "https://www.laprovinciaonline.info/comunali-a-napoli-nasce-il-tavolo-del-centro-cinque-forze-riformiste-al-lavoro-su-un-programma-comune/",
+  "fonte": "La Provincia Online",
+  "data": "Mon, 07 Dec 2026 11:13:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/operai-cemento-1.jpg",
+  "titolo": "Maxi-condono, in Campania abusivismo nell’80% dei Comuni sciolti per camorra. Legambiente: «Meloni fa l’occhiolino all’ecomafia»",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548872-maxi-condono-legambiente-meloni-fa-locchiolino-allecomafia/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 11:07:05 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/32998137962385/natale-in-reggia-foto-sito-1-1.jpg",
+  "titolo": "Festa dell'Immacolata alla Reggia di Portici: ultimo giorno di mercatini e sapori. Arriva il cast di Minerva - La Scuola",
+  "link": "https://www.napolitoday.it/eventi/festa-immacolata-2026-reggia-portici-cast-minerva-la-scuola.html",
+  "fonte": "NapoliToday",
+  "data": "Mon, 07 Dec 2026 12:03:36 +0100",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-07-alle-12.00.13-1024x900.png",
+  "titolo": "Alla Clinica Trusso centro d’eccellenza per il trattamento delle lesioni cutanee complesse",
+  "link": "https://www.metropolisweb.it/2026/12/07/alla-clinica-trusso-centro-deccellenza-per-il-trattamento-delle-lesioni-cutanee-complesse/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 11:03:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/q1LnIu4HvKLSjr65lnCePFxyASE2PXtk8Lxt6rzU.jpg",
+  "titolo": "Auto va a sbattere contro un palo e si distrugge",
+  "link": "https://www.ilfattovesuviano.it/2026/12/auto-va-a-sbattere-contro-un-palo-e-si-distrugge",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/760d526775474b6b810a656e96f2f2bf.jpg",
+  "titolo": "Ottaviano, il finto carabiniere si fa consegnare i gioielli e viene braccato",
+  "link": "https://www.metropolisweb.it/2026/12/07/ottaviano-il-finto-carabiniere-si-fa-consegnare-i-gioielli-e-viene-braccato/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 10:59:36 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/presepe-vivente-cetara.png",
+  "titolo": "Presepe Vivente tra antichi mestieri e sapori: viaggio immersivo nel borgo campano da sogno",
+  "link": "https://www.vesuviolive.it/eventi/548871-presepe-vivente-2026-cetara-minori/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 10:57:06 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2022/01/10elotto2.jpg",
+  "titolo": "Lotto, vincita da 25.100 euro a Nola con il terno Oro",
+  "link": "https://www.ilmediano.com/lotto-vincita-da-25-100-euro-a-nola-con-il-terno-oro/",
+  "fonte": "Il Mediano",
+  "data": "Mon, 07 Dec 2026 10:56:53 +0000",
+  "comuni": [
+   "Nola"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Gemini_Generated_Image_azr381azr381azr3-1024x690.jpg",
+  "titolo": "Castellammare. Tir resta bloccato in strada, traffico paralizzato",
+  "link": "https://www.metropolisweb.it/2026/12/07/castellammare-tir-resta-bloccato-in-strada-traffico-paralizzato/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 10:56:14 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/hb2fBcKl6XQLNwe1i7Kh4UehSDPIi640RROtIro2.jpg",
+  "titolo": "Litiga con la moglie davanti ai bimbi e uccide il suocero",
+  "link": "https://www.ilfattovesuviano.it/2026/12/litiga-con-la-moglie-davanti-ai-bimbi-e-uccide-il-suocero",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 10:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/a9f54a417b1ed03e993b84e83ae6914f-1024x511.jpg",
+  "titolo": "Tensione in casa Napoli: Allegri blindato a tempo e due nomi sulla lista di Adl",
+  "link": "https://www.metropolisweb.it/2026/12/07/tensione-in-casa-napoli-allegri-blindato-a-tempo-e-due-nomi-sulla-lista-di-adl/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 10:08:50 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/JxjAqu3cBOXC1xqDBz4lYSTZMn4iftQU6wyto25x.jpg",
+  "titolo": "Tir carico di rifiuti industriali abbandonato in strada da un mese",
+  "link": "https://www.ilfattovesuviano.it/2026/12/tir-carico-di-rifiuti-industriali-abbandonato-in-strada-da-un-mese",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/04/ospedale-san-paolo.jpg",
+  "titolo": "Sparatoria a Napoli, colpita una ragazza di 21 anni: era con un’amica fuori la paninoteca",
+  "link": "https://www.vesuviolive.it/ultime-notizie/cronaca/548866-sparatoria-fuorigrotta-paninoteca-ragazza-ferita/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 09:47:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/CIE-Carta-didentita-elettronica.jpeg",
+  "titolo": "CIE contraffatte e alterate, allarme a Napoli e provincia: in cosa consiste la truffa",
+  "link": "https://www.vesuviolive.it/aree-locali/548863-cie-contraffatte-e-alterate-allarme-a-napoli-e-provincia-in-cosa-consiste-la-truffa/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 09:46:57 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/kwv6Rlegj7Oj0ZfOr1p6ndlnWz7BjiMLOGatudZ9.jpg",
+  "titolo": "Infezioni respiratorie, oltre mezzo milione a settimana",
+  "link": "https://www.ilfattovesuviano.it/2026/12/infezioni-respiratorie-oltre-mezzo-milione-a-settimana",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/prefetto.jpeg",
+  "titolo": "Sicurezza: 2,6 milioni di euro per i commissariati di Capri e Sorrento",
+  "link": "https://www.metropolisweb.it/2026/12/07/sicurezza-26-milioni-di-euro-per-i-commissariati-di-capri-e-sorrento/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 09:20:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Faggredito-a-sprangate-in-strada-43enne-ricoverato-alla-clinica-villa-dei-fiori%2F&action_name=Aggredito%20a%20sprangate%20in%20strada%2C%2043enne%20ricoverato%20alla%20clinica%20Villa%20dei%20Fiori&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Aggredito a sprangate in strada, 43enne ricoverato alla clinica Villa dei Fiori",
+  "link": "https://internapoli.it/aggredito-a-sprangate-in-strada-43enne-ricoverato-alla-clinica-villa-dei-fiori/",
+  "fonte": "Internapoli",
+  "data": "Mon, 07 Dec 2026 09:17:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/07/Screenshot-2026-07-15-alle-17.12.04-1024x630.png",
+  "titolo": "San Giuseppe Vesuviano: ecco la nuova giunta del sindaco Sepe",
+  "link": "https://www.metropolisweb.it/2026/12/07/san-giuseppe-vesuviano-ecco-la-nuova-giunta-del-sindaco-sepe/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 09:11:31 +0000",
+  "comuni": [
+   "San Giuseppe Vesuviano"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/Polizia-Postale-e1796634000646.jpg",
+  "titolo": "Nel Napoletano, foto di ragazzine denudate con l’IA: è stato un compagno di classe",
+  "link": "https://www.vesuviolive.it/aree-locali/548856-nel-napoletano-foto-di-ragazzine-denudate-con-lia-e-stato-un-compagno-di-classe/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 09:04:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01M3QT8ZCQ4A4MT83BK8RS11EH.jpg",
+  "titolo": "Nocera, pompe funebri distrutte nella notte da un incendio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/nocera-pompe-funebri-distrutte-nella-notte-da-un-incendio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/06/carabinieri-scientifica.jpg",
+  "titolo": "Litiga con la moglie e uccide il suocero a coltellate: voleva difendere la figlia e i nipotini",
+  "link": "https://www.vesuviolive.it/ultime-notizie/cronaca/548857-omicidio-monte-compatri-ucciso-suocero/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 08:56:18 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2024/08/blitz-alto-carabinieri.jpg",
+  "titolo": "Somma, rapina finisce nel sangue: 43enne colpito alla testa e ricoverato",
+  "link": "https://www.ilmediano.com/somma-rapina-finisce-nel-sangue-43enne-colpito-alla-testa-e-ricoverato/",
+  "fonte": "Il Mediano",
+  "data": "Mon, 07 Dec 2026 08:53:44 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/6960d367-03c3-443b-8d62-b0d411147214-1024x686.jpeg",
+  "titolo": "Infarto nel centro storico di Torre del Greco: operaio del verde pubblico salvato da un passante",
+  "link": "https://www.metropolisweb.it/2026/12/07/infarto-nel-centro-storico-di-torre-del-greco-operaio-del-verde-pubblico-salvato-da-un-passante/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 08:45:03 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/02/carabinieri-controlli-movida-1-1024x584.jpg",
+  "titolo": "Lite in famiglia finisce in tragedia: 70enne ucciso, preso il genero",
+  "link": "https://www.metropolisweb.it/2026/12/07/lite-in-famiglia-finisce-in-tragedia-70enne-ucciso-preso-il-genero/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 08:43:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/hb2fBcKl6XQLNwe1i7Kh4UehSDPIi640RROtIro2.jpg",
+  "titolo": "Spari da uno scooter, ragazza colpita davanti a una paninoteca",
+  "link": "https://www.ilfattovesuviano.it/2026/12/spari-da-uno-scooter-ragazza-colpita-davanti-a-una-paninoteca",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 08:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/36068899188836/carabinieri-notte-3-6.jpg",
+  "titolo": "Colpito alla testa con un oggetto di metallo: uomo derubato del telefonino e di alcuni effetti personali",
+  "link": "https://www.napolitoday.it/cronaca/uomo-aggredito-e-rapinato-somma-vesuviana.html",
+  "fonte": "NapoliToday",
+  "data": "Mon, 07 Dec 2026 09:30:00 +0100",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/somma-vesuviana-colpito-alla-testa-con-una-spranga-di-ferro-per-portargli-via-il-cellulare-ferito-un-43enne-16x9-1.jpg",
+  "titolo": "Somma Vesuviana, colpito alla testa con una spranga di ferro per portargli via il cellulare: ferito un 43enne",
+  "link": "https://www.cronachedellacampania.it/2026/12/somma-vesuviana-colpito-testa-spranga-ferro-portargli-via/",
+  "fonte": "Cronache della Campania",
+  "data": "Mon, 07 Dec 2026 08:20:35 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/00d5eb8c9d07c66c677597e7da47cfc4.jpg",
+  "titolo": "Aggredito e rapinato in strada a Somma Vesuviana con una spranga di metallo",
+  "link": "https://www.metropolisweb.it/2026/12/07/aggredito-e-rapinato-in-strada-a-somma-vesuviana-con-una-spranga-di-metallo/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 08:18:44 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/10/f275f5b7347e9c56feb1b737369a6676.jpg",
+  "titolo": "Spari davanti alla paninoteca, ferita una ragazza di 21 anni",
+  "link": "https://www.metropolisweb.it/2026/12/07/spari-davanti-alla-paninoteca-ferita-una-ragazza-di-21-anni/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 08:14:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/nativita-piazza-municipio.jpeg",
+  "titolo": "Spettacolo a Napoli, tutta la città illuminata per Natale: luci accese e Natività in piazza",
+  "link": "https://www.vesuviolive.it/eventi/548853-natale-2026-luci-albero-piazza-municipio-nativita/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 07 Dec 2026 08:10:53 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01M7V9JPVV52S8Y07G4H8Q71G1.jpg",
+  "titolo": "Georgia scomparsa, ora si cerca nel fiume",
+  "link": "https://www.ilfattovesuviano.it/2026/12/georgia-scomparsa-ora-si-cerca-nel-fiume",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 08:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/04/Screenshot-2026-04-02-101714-1024x570.png",
+  "titolo": "Segnale contro la crisi delle vocazioni: tre nuovi sacerdoti tra Somma Vesuviana e Pomigliano",
+  "link": "https://www.metropolisweb.it/2026/12/07/segnale-contro-la-crisi-delle-vocazioni-tre-nuovi-sacerdoti-tra-somma-vesuviana-e-pomigliano/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 07:49:03 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-07-alle-08.39.19-1024x762.png",
+  "titolo": "Cattura e maltratta un gabbiano, il video è virale: giovane denunciato",
+  "link": "https://www.metropolisweb.it/2026/12/07/cattura-e-maltratta-un-gabbiano-il-video-e-virale-giovane-denunciato/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 07:40:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/DT4ngUgPXNQWV9iXGv0x8O58DTuNzhx19YmarzRy.jpg",
+  "titolo": "Raid, danni e scritte alla Casa del Popolo",
+  "link": "https://www.ilfattovesuviano.it/2026/12/raid-danni-e-scritte-alla-casa-del-popolo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 07:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/jZCAaoYgDeRSJV46tNSA1FwMpQ5cuTJHY5NokJMS.jpg",
+  "titolo": "Scoperta concessionaria fantasma con insegna falsa",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scoperta-concessionaria-fantasma-con-insegna-falsa",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 07:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-07-alle-08.40.30-1024x677.png",
+  "titolo": "“Vi ammazziamo tutti”. Rapina shock a Casoria davanti a bambini",
+  "link": "https://www.metropolisweb.it/2026/12/07/vi-ammazziamo-tutti-rapina-shock-a-casoria-davanti-a-bambini/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 06:59:01 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_3772-1024x596.jpeg",
+  "titolo": "Bisceglie-Turris, agente ferito da un petardo",
+  "link": "https://www.metropolisweb.it/2026/12/07/bisceglie-turris-agente-ferito-da-un-petardo/",
+  "fonte": "Metropolis",
+  "data": "Mon, 07 Dec 2026 06:19:15 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Hsuvb8oo7PsZE2P28IjGIOCepzMoLr57x50vqAaI.jpg",
+  "titolo": "Banda del buco, sono 670 le cassette di sicurezza aperte",
+  "link": "https://www.ilfattovesuviano.it/2026/12/banda-del-buco-sono-670-le-cassette-di-sicurezza-aperte",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 06:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01M5EV2DP0E6SWJAS8VSVKMN88.jpg",
+  "titolo": "Esplode tubo dell'acqua: geyser sulla strada per il Vesuvio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/esplode-tubo-dellacqua-geyser-sulla-strada-per-il-vesuvio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 07 Dec 2026 05:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-07T12:09:35+00:00"
+ },
+ {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/cpWnsvSSi4FHk29CzN1ATsLg4tEyT5REPlzkuAs2.jpg",
   "titolo": "Armati nel negozio di articoli sportivi, in tre rapinano l'incasso",
   "link": "https://www.ilfattovesuviano.it/2026/12/armati-nel-negozio-di-articoli-sportivi-in-tre-rapinano-lincasso",
