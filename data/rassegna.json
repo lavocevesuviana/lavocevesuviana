@@ -1,5 +1,454 @@
 [
  {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/IMG_2559-1024x737.jpeg",
+  "titolo": "Campi Flegrei. Scossa di magnitudo 3.5, non si registrano danni",
+  "link": "https://www.metropolisweb.it/2026/12/08/campi-flegrei-scossa-di-magnitudo-3-5-non-si-registrano-danni/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 22:30:06 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-23.22.29-1024x756.png",
+  "titolo": "Napoli, vittoria in Champions: gelo Hojlund-Allegri",
+  "link": "https://www.metropolisweb.it/2026/12/08/napoli-vittoria-in-champions-gelo-hojlund-allegri/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 22:22:57 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Wzi7sPKATrtI0OYfdCdkR7Sfh8WBym90levSMoJx.jpg",
+  "titolo": "Cicalone pestato dalla banda delle tre campanelle",
+  "link": "https://www.ilfattovesuviano.it/2026/12/cicalone-pestato-dalla-banda-delle-tre-campanelle",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 22:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn.positanonews.it/photogallery_new/images/2023/02/tribunale-salerno-3372446.jpg",
+  "titolo": "Bcc di Scafati e Cetara, licenziamenti e sospensioni dal servizio per le accuse di distrazioni di somme",
+  "link": "https://www.positanonews.it/2026/12/bcc-di-scafati-e-cetara-licenziamenti-e-sospensioni-dal-servizio-per-le-accuse-di-distrazioni-di-somme/3869244/",
+  "fonte": "Positano News",
+  "data": "Tue, 08 Dec 2026 21:46:30 +0000",
+  "comuni": [
+   "Scafati"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-185005-1024x496.png",
+  "titolo": "Pompei, aggredito in pieno centro un giovane straniero: fermati tre minori. L’ombra del bullismo e dell’odio razziale",
+  "link": "https://www.metropolisweb.it/2026/12/08/pompei-aggredito-in-pieno-centro-un-giovane-straniero-fermati-tre-minori-lombra-del-bullismo-e-dellodio-razziale/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 21:46:17 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/4e7777a2-d709-4075-9f52-84ed8d317206.jpeg",
+  "titolo": "S.Anastasia. Elio Pecora ospite del Premio Teatrale Nazionale Franco Angrisano",
+  "link": "https://www.laprovinciaonline.info/s-anastasia-elio-pecora-ospite-del-premio-teatrale-nazionale-franco-angrisano/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 08 Dec 2026 21:20:09 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-14.32.45-1024x567.png",
+  "titolo": "Poggiomarino | La tragedia dell’Immacolata: Raffaele, una vita spezzata sull’asfalto",
+  "link": "https://www.metropolisweb.it/2026/12/08/poggiomarino-la-tragedia-dellimmacolata-raffaele-una-vita-spezzata-sullasfalto/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 21:00:05 +0000",
+  "comuni": [
+   "Poggiomarino"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/03GBpWX8WWbPmR507DqSoPQRxnOaoXKPVI53VhlW.jpg",
+  "titolo": "Sciame sismico nel Napoletano, scossa di magnitudo 3.5",
+  "link": "https://www.ilfattovesuviano.it/2026/12/sciame-sismico-nel-napoletano-scossa-di-magnitudo-35",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 21:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/83b0f904-ef57-4063-9962-08692a7e840f.jpeg",
+  "titolo": "Sant’Anastasia, Premio Terre di Campania: 12 protagonisti per la Pace, tra cultura, scienza, giornalismo e spettacolo",
+  "link": "https://www.laprovinciaonline.info/santanastasia-premio-terre-di-campania-12-protagonisti-per-la-pace-tra-cultura-scienza-giornalismo-e-spettacolo/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 08 Dec 2026 20:57:27 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/Screenshot-2026-12-08-214311.png",
+  "titolo": "“Napoletano Vero”, a Portici la presentazione del libro di Clara Starace",
+  "link": "https://www.vesuvianonews.it/napoletano-vero-a-portici-la-presentazione-del-libro-di-clara-starace/",
+  "fonte": "Vesuviano News",
+  "data": "Tue, 08 Dec 2026 20:45:16 +0000",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-1024x576.jpg",
+  "titolo": "Z70 Ultra Roller Complete, è il rullo a fare la differenza",
+  "link": "https://www.metropolisweb.it/2026/12/08/z70-ultra-roller-complete-e-il-rullo-a-fare-la-differenza/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 20:20:30 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/dT9E3jt4kBIhhhbXwlF21DgNsolODuwTxERX2SdW.jpg",
+  "titolo": "Corruzione, Campania maglia nera per le inchieste",
+  "link": "https://www.ilfattovesuviano.it/2026/12/corruzione-campania-maglia-nera-per-le-inchieste",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 20:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/06/IMG_20260606_113737.jpg",
+  "titolo": "Amato (M5S): «Ho iniziato a fare i falò a 6 anni, non sono un camorrista»",
+  "link": "https://www.metropolisweb.it/2026/12/08/amato-m5s-ho-iniziato-a-fare-i-falo-a-6-anni-non-sono-un-camorrista/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 19:59:08 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/nz8MJIKuuOoaCu6TiaYleKa6rI68Kkb9Qp5k02Ex.jpg",
+  "titolo": "Nove migranti sbarcano a Napoli, c'è un minore non accompagnato",
+  "link": "https://www.ilfattovesuviano.it/2026/12/nove-migranti-sbarcano-a-napoli-ce-un-minore-non-accompagnato",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 19:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/HpJgOXLYsFv7IG5b7YOv8EwIcxofO9sCl5WvNPpE.jpg",
+  "titolo": "Rubati i dati di oltre 18mila carte di credito in Italia",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rubati-i-dati-di-oltre-18mila-carte-di-credito-in-italia",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 19:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-19.54.21-1024x773.png",
+  "titolo": "Serie B. Juve Stabia, pari e spettacolo ad Ascoli",
+  "link": "https://www.metropolisweb.it/2026/12/08/serie-b-juve-stabia-pari-e-spettacolo-ad-ascoli/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 18:55:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn.positanonews.it/photogallery_new/images/2026/12/castellammare-di-stabia-notte-dell-immacolata-tra-falo-illegali-fuochi-d-artificio-e-concerti-nei-ri-3477210.jpg",
+  "titolo": "Castellammare di Stabia, notte dell’Immacolata tra falò illegali, fuochi d’artificio e concerti nei rioni",
+  "link": "https://www.positanonews.it/2026/12/castellammare-di-stabia-notte-dellimmacolata-tra-falo-illegali-fuochi-dartificio-e-concerti-nei-rioni/3869226/",
+  "fonte": "Positano News",
+  "data": "Tue, 08 Dec 2026 18:51:01 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_3800-1024x561.jpeg",
+  "titolo": "Il Savoia accarezza l’impresa poi esce ai rigori",
+  "link": "https://www.metropolisweb.it/2026/12/08/il-savoia-accarezza-limpresa-poi-esce-ai-rigori/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 18:32:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/4naEEpiZIJJOHCQ0AWnWua6RiyVFEE3iXCKL3qc6.jpg",
+  "titolo": "Napoli, ecco la maglia limited edition per il Centenario",
+  "link": "https://www.ilfattovesuviano.it/2026/12/napoli-ecco-la-maglia-limited-edition-per-il-centenario",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 18:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Bcc-scafati-e-cetara-1024x625.jpg",
+  "titolo": "Dipendenti infedeli, la Bcc di Scafati e Cetara licenzia 4 impiegati e ne sospende altri 11",
+  "link": "https://www.metropolisweb.it/2026/12/08/dipendenti-infedeli-la-bcc-di-scafati-e-cetara-licenzia-4-impiegati-e-ne-sospende-altri-11dipendenti-infedeli-la-bcc-di-scafati-e-cetara-licenzia-4-impiegati-e-ne-sospende-altri-11/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 18:11:18 +0000",
+  "comuni": [
+   "Scafati"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/gtMjd4I7NFDeeHE8TqrimLhsfOZowPQFVMCLfvJ9.jpg",
+  "titolo": "Divieti snobbati, bruciano le cataste di legno per il Falò dell'Immacolata",
+  "link": "https://www.ilfattovesuviano.it/2026/12/divieti-snobbati-bruciano-le-cataste-di-legno-per-il-falo-dellimmacolata",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 18:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-18.39.32-1024x744.png",
+  "titolo": "Pompei. Falò in un bene confiscato, 8 identificati dalla polizia",
+  "link": "https://www.metropolisweb.it/2026/12/08/pompei-falo-in-un-bene-confiscato-8-identificati-dalla-polizia/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 17:41:36 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Q9eDBQjaGiDhONGQhfgNKFJh5Fqds6Wt5oVOjuUR.jpg",
+  "titolo": "Il 13enne ruba l'albero di Natale in strada, il papà: \"Sono mortificato\"",
+  "link": "https://www.ilfattovesuviano.it/2026/12/il-13enne-ruba-lalbero-di-natale-in-strada-il-papa-sono-mortificato",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 17:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-17.59.24-1024x602.png",
+  "titolo": "Esami e lauree false all’Università di Salerno, 33 persone tornano in aula",
+  "link": "https://www.metropolisweb.it/2026/12/08/esami-e-lauree-false-alluniversita-di-salerno-33-persone-tornano-in-aula/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 17:00:55 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/2gR0c9j50M9b38ouj67Y44jkbBlKxEkUd0HdAmjy.jpg",
+  "titolo": "Sul Vesuvio una quercia per Mariella Stanziano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/sul-vesuvio-una-quercia-per-mariella-stanziano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 17:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/8/3cd16f2fa03b9fb36a06d15358845f27.jpg",
+  "titolo": "Immacolata: a Torre del Greco si rinnova la processione del carro",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/08/immacolata-a-torre-del-greco-si-rinnova-la-processione-del-carro_8a6463bd-2d2e-408c-8d85-e18a8f0af9ab.html",
+  "fonte": "ANSA Campania",
+  "data": "Tue, 8 Dec 2026 17:55:07 +0100",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-4-1024x576.jpg",
+  "titolo": "Echo Time è molto più di una semplice sveglia grazie all’IA di Alexa+",
+  "link": "https://www.metropolisweb.it/2026/12/08/echo-time-e-molto-piu-di-una-semplice-sveglia-grazie-allia-di-alexa/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 16:45:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/Screenshot-2026-12-08-174104.png",
+  "titolo": "“Vivi le tue feste in città”: San Giorgio a Cremano si prepara al Natale",
+  "link": "https://www.vesuvianonews.it/vivi-le-tue-feste-in-citta-san-giorgio-a-cremano-si-prepara-al-natale/",
+  "fonte": "Vesuviano News",
+  "data": "Tue, 08 Dec 2026 16:43:23 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261207-WA0188.jpg",
+  "titolo": "Condono edilizio e tutela del territorio: domani un incontro pubblico sull’accordo tra Comune e Soprintendenza",
+  "link": "https://www.laprovinciaonline.info/condono-edilizio-e-tutela-del-territorio-domani-un-incontro-pubblico-sullaccordo-tra-comune-e-soprintendenza/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 08 Dec 2026 16:16:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/cXjT2eOgiSBCqc5Ko2BlUcmVIbf1NsVLZzCc7Qt6.jpg",
+  "titolo": "Entrano in casa, la picchiano e la derubano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/entrano-in-casa-la-picchiano-e-la-derubano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 16:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/e80769b6-3e9c-400b-83d4-65daa84b7ea1.jpeg",
+  "titolo": "Pomigliano d’Arco: due tentati furti in una notte sola",
+  "link": "https://www.ilmediano.com/pomigliano-darco-due-tentati-furti-in-una-notte-sola/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 08 Dec 2026 15:58:04 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/HILALE-1030-1024x682.jpg",
+  "titolo": "Sahara: all’Onu 44 Paesi sostengono la risoluzione 2797",
+  "link": "https://www.metropolisweb.it/2026/12/08/sahara-allonu-44-paesi-sostengono-la-risoluzione-2797/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 15:50:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Ungheria-1030-1024x683.jpg",
+  "titolo": "Sahara: Bulgaria e Ungheria ribadiscono il sostegno al piano di autonomia del Marocco",
+  "link": "https://www.metropolisweb.it/2026/12/08/sahara-bulgaria-e-ungheria-ribadiscono-il-sostegno-al-piano-di-autonomia-del-marocco/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 15:36:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/scuoila-1024x609.jpeg",
+  "titolo": "Il Cicolo Didattico “De Filippo” protagonista ai “3 Giorni della Scuola Pubblica”",
+  "link": "https://www.metropolisweb.it/2026/12/08/il-cicolo-didattico-de-filippo-protagonista-ai-3-giorni-della-scuola-pubblica/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 15:32:33 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/convegno-e1796743360128.jpeg",
+  "titolo": "“IL coraggio di essere DONNA”: storie di rinascita, empatia e riscatto nella Sala Consiliare",
+  "link": "https://www.metropolisweb.it/2026/12/08/il-coraggio-di-essere-donna-storie-di-rinascita-empatia-e-riscatto-nella-sala-consiliare/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 15:23:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/gruppo-1024x683.png",
+  "titolo": "Progetto Perisomatos porta in scena la tradizione e i riti dell’Immacolata",
+  "link": "https://www.metropolisweb.it/2026/12/08/progetto-perisomatos-porta-in-scena-la-tradizione-e-i-riti-dellimmacolata/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 15:08:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/VsxpS3Lx9p6ztD7IHQNS8P4P3jmiesFzB7jqv8d3.jpg",
+  "titolo": "Da domani il numero 112 è attivo in tutta la Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/12/da-domani-il-numero-112-e-attivo-in-tutta-la-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 15:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-15.51.40-1024x851.png",
+  "titolo": "Processione dell’Immacolata, il sindaco di Torre del Greco: “Emozione unica”",
+  "link": "https://www.metropolisweb.it/2026/12/08/processione-dellimmacolata-il-sindaco-di-torre-del-greco-emozione-unica/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 14:53:52 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261208-WA0046.jpg",
+  "titolo": "Musto: “Furto dell’albero in piazza Coppola, gesto vile”",
+  "link": "https://www.laprovinciaonline.info/musto-furto-dellalbero-in-piazza-coppola-gesto-vile/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 08 Dec 2026 14:46:40 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Luminarie-Somma.jpg",
+  "titolo": "Somma Vesuviana, l’accensione delle luminarie dà il via al Natale in città",
+  "link": "https://www.laprovinciaonline.info/somma-vesuviana-laccensione-delle-luminarie-da-il-via-al-natale-in-citta/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 08 Dec 2026 14:44:20 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-alle-15.42.20-1024x596.png",
+  "titolo": "Corruzione, Libera: “Nel 2026 la Campania è maglia nera per numero di inchieste”",
+  "link": "https://www.metropolisweb.it/2026/12/08/corruzione-libera-nel-2026-la-campania-e-maglia-nera-per-numero-di-inchieste/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 14:42:54 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/9NmFUfbaCf0Ypd3Ly9N7HoFaubLiIP0cBssHxf4T.jpg",
+  "titolo": "Omicidio del collaboratore di Palma Campania, c'è l'identikit del killer",
+  "link": "https://www.ilfattovesuviano.it/2026/12/omicidio-del-collaboratore-di-palma-campania-ce-lidentikit-del-killer",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 14:30:00 +0000",
+  "comuni": [
+   "Palma Campania"
+  ],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/iCK6IGTavoN5zM4GaDZ4FhbpC2JG8otP9dCTrjSd.jpg",
+  "titolo": "Branco di cinghiali attraversa la carreggiata, si salva in extremis",
+  "link": "https://www.ilfattovesuviano.it/2026/12/branco-di-cinghiali-attraversa-la-carreggiata-si-salva-in-extremis",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 14:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-1-1024x576.jpg",
+  "titolo": "Dionisio, l’acustica diventa sostenibile",
+  "link": "https://www.metropolisweb.it/2026/12/08/dionisio-lacustica-diventa-sostenibile/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 13:44:42 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-07-alle-12.37.02-1024x646.png",
+  "titolo": "Gragnano | Svestita con l’AI da un compagno di classe: «Lezioni a scuola sull’uso del cellulare»",
+  "link": "https://www.metropolisweb.it/2026/12/08/gragnano-svestita-con-lai-da-un-compagno-di-classe-lezioni-a-scuola-sulluso-del-cellulare/",
+  "fonte": "Metropolis",
+  "data": "Tue, 08 Dec 2026 13:39:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Q9eDBQjaGiDhONGQhfgNKFJh5Fqds6Wt5oVOjuUR.jpg",
+  "titolo": "A 13 anni ruba un albero di Natale davanti a un negozio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/a-13-anni-ruba-un-albero-di-natale-davanti-a-un-negozio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 08 Dec 2026 13:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-09T00:20:29+00:00"
+ },
+ {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/vcfu22HRIVEsDvrfs0ZGjR6wnBRMmdphQppWfLQo.jpg",
   "titolo": "Si scambia gli abiti con la figlia di 15 anni ed evade dal carcere",
   "link": "https://www.ilfattovesuviano.it/2026/12/si-scambia-gli-abiti-con-la-figlia-di-15-anni-ed-evade-dal-carcere",
