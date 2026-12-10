@@ -1,5 +1,834 @@
 [
  {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Foto-di-repertorio-1068x885.jpg",
+  "titolo": "Napoli. Controlli dei Carabinieri Forestali ad Agnano. Sequestrato fondo di 1.500 mq e denunciato un uomo per reati ambientali ed edilizi",
+  "link": "https://www.laprovinciaonline.info/napoli-controlli-dei-carabinieri-forestali-ad-agnano-sequestrato-fondo-di-1-500-mq-e-denunciato-un-uomo-per-reati-ambientali-ed-edilizi/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 15:58:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/12/giocattoli.jpg",
+  "titolo": "Torna il Giocattolo Sospeso a Napoli: come donare un sorriso ai bambini bisognosi",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549015-giocattolo-sospeso-2026-napoli-natale-negozi-donazioni/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 15:37:54 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/e24c812e-43b8-44bc-8ded-06ef43668288-802x1024.jpeg",
+  "titolo": "Un furgone attrezzato per i bimbi eroi della onlus",
+  "link": "https://www.metropolisweb.it/2026/12/10/un-furgone-attrezzato-per-i-bimbi-eroi-della-onlus/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 15:30:39 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/FI4uxXRfDjEzMLBwa67apG1qtkMk0mVwj5GuOIrh.jpg",
+  "titolo": "Sequestrati 300 chili di botti killer arrivati da Napoli",
+  "link": "https://www.ilfattovesuviano.it/2026/12/sequestrati-300-chili-di-botti-killer-arrivati-da-napoli",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 15:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/ae5cb77fd8def27a293140944636be2b.jpg",
+  "titolo": "Alla Reggia di Portici 'La lingua del vero. Napoli dal pittoresco al reale'",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/10/alla-reggia-di-portici-la-lingua-del-vero.-napoli-dal-pittoresco-al-reale_20824df0-3e9e-4eac-8cb5-82e3872d662e.html",
+  "fonte": "ANSA Campania",
+  "data": "Thu, 10 Dec 2026 16:19:05 +0100",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/07/Festa-dei-Quattro-Altari.jpg",
+  "titolo": "Orgoglio torrese: la Festa dei Quattro Altari è patrimonio immateriale della Campania",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-del-greco/549009-torre-greco-festa-quattro-altari-patrimonio-campania/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 15:14:10 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/Schermata-2026-11-18-alle-18.36.37-1024x497.png",
+  "titolo": "Traffico illecito di rifiuti, dieci indagati: coinvolto il clan Fabbrocino",
+  "link": "https://www.metropolisweb.it/2026/12/10/traffico-illecito-di-rifiuti-dieci-indagati-coinvolto-il-clan-fabbrocino/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 15:07:17 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/IMG_2547-1024x645.jpeg",
+  "titolo": "Napoli, flash mob di Legambiente Campania contro condono edilizio",
+  "link": "https://www.metropolisweb.it/2026/12/10/napoli-flash-mob-di-legambiente-campania-contro-condono-edilizio/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 15:04:20 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/933985648_2917184951984338_2176310977599278845_n.jpg",
+  "titolo": "Saviano, scontro in via Luca Giordano: muore 44enne di Carbonara di Nola",
+  "link": "https://www.vesuvianonews.it/saviano-incidente-via-luca-giordano-morto-44enne-carbonara-di-nola/",
+  "fonte": "Vesuviano News",
+  "data": "Thu, 10 Dec 2026 14:54:15 +0000",
+  "comuni": [
+   "Nola",
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/GRANATO.jpg",
+  "titolo": "Somma Vesuviana, il consigliere Antonio Granato: “città in affanno: ritardi, disservizi e nessuna programmazione”",
+  "link": "https://www.ilmediano.com/somma-vesuviana-il-consigliere-antonio-granato-citta-in-affanno-ritardi-disservizi-e-nessuna-programmazione/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 14:49:56 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/image002.png",
+  "titolo": "Natale, con Artecard un anno di cultura in regalo: ingressi nei musei e maglione omaggio",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548996-natale-campania-artecard-2026-pass-maglione-omaggio/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 14:48:18 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/palazzo-dei-contrabbandieri-torre-annunziata-.png",
+  "titolo": "A Torre Annunziata la legalità è una promessa mai realizzata: l’ostacolo del Palazzo dei Contrabbandieri",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-annunziata/548991-torre-annunziata-palazzo-dei-contrabbandieri-ostacola-la-piazza/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 14:45:38 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-15.38.12-1024x577.png",
+  "titolo": "Castellammare. Svelati gli affreschi inediti di Villa San Marco",
+  "link": "https://www.metropolisweb.it/2026/12/10/castellammare-svelati-gli-affreschi-inediti-di-villa-san-marco/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 14:39:27 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/ssrqBwOJRpyeDqOY8K5ctimwjsM6sSA1NjjZJIfy.jpg",
+  "titolo": "L'accusa del killer a Menna: \"L'ho ucciso perché da piccolo mi ha stuprato\"",
+  "link": "https://www.ilfattovesuviano.it/2026/12/laccusa-del-killer-a-menna-lho-ucciso-perche-da-piccolo-mi-ha-stuprato",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 14:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/11465235535330/rifiuti-fabbrocino.jpg",
+  "titolo": "Rifiuti speciali abbandonati su un terreno confiscato al clan Fabbrocino: 10 indagati",
+  "link": "https://www.napolitoday.it/cronaca/rifiuti-clan-fabbrocino-san-gennaro-vesuviano.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 10 Dec 2026 15:25:34 +0100",
+  "comuni": [
+   "San Gennaro Vesuviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fanziana-uccisa-e-nascosta-nella-botola-arrestato-il-fidanzato-della-nipote-e-un-18enne-del-napoletano%2F&action_name=Anziana%20uccisa%20e%20nascosta%20nella%20botola%2C%20arrestato%20il%20fidanzato%20della%20nipote%3A%20%C3%A8%20un%2018enne%20del%20Napoletano&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Anziana uccisa e nascosta nella botola, arrestato il fidanzato della nipote: è un 18enne del Napoletano",
+  "link": "https://internapoli.it/anziana-uccisa-e-nascosta-nella-botola-arrestato-il-fidanzato-della-nipote-e-un-18enne-del-napoletano/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 14:19:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/christmas-dreams-vulcano-buono2026.jpg",
+  "titolo": "Christmas Dreams, il Villaggio gratis al Vulcano Buono incanta: tra Grinch, Babbo Natale e Luna Park",
+  "link": "https://www.vesuviolive.it/eventi/548284-christmas-dreams-villaggio-natale-vulcano-buono-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 14:18:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/image0-1024x682.jpeg",
+  "titolo": "A lezione di educazione idrica con Acea: premiata una scuola di Volla",
+  "link": "https://www.metropolisweb.it/2026/12/10/a-lezione-di-educazione-idrica-con-acea-premiate-le-scuole-della-campania/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 14:15:16 +0000",
+  "comuni": [
+   "Volla"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-15.07.15-1024x767.png",
+  "titolo": "Ruotolo contro Salvini: «Restituisca la numero 10 di Maradona»",
+  "link": "https://www.metropolisweb.it/2026/12/10/ruotolo-contro-salvini-restituisca-la-numero-10-di-maradona/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 14:08:39 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261210-WA0065-1159x1536.jpg",
+  "titolo": "Marigliano, il Rotary Club Adrianea chiama a raccolta il Terzo Settore per un brindisi di Natale",
+  "link": "https://www.laprovinciaonline.info/marigliano-il-rotary-club-adrianea-chiama-a-raccolta-il-terzo-settore-per-un-brindisi-di-natale/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 14:08:38 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/9r9KNEECHoKn3PpwHFvlEXybFhhJtTq62wHEztmk.jpg",
+  "titolo": "Tornano le piogge intense: è allerta meteo in Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/12/tornano-le-piogge-intense-e-allerta-meteo-in-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 14:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-14.39.23-1024x845.png",
+  "titolo": "Castellammare | Scooter impazziti e urla: «Cmi ostaggio dei vandali»",
+  "link": "https://www.metropolisweb.it/2026/12/10/castellammare-scooter-impazziti-e-urla-cmi-ostaggio-dei-vandali/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 13:54:34 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-20-131223.png",
+  "titolo": "Lavoro. In Campania salari più bassi del 30% rispetto al Centro/Nord",
+  "link": "https://www.metropolisweb.it/2026/12/10/lavoro-in-campania-salari-piu-bassi-del-30-rispetto-al-centro-nord/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 13:44:11 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/image-2-1024x683.jpeg",
+  "titolo": "Stefano De Martino prepara la rivoluzione di Sanremo: domani i nomi dei big",
+  "link": "https://www.metropolisweb.it/2026/12/10/stefano-de-martino-svela-il-suo-sanremo-comanda-la-musica/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 13:39:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/SIyJ8qe22p3TDISeZvgjBbw6lcmaGJk8cmLZyPep.jpg",
+  "titolo": "Due ori e un argento, brilla la giovanissima ginnasta di Poggiomarino",
+  "link": "https://www.ilfattovesuviano.it/2026/12/due-ori-e-un-argento-brilla-la-giovanissima-ginnasta-di-poggiomarino",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 13:30:00 +0000",
+  "comuni": [
+   "Poggiomarino"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/4058145120935/giginiello.jpg",
+  "titolo": "Lutto nel calcio: \"Addio Giginiello. Nola sarà per sempre casa tua\"",
+  "link": "https://www.napolitoday.it/sport/calcio/morto-giginiello-nola.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 10 Dec 2026 14:14:48 +0100",
+  "comuni": [
+   "Nola"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-14.04.48-1024x833.png",
+  "titolo": "Agrorinasce. Oltre 100 milioni di investimenti nei beni confiscati",
+  "link": "https://www.metropolisweb.it/2026/12/10/agrorinasce-oltre-100-milioni-di-investimenti-nei-beni-confiscati/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 13:06:19 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/04/Antonio-Granato-nuovo.jpg",
+  "titolo": "Somma Vesuviana. Granato: “Una Città in affanno: ritardi, disservizi e assenza di programmazione. L’amministrazione dia risposte ai cittadini”",
+  "link": "https://www.laprovinciaonline.info/somma-vesuviana-granato-una-citta-in-affanno-ritardi-disservizi-e-assenza-di-programmazione-lamministrazione-dia-risposte-ai-cittadini/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 13:05:33 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2022/08/Forza-Italia-1.jpg",
+  "titolo": "Diego Venanzoni e Domenico Landolfo entrano in Forza Italia",
+  "link": "https://www.ilmediano.com/diego-venanzoni-e-domenico-landolfo-entrano-in-forza-italia/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 13:05:08 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-14.03.21.jpeg",
+  "titolo": "Nuovo colpo da Hype On Feet a Pomigliano: “Due furti in un anno, vergogna!”. Raccolta fondi per ripartire",
+  "link": "https://www.laprovinciaonline.info/nuovo-colpo-da-hype-on-feet-a-pomigliano-due-furti-in-un-anno-vergogna-raccolta-fondi-per-ripartire/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 13:04:19 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/8w6oUxjRdf2NhqcN31uoGfXOz17G2FoGSsm0yd7L.jpg",
+  "titolo": "Carbonizzata in casa, la vittima è la piccola Jalina di 10 anni",
+  "link": "https://www.ilfattovesuviano.it/2026/12/carbonizzata-in-casa-la-vittima-e-la-piccola-jalina-di-10-anni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 13:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-13.56.28-1024x662.png",
+  "titolo": "Ridurre colesterolo ‘super cattivo’ e infiammazione non riduce infarti e ictus",
+  "link": "https://www.metropolisweb.it/2026/12/10/ridurre-colesterolo-super-cattivo-e-infiammazione-non-riduce-infarti-e-ictus/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 12:56:59 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/11/babbo-natale-1.jpg",
+  "titolo": "A Napoli arriva Babbo Natale: tra elfi, tombola, Luna Park delle feste e tanti eventi gratis",
+  "link": "https://www.vesuviolive.it/eventi/548983-natale-napoli-2026-chiaia-posillipo-eventi-programma/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 12:36:29 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/Leghista-napoletano-regala-a-Salvini-la-maglia-del-Napoli-con-il-numero-10.jpg",
+  "titolo": "Senza vergogna: il leghista napoletano regala a Salvini la maglia con il 10 di Maradona",
+  "link": "https://www.vesuviolive.it/ultime-notizie/politica/548979-senza-vergogna-il-leghista-napoletano-regala-a-salvini-la-maglia-con-il-10-di-maradona/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 12:31:52 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/n9TVfoZvlf1gHXsI0I4gI6ziPvCmD38KlmE2CNbA.jpg",
+  "titolo": "Nasconde donna morta in una botola, arrestato 18enne a Somma Vesuviana",
+  "link": "https://www.ilfattovesuviano.it/2026/12/nasconde-donna-morta-in-una-botola-arrestato-18enne-a-somma-vesuviana",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 12:30:00 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/volevo-solo-spaventare-chi-abuso-di-me-da-ragazzino-crolla-il-killer-del-bidello-ma-i-pm-non-gli-credono-lzg5.jpg",
+  "titolo": "Marigliano, ‘Volevo solo spaventarlo, aveva abusato di me da ragazzino»: crolla il killer del bidello, ma i pm non gli credono",
+  "link": "https://www.cronachedellacampania.it/2026/12/marigliano-volevo-solo-spaventarlo-aveva-abusato-me-ragazzino/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 10 Dec 2026 12:28:37 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-13.26.11-1024x662.png",
+  "titolo": "Morta a 10 anni per un rogo in casa, il racconto struggente del nonno",
+  "link": "https://www.metropolisweb.it/2026/12/10/morta-a-10-anni-per-un-rogo-in-casa-il-racconto-struggente-del-nonno/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 12:27:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/parchetto-de-nicola-via-tironi-2026-1024x736.jpg",
+  "titolo": "Torre del Greco, il sogno di De Nicola diventa realtà: aperto il parchetto di via Tironi | VIDEO",
+  "link": "https://www.metropolisweb.it/2026/12/10/torre-del-greco-il-sogno-di-de-nicola-diventa-realta-aperto-il-parchetto-di-via-tironi/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 12:27:03 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Omovies2026_sirenaqueer-1024x698.jpeg",
+  "titolo": "OMOVIES Film Festival 2026, il cinema queer prende la scena a Napoli e Giugliano",
+  "link": "https://www.metropolisweb.it/2026/12/10/omovies-film-festival-2026-il-cinema-queer-prende-la-scena-a-napoli-e-giugliano/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 12:10:48 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fspedizione-punitiva-in-costiera-vittima-aggredita-con-una-mazza-8-giovani-nei-guai%2F&action_name=Spedizione%20punitiva%20in%20costiera%2C%20vittima%20aggredita%20con%20una%20mazza%3A%208%20giovani%20nei%20guai&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Spedizione punitiva in costiera, vittima aggredita con una mazza: 8 giovani nei guai",
+  "link": "https://internapoli.it/spedizione-punitiva-in-costiera-vittima-aggredita-con-una-mazza-8-giovani-nei-guai/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 12:00:33 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/e57ffdde7efc6a03c66ba68df21ef459.jpg",
+  "titolo": "Falso in bilancio, rinvio a giudizio per la Società Sportiva Calcio Napoli",
+  "link": "https://www.metropolisweb.it/2026/12/10/falso-in-bilancio-rinvio-a-giudizio-per-la-societa-sportiva-calcio-napoli/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 12:00:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/6W9pAwCa43tu4Kj5dfx8k0GWHLa2s0s9jblnBPnd.jpg",
+  "titolo": "Esplode bancomat, incasso portato via e residenti svegliati nella notte",
+  "link": "https://www.ilfattovesuviano.it/2026/12/esplode-bancomat-incasso-portato-via-e-residenti-svegliati-nella-notte",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/La-premiazione-del-Caseificio-Perrusio-1024x663.jpeg",
+  "titolo": "Il Caseificio Perrusio vince il Trofeo Fernando De Gennaro",
+  "link": "https://www.metropolisweb.it/2026/12/10/il-caseificio-perrusio-vince-il-trofeo-fernando-de-gennaro/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:59:24 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-09-alle-17.39.10-1024x668.png",
+  "titolo": "Bidello ucciso, l’assassino: “Mi aveva violentato da piccolo”",
+  "link": "https://www.metropolisweb.it/2026/12/10/bidello-ucciso-mi-aveva-violentato-da-piccolo/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:49:50 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/antonio-prete.png",
+  "titolo": "Anziana trovata morta in una botola, in carcere 18enne di Somma Vesuviana",
+  "link": "https://www.ilmediano.com/anziana-trovata-morta-in-una-botola-in-carcere-18enne-di-somma-vesuviana/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 11:36:39 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-12.34.31-1024x623.png",
+  "titolo": "Castellammare. Villaggio della Befana in villa Gabola e sul lungomare",
+  "link": "https://www.metropolisweb.it/2026/12/10/castellammare-villaggio-della-befana-in-villa-gabola-e-sul-lungomare/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:35:48 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/10/tempesta-allerta-meteo.jpg",
+  "titolo": "ALLERTA METEO in Campania, tornano forti temporali e allagamenti: da quando",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548977-allerta-meteo-campania-venerdi-11-novembre-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 11:34:13 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/nAPyjyZAQMFmRTYGwyA78JzDxm2P3U18cqT7JIz8.jpg",
+  "titolo": "Incidente mortale a Saviano, la vittima è un 44enne di Carbonara di Nola",
+  "link": "https://www.ilfattovesuviano.it/2026/12/incidente-mortale-a-saviano-la-vittima-e-un-44enne-di-carbonara-di-nola",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 11:30:00 +0000",
+  "comuni": [
+   "Nola",
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/marigliano-o-6tej.jpg",
+  "titolo": "Marigliano, omicidio Menna: l’assassino ha cercato di distruggere le tracce",
+  "link": "https://www.cronachedellacampania.it/2026/12/marigliano-omicidio-menna-lassassino-ha-cercato-distruggere/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 10 Dec 2026 11:22:08 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2025/02/influenza-febbre.jpg",
+  "titolo": "Arriva Perijove, la nuova variante del Covid-19. Tra febbre, tosse e naso chiuso: i sintomi",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548972-influenza-nuova-variante-covid-19-perijove-canadese/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 11:17:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-12.11.18-1024x871.png",
+  "titolo": "Torre del Greco, Quattro Altari nel patrimonio culturale immateriale campano",
+  "link": "https://www.metropolisweb.it/2026/12/10/torre-del-greco-quattro-altari-nel-patrimonio-culturale-immateriale-campano/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:14:05 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/Marigliano-Menna_Sommese.jpg",
+  "titolo": "Ucciso a Marigliano per rapina, la confessione del sospettato: portato in cella per il delitto",
+  "link": "https://www.ilmediano.com/ucciso-a-marigliano-per-rapina-la-confessione-del-sospettato-portato-in-cella-per-il-delitto/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 11:13:44 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-12.04.43-1024x691.png",
+  "titolo": "Fiom: «La riorganizzazione di Leonardo ridimensiona lo stabilimento di Pomigliano»",
+  "link": "https://www.metropolisweb.it/2026/12/10/fiom-la-riorganizzazione-di-leonardo-ridimensiona-lo-stabilimento-di-pomigliano/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:06:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/32_2026_12_10_20261210_001237-1024x768.jpg",
+  "titolo": "Trecento chili di botti pericolosi da Napoli a Palermo",
+  "link": "https://www.metropolisweb.it/2026/12/10/trecento-chili-di-botti-pericolosi-da-napoli-a-palermo/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 11:05:04 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/31668123780650/ambulanza-notte.jpg",
+  "titolo": "Scontro fatale tra due auto: morto un 44enne",
+  "link": "https://www.napolitoday.it/cronaca/incidente-stradale/morto-saviano.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 10 Dec 2026 12:04:40 +0100",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/EEfRnxfhf4pEZaGQYdvdRAGd0klZhmST1u98IR6f.jpg",
+  "titolo": "Omicidio del collaboratore scolastico, ecco chi è il killer reo confesso",
+  "link": "https://www.ilfattovesuviano.it/2026/12/omicidio-del-collaboratore-scolastico-ecco-chi-e-il-killer-reo-confesso",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-11.52.33-1024x627.png",
+  "titolo": "Incidente stradale nel nolano, muore un 44enne",
+  "link": "https://www.metropolisweb.it/2026/12/10/incidente-stradale-nel-nolano-muore-un-44enne/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 10:54:15 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/IMG_3945.jpeg",
+  "titolo": "Pomigliano, secondo raid al negozio “Hype on feet”",
+  "link": "https://www.ilmediano.com/pomigliano-secondo-raid-al-negozio-hype-on-feet/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 10:53:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/03/domenico-caliendo.png",
+  "titolo": "La morte di Domenico, chiuse le indagini: avviso per quattro sanitari",
+  "link": "https://www.metropolisweb.it/2026/12/10/la-morte-di-domenico-chiuse-le-indagini-avviso-per-quattro-sanitari/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 10:35:05 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/12/Carabinieri-Chiaia.jpeg",
+  "titolo": "Napoli piomba indietro di 15 anni: esecuzione in strada in pieno giorno, ucciso 34enne",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-napoli/548936-napoli-piomba-indietro-di-15-anni-esecuzione-in-strada-in-pieno-giorno-ucciso-34enne/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 10:33:24 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/KCXdPgWdCiG1l1SLKqCFuOisbuZ3R4ApIhkgYTvV.jpg",
+  "titolo": "Terribile schianto a Saviano, un morto ed un ferito grave",
+  "link": "https://www.ilfattovesuviano.it/2026/12/terribile-schianto-a-saviano-un-morto-ed-un-ferito-grave",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 10:30:00 +0000",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/incidente-mortale-a-saviano-perde-la-vita-un-44enne-di-carbonara-di-nola-8jgs.jpg",
+  "titolo": "Incidente mortale a Saviano, perde la vita un 44enne di Carbonara di Nola",
+  "link": "https://www.cronachedellacampania.it/2026/12/incidente-mortale-saviano-perde-vita-44enne-carbonara-nola/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 10 Dec 2026 10:24:31 +0000",
+  "comuni": [
+   "Nola",
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1796898205655-818x1024.jpg",
+  "titolo": "Omicidio di Andrea Salvatore Menna a Marigliano: fermato un 40enne pregiudicato",
+  "link": "https://www.laprovinciaonline.info/omicidio-di-andrea-salvatore-menna-a-marigliano-fermato-un-40enne-pregiudicato/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 10:24:20 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-11.15.42-1024x687.png",
+  "titolo": "Unesco: candidatura del presepe nel 2027, canzone napoletana nel 2028",
+  "link": "https://www.metropolisweb.it/2026/12/10/unesco-candidatura-del-presepe-nel-2027-canzone-napoletana-nel-2028/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 10:16:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2025/12/presepe-favoloso.jpg",
+  "titolo": "Spettacolo a Napoli, c’è il Presepe Favoloso con oltre 100 pastori: l’ingresso è gratis",
+  "link": "https://www.vesuviolive.it/eventi/548965-presepe-favoloso-napoli-2027-gratis/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 10:15:43 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Ffine-del-fortapasc-della-camorra-abbattuto-palazzio-fienga%2F&action_name=Fine%20del%20Fortapasc%20della%20camorra%2C%20abbattuto%20Palazzio%20Fienga&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Fine del Fortapasc della camorra, abbattuto Palazzio Fienga",
+  "link": "https://internapoli.it/fine-del-fortapasc-della-camorra-abbattuto-palazzio-fienga/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 10:08:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-09-alle-17.05.28-1024x649.png",
+  "titolo": "Vigili urbani, a Torre del Greco caccia a una nuova guida: 28 candidati per il posto di comandante",
+  "link": "https://www.metropolisweb.it/2026/12/10/vigili-urbani-a-torre-del-greco-caccia-a-una-nuova-guida-28-candidati-per-il-posto-di-comandante/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 10:03:03 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-15.24.22-1024x742.png",
+  "titolo": "Giovane pestato con le mazze in strada a Meta, ci sono 16 indagati | I nomi",
+  "link": "https://www.metropolisweb.it/2026/12/10/pestato-con-le-mazze-in-strada-a-meta-ci-sono-16-indagati-i-nomi/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 10:01:54 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/nola-giovedi-10-dicembre-ore-18-parco-mastrilli-718x1024.png",
+  "titolo": "Andrea Sannino apre oggi da Nola il tour di «Natale Napoletano»",
+  "link": "https://www.laprovinciaonline.info/andrea-sannino-apre-oggi-da-nola-il-tour-di-natale-napoletano/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 10:00:01 +0000",
+  "comuni": [
+   "Nola"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01M3QT8ZCQ4A4MT83BK8RS11EH.jpg",
+  "titolo": "Incendio in casa a Secondigliano, muore bimba di 10 anni",
+  "link": "https://www.ilfattovesuviano.it/2026/12/incendio-in-casa-a-secondigliano-muore-bimba-di-10-anni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-10.55.16-1024x815.png",
+  "titolo": "Stabia Teatro Festival, i premi Annibale Ruccello",
+  "link": "https://www.metropolisweb.it/2026/12/10/stabia-teatro-festival-i-premi-annibale-ruccello/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 09:55:41 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/pacchianelle-01-1024x577.jpg",
+  "titolo": "Vico Equense, la magia delle Pacchianelle si rinnova",
+  "link": "https://www.metropolisweb.it/2026/12/10/vico-equense-la-magia-delle-pacchianelle-si-rinnova/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 09:52:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Scontro-urbano-tra-manifestanti-e-polizia-1024x684.png",
+  "titolo": "Violenza negli stadi: emessi 24 Daspo",
+  "link": "https://www.metropolisweb.it/2026/12/10/violenza-negli-stadi-emessi-24-daspo/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 09:32:39 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1796894923848-1227x1536.jpg",
+  "titolo": "Scontro nella notte a Saviano: muore 44enne, cinque i feriti in via Luca Giordano",
+  "link": "https://www.laprovinciaonline.info/scontro-nella-notte-a-saviano-muore-44enne-cinque-i-feriti-in-via-luca-giordano/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 09:31:40 +0000",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/B2V1VLXOzlBUbV2EEpQRVBZ1FPkKVdpnPUVHVwNu.jpg",
+  "titolo": "Ragazza giù dalla scala della scuola, è grave a Nocera",
+  "link": "https://www.ilfattovesuviano.it/2026/12/ragazza-giu-dalla-scala-della-scuola-e-grave-a-nocera",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/ricercatori-premiati.jpg",
+  "titolo": "Orgoglio napoletano: ricercatori premiati in Italia e nel mondo per la lotta contro i tumori",
+  "link": "https://www.vesuviolive.it/ultime-notizie/548960-napoli-premiati-ricercatori-pascale-buonaiuto-roca/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 09:21:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-20-alle-15.04.27-1024x513.png",
+  "titolo": "Torre Annunziata: FdI porta in Regione la battaglia sugli autobus",
+  "link": "https://www.metropolisweb.it/2026/12/10/torre-annunziata-fdi-porta-in-regione-la-battaglia-sugli-autobus/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 09:18:48 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-10.11.56-1024x683.png",
+  "titolo": "Donna trovata morta, preso 18enne di Somma Vesuviana",
+  "link": "https://www.metropolisweb.it/2026/12/10/donna-trovata-morta-preso-18enne-di-somma-vesuviana/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 09:16:09 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/hreaQMH0UnsyNCGA14nK1oSdZ4BPp59lGJacXShL.jpg",
+  "titolo": "Investito da auto, muore dopo 24 ore di agonia",
+  "link": "https://www.ilfattovesuviano.it/2026/12/investito-da-auto-muore-dopo-24-ore-di-agonia",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/Screenshot_20261210_094548_ChatGPT.jpg",
+  "titolo": "Saviano, schianto nella notte: muore automobilista di Somma. Altri due feriti",
+  "link": "https://www.ilmediano.com/saviano-schianto-notte-muore-automobilista-di-somma-altri-due-feriti/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 08:46:48 +0000",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-09.42.02-1024x623.png",
+  "titolo": "Falsi finanzieri nelle gioiellerie di Salerno: è allarme",
+  "link": "https://www.metropolisweb.it/2026/12/10/falsi-finanzieri-nelle-gioiellerie-di-salerno-e-allarme/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 08:42:41 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/pascale.jpg",
+  "titolo": "Pascale: doppio riconoscimento per giovani ricercatori",
+  "link": "https://www.metropolisweb.it/2026/12/10/pascale-doppio-riconoscimento-per-giovani-ricercatori/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 08:37:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/05/Truffa-Anziani-Generico-1024x576.jpg",
   "titolo": "Da Napoli alla Toscana per la truffa del finto carabiniere",
   "link": "https://www.metropolisweb.it/2026/12/10/da-napoli-alla-toscana-per-la-truffa-del-finto-carabiniere/",
@@ -66,6 +895,17 @@
   "visto": "2026-12-10T08:46:12+00:00"
  },
  {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fincidente-mortale-saviano%2F&action_name=Scontro%20tra%20auto%20nel%20Napoletano%2C%2044enne%20muore%20dopo%20l%26%238217%3Bimpatto&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Scontro tra auto nel Napoletano, 44enne muore dopo l’impatto",
+  "link": "https://internapoli.it/incidente-mortale-saviano/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 07:59:45 +0000",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
   "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fgrave-incidente-in-provincia-di-napoli-tragico-bilancio-ce-una-vittima%2F&action_name=Grave%20incidente%20in%20provincia%20di%20Napoli%2C%20tragico%20bilancio%3A%20c%26%238217%3B%C3%A8%20una%20vittima&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
   "titolo": "Grave incidente in provincia di Napoli, tragico bilancio: c’è una vittima",
   "link": "https://internapoli.it/grave-incidente-in-provincia-di-napoli-tragico-bilancio-ce-una-vittima/",
@@ -102,6 +942,17 @@
   "data": "Thu, 10 Dec 2026 07:30:00 +0000",
   "comuni": [],
   "visto": "2026-12-10T08:46:12+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fomicidio-bidello-a-marigliano-il-killer-lho-ucciso-perche-mi-aveva-stuprato-da-piccolo%2F&action_name=Omicidio%20bidello%20a%20Marigliano%2C%20il%20killer%3A%20%26%238220%3BL%26%238217%3Bho%20ucciso%20perch%C3%A9%20mi%20aveva%20stuprato%20da%20piccolo%26%238221%3B&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Omicidio bidello a Marigliano, il killer: “L’ho ucciso perché mi aveva stuprato da piccolo”",
+  "link": "https://internapoli.it/omicidio-bidello-a-marigliano-il-killer-lho-ucciso-perche-mi-aveva-stuprato-da-piccolo/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 07:28:21 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00"
  },
  {
   "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fomicidio-andrea-menna-a-marigliano-si-costituisce-il-killer-raffaele-sommese%2F&action_name=Omicidio%20Andrea%20Menna%20a%20Marigliano%2C%20si%20costituisce%20il%20killer%20Raffaele%20Sommese&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
