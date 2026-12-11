@@ -1,5 +1,474 @@
 [
  {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/mGLsfvid4MS0v65TwjZFJUrxwcrsLCBlUHbqIBgR.jpg",
+  "titolo": "Ragazza investita mentre va a scuola, è in codice rosso",
+  "link": "https://www.ilfattovesuviano.it/2026/12/ragazza-investita-mentre-va-a-scuola-e-in-codice-rosso",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/08/IMG_0728-1024x679.jpeg",
+  "titolo": "Agguato e auto data alle fiamme a Capaccio Paestum, due arresti per tentato omicidio e rapina",
+  "link": "https://www.metropolisweb.it/2026/12/11/agguato-e-auto-data-alle-fiamme-a-capaccio-paestum-due-arresti-per-tentato-omicidio-e-rapina/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:47:39 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/10/maltempo-vento-mare-agitato.jpg",
+  "titolo": "ANCORA ALLERTA METEO in Campania, venti forti e rischio mareggiate: fino a quando",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549062-allerta-meteo-campania-vento-12-dicembre-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 11:46:06 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-123539-1024x763.png",
+  "titolo": "Quattro cuccioli abbandonati al gelo, salvati dalla polizia locale di Pompei",
+  "link": "https://www.metropolisweb.it/2026/12/11/quattro-cuccioli-abbandonati-al-gelo-salvati-dalla-polizia-locale-di-pompei/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:38:57 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/09/vassallo.png",
+  "titolo": "Omicidio Vassallo, i tre snodi giudiziari del 2027. I fratelli del sindaco: «Ora risposte anche dalla politica»",
+  "link": "https://www.metropolisweb.it/2026/12/11/omicidio-vassallo-i-tre-snodi-giudiziari-del-2027-i-fratelli-del-sindaco-ora-risposte-anche-dalla-politica/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:30:48 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-123011-1024x600.png",
+  "titolo": "Da Stabia e Pompei alla conquista della Germania, i Soul-Food in finale a The Voice",
+  "link": "https://www.metropolisweb.it/2026/12/11/soul-food-the-voice/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:30:37 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/DZhURIM1qjsEHjGhLSSIp5LI31GYmtN959PF2LnB.jpg",
+  "titolo": "Morta in casa, i figli lanciano l'allarme dal Nord",
+  "link": "https://www.ilfattovesuviano.it/2026/12/morta-in-casa-i-figli-lanciano-lallarme-dal-nord",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 11:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/FINE-VITA-1024x576-1-1024x576.jpg",
+  "titolo": "I Vescovi campani scrivono ai consiglieri regionali sulle norme sul fine vita",
+  "link": "https://www.metropolisweb.it/2026/12/11/i-vescovi-campani-scrivono-ai-consiglieri-regionali-sulle-norme-sul-fine-vita/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:29:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/11/0e37d469102b549a07aa025ea672e1a1.jpg",
+  "titolo": "A Santa Maria la Carità la scuola calcio 'Aquilotti Santa Maria' in campo per la solidarietà",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/11/a-pompei-la-scuola-calcio-aquilotti-santa-maria-in-campo-per-la-solidarieta_ef1e4754-5997-46cb-b79a-9794a72f6be4.html",
+  "fonte": "ANSA Campania",
+  "data": "Fri, 11 Dec 2026 12:27:41 +0100",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/la-delegazione-regionale-della-Campania-1024x576.jpeg",
+  "titolo": "“Giù le mani dal cibo vero”: Coldiretti Campania in piazza a Bruxelles",
+  "link": "https://www.metropolisweb.it/2026/12/11/giu-le-mani-dal-cibo-vero-coldiretti-campania-in-piazza-a-bruxelles/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:21:19 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/10/PHOTO-2026-10-19-13-45-31-1024x665.jpg",
+  "titolo": "Terra dei Fuochi, la stretta sui roghi e i traffici illeciti: ripuliti 50 siti nel Napoletano, oltre mille aziende controllate",
+  "link": "https://www.metropolisweb.it/2026/12/11/terra-dei-fuochi-la-stretta-sui-roghi-e-i-traffici-illeciti-ripuliti-50-siti-nel-napoletano-oltre-mille-aziende-controllate/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:19:14 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/01-natale-a-torre-annunziata-3.jpg",
+  "titolo": "Natale a Oplonti 2026: Villaggi di Natale, pista di pattinaggio e concerti gratis. Tutti gli eventi in città",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-annunziata/549047-natale-a-oplonti-2026-tutti-gli-eventi-in-citta/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 11:17:34 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG-20261209-WA0009-1024x769.jpg",
+  "titolo": "Olio Torretta: 60 anni di storia, passione e visione",
+  "link": "https://www.metropolisweb.it/2026/12/11/olio-torretta-60-anni-di-storia-passione-e-visione/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:10:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/10/Screenshot-2026-10-29-184306.png",
+  "titolo": "Torre Annunziata, Casillo: «Un unico lungomare fino a Napoli»",
+  "link": "https://www.metropolisweb.it/2026/12/11/torre-annunziata-casillo-lungomare-unico/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 11:02:38 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Ic8pspaeXqP1OVT2kYb8BKmVPFknsTPiPgvapYxZ.jpg",
+  "titolo": "Si apre la strada e la fogna resta a cielo aperto",
+  "link": "https://www.ilfattovesuviano.it/2026/12/si-apre-la-strada-e-la-fogna-resta-a-cielo-aperto",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fantonia-uccisa-dal-fidanzato-della-nipote-il-18enne-di-somma-vesuviana-lha-colpita-con-calci-e-pugni%2F&action_name=Antonia%20uccisa%20dal%20fidanzato%20della%20nipote%3A%20il%2018enne%20di%20Somma%20Vesuviana%20l%E2%80%99ha%20colpita%20con%20calci%20e%20pugni&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Antonia uccisa dal fidanzato della nipote: il 18enne di Somma Vesuviana l’ha colpita con calci e pugni",
+  "link": "https://internapoli.it/antonia-uccisa-dal-fidanzato-della-nipote-il-18enne-di-somma-vesuviana-lha-colpita-con-calci-e-pugni/",
+  "fonte": "Internapoli",
+  "data": "Fri, 11 Dec 2026 10:57:18 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/c3f19bd8-d99f-4c83-ae02-d46dd4e3da79.webp",
+  "titolo": "Comitati NoAd: “Tutti in piazza sabato 12 dicembre a Roma, anche contro la secessione dei ricchi”",
+  "link": "https://www.vesuvianonews.it/comitati-noad-tutti-in-piazza-sabato-12-dicembre-a-roma-anche-contro-la-secessione-dei-ricchi/",
+  "fonte": "Vesuviano News",
+  "data": "Fri, 11 Dec 2026 10:55:51 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/campo-2.jpg",
+  "titolo": "Campo largo, la forza di avere più voci",
+  "link": "https://www.laprovinciaonline.info/campo-largo-la-forza-di-avere-piu-voci/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 11 Dec 2026 10:53:29 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/antonio-giordano-medaglia.jpeg",
+  "titolo": "È napoletano l’oncologo e genetista di fama mondiale: medaglia e onorificenza",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549048-medaglia-citta-napoli-oncologo-antonio-giordano/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 10:53:27 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/DSC_8006-1068x707.jpg",
+  "titolo": "Il Natale da I Fontana di Somma Vesuviana tra novità in carta e solidarietà",
+  "link": "https://www.laprovinciaonline.info/il-natale-da-i-fontana-di-somma-vesuviana-tra-novita-in-carta-e-solidarieta/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 11 Dec 2026 10:52:35 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/20261210_214734-scaled.jpg",
+  "titolo": "Il Natale da I Fontana di Somma Vesuviana tra novità in carta e solidarietà",
+  "link": "https://www.ilmediano.com/il-natale-da-i-fontana-di-somma-vesuviana-tra-novita-in-carta-e-solidarieta/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 11 Dec 2026 10:50:04 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_3814-1024x713.jpeg",
+  "titolo": "Morto Punch, il piccolo macaco che ha commosso il mondo col suo peluche",
+  "link": "https://www.metropolisweb.it/2026/12/11/morto-punch-il-piccolo-macaco-che-ha-commosso-il-mondo-col-suo-peluche/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 10:32:56 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/EmyhXWZniquWiKj8NbuahKAHxfnBUF5VTE2DJPLm.jpg",
+  "titolo": "Scoperta il botto di Capodanno \"Bomba 100\"",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scoperta-il-botto-di-capodanno-bomba-100",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 10:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/La-22Bomba-10022-dedicata-al-centenario-del-Napoli.jpg",
+  "titolo": "Capodanno, sequestrata la “Bomba 100” dedicata al centenario del Napoli: può distruggere un furgone",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-napoli/549042-capodanno-sequestrata-la-bomba-100-dedicata-al-centenario-del-napoli-puo-distruggere-un-furgone/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 10:29:49 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2024/11/628a87cf99c8d2a636f0ab49c894a90c.jpg",
+  "titolo": "Fincantieri. Ecco il piano per il rilancio di Castellammare",
+  "link": "https://www.metropolisweb.it/2026/12/11/fincantieri-ecco-il-piano-per-il-rilancio-di-castellammare/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 10:28:01 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/images-1.jpeg",
+  "titolo": "Il Pascale scende in piazza a Portici: lunedì 14 dicembre una giornata dedicata alla prevenzione del tumore al seno",
+  "link": "https://www.laprovinciaonline.info/il-pascale-scende-in-piazza-a-portici-lunedi-14-dicembre-una-giornata-dedicata-alla-prevenzione-del-tumore-al-seno/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 11 Dec 2026 10:20:25 +0000",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2020/06/file-linea-1.jpg",
+  "titolo": "Minorenne sui binari, sospesa la Linea 1 a Napoli: la ragazzina è stata ritrovata",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549040-napoli-linea-1-anm-sospesa-minorenne-binari/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 10:07:24 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/va6EswiP9NSYKc5war6n4KTuHdLI5Xr5vBTLl6Bc.jpg",
+  "titolo": "Ragazzini raccolgono rame e legna, è una polveriera",
+  "link": "https://www.ilfattovesuviano.it/2026/12/ragazzini-raccolgono-rame-e-legna-e-una-polveriera",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/CANTANTE-1024x722.png",
+  "titolo": "Flora Vona torna con “Dopo di te”, il nuovo singolo tra emozioni e radici partenopee",
+  "link": "https://www.metropolisweb.it/2026/12/11/flora-vona-torna-con-dopo-di-te-il-nuovo-singolo-tra-emozioni-e-radici-partenopee/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:57:15 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/boscoreale-44enne-arrestato-in-auto-oltre-un-chilo-di-cocaina-16x9-1.jpg",
+  "titolo": "Boscoreale, arrestato 44enne: in auto oltre un chilo di cocaina",
+  "link": "https://www.cronachedellacampania.it/2026/12/boscoreale-arrestato-44enne-in-auto-oltre-un-chilo-di-cocaina/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 11 Dec 2026 09:55:07 +0000",
+  "comuni": [
+   "Boscoreale"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Gemini_Generated_Image_cmhythcmhythcmhy-1024x576.jpeg",
+  "titolo": "Capodanno, sequestrato maxi carico di botti: erano diretti a Castellammare",
+  "link": "https://www.metropolisweb.it/2026/12/11/capodanno-sequestrato-maxi-carico-di-botti-erano-diretti-a-castellammare/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:50:44 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2021/11/edoardo-cosenza.jpeg",
+  "titolo": "Da 1,3 milioni a 80mila euro: l’assessore Cosenza condannato per danno erariale alla Federico II",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-napoli/549035-da-13-milioni-a-80mila-euro-lassessore-cosenza-condannato-per-danno-erariale-alla-federico-ii/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 09:44:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/e809b5ba-f5ee-4a35-adf7-368dd6f3093e_7DB410C2-0BCE-4E77-AF3B-CB31DC41D62D-724x1024.jpeg",
+  "titolo": "Marinetti e Napoli: tre incontri per celebrare il Futurismo",
+  "link": "https://www.ilmediano.com/marinetti-e-napoli-tre-incontri-per-celebrare-il-futurismo/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 11 Dec 2026 09:42:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/boscoreale-tentata-truffa-del-finto-carabiniere-due-uomini-bloccati-16x9-1.jpg",
+  "titolo": "Boscoreale, anziana scopre i truffatori e li fa arrestare",
+  "link": "https://www.cronachedellacampania.it/2026/12/boscoreale-anziana-scopre-i-truffatori-e-li-fa-arrestare/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 11 Dec 2026 09:39:41 +0000",
+  "comuni": [
+   "Boscoreale"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/03/46febc0a-e429-4d4e-b44b-3b3b8269c594.jpeg",
+  "titolo": "Caso Caliendo | L’ospedale dei Colli chiederà i danni a Oppido",
+  "link": "https://www.metropolisweb.it/2026/12/11/caso-caliendo-lospedale-dei-colli-chiedera-i-danni-a-oppido/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:39:24 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/GFrNjSFD6TNFKZC4vKLEC6UWOIP3EbE6m8eigodF.jpg",
+  "titolo": "Scappano dal ristorante senza pagare la cena da 860 euro",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scappano-dal-ristorante-senza-pagare-la-cena-da-860-euro",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/31dfd1d4a1ef8c43dc72886beb9e7802.jpg",
+  "titolo": "Cocaina nella scatola delle scarpe a Boscoreale: arrestato un 44enne",
+  "link": "https://www.metropolisweb.it/2026/12/11/cocaina-nella-scatola-delle-scarpe-a-boscoreale-arrestato-un-44enne/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:29:29 +0000",
+  "comuni": [
+   "Boscoreale"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/9/16/1e654ea218e28202344906a9cb990cbd.jpg",
+  "titolo": "Circumvesuviana: quattro ore di sciopero, servizio serale a rischio mercoledì 16",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/11/circumvesuviana-quattro-ore-di-sciopero-servizio-serale-a-rischio-mercoledi-16_8235d3fa-ac38-4f39-84d1-788f26c9cf2c.html",
+  "fonte": "ANSA Campania",
+  "data": "Fri, 11 Dec 2026 10:26:10 +0100",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/pavone.jpg",
+  "titolo": "Arriva la Fiera degli Animali nel Napoletano tra cavalli, conigli e pavoni: l’ingresso è gratis",
+  "link": "https://www.vesuviolive.it/eventi/549034-fiera-animali-sant-agnello-napoli-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 09:20:17 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/03/Schermata-2025-03-13-alle-11.25.57.png",
+  "titolo": "Boscoreale | Truffa del finto carabiniere: 2 arresti",
+  "link": "https://www.metropolisweb.it/2026/12/11/boscoreale-truffa-del-finto-carabiniere-2-arresti/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:18:23 +0000",
+  "comuni": [
+   "Boscoreale"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-100350-1024x612.png",
+  "titolo": "Delitto Morione | Ucciso nella sua pescheria, colpo di scena in aula",
+  "link": "https://www.metropolisweb.it/2026/12/11/delitto-morione-ucciso-nella-sua-pescheria-colpo-di-scena-in-aula/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 09:05:04 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KCK3N5Q8XZGB875GS2EKHTEP.jpg",
+  "titolo": "Assediati dai ladri, arrivano le forze speciali dei carabinieri",
+  "link": "https://www.ilfattovesuviano.it/2026/12/assediati-dai-ladri-arrivano-le-forze-speciali-dei-carabinieri",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/PHOTO-2026-12-09-16-36-33-1024x685.jpg",
+  "titolo": "Il sogno di “Esuli” credere nel teatro per un futuro nuovo",
+  "link": "https://www.metropolisweb.it/2026/12/11/il-sogno-di-esuli-credere-nel-teatro-per-un-futuro-nuovo/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 08:55:50 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/furto-chiesa-1024x757.png",
+  "titolo": "Sorrento, furto di oggetti sacri nella chiesa del Carmine: arrestata una donna di Boscotrecase",
+  "link": "https://www.metropolisweb.it/2026/12/11/sorrento-furto-di-oggetti-sacri-nella-chiesa-del-carmine-arrestata-una-donna-di-boscotrecase/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 08:55:41 +0000",
+  "comuni": [
+   "Boscotrecase"
+  ],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2020/10/vigili-del-fuoco.jpg",
+  "titolo": "Bimba morta nell’incendio, forse per uno scaldabagno: era a Napoli per stare con il papà",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549032-incendio-napoli-bambina-morta-mamma-coma/",
+  "fonte": "VesuvioLive",
+  "data": "Fri, 11 Dec 2026 08:16:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/05/Schermata-2025-05-29-alle-08.32.00.png",
+  "titolo": "Camorra, Tony Colombo assolto in appello",
+  "link": "https://www.metropolisweb.it/2026/12/11/camorra-tony-colombo-assolto-in-appello/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 08:03:56 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/EzeQNGwfXURMHu9FQPJw5mk8KbAGBlxkTnnhmN5N.jpg",
+  "titolo": "Scoperto con 4 chili di droga e armi: arrestato",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scoperto-con-4-chili-di-droga-e-armi-arrestato",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 08:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
+ },
+ {
   "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Capodanno-ad-Amalfi-1.jpeg",
   "titolo": "#NYEAMALFI 2027: “Il Capodanno più lungo d’Italia” è ad Amalfi con Bianca Atzei, STE, Joshua e Dat Boi Dee",
   "link": "https://www.laprovinciaonline.info/nyeamalfi-2027-il-capodanno-piu-lungo-ditalia-e-ad-amalfi-con-bianca-atzei-ste-joshua-e-dat-boi-dee/",
@@ -18,6 +487,15 @@
   "comuni": [],
   "visto": "2026-12-11T08:00:29+00:00",
   "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/10/f275f5b7347e9c56feb1b737369a6676.jpg",
+  "titolo": "Maxi-blitz contro il clan Nuvoletta-Orlando: 23 arresti",
+  "link": "https://www.metropolisweb.it/2026/12/11/maxi-blitz-contro-il-clan-nuvoletta-orlando-23-arresti/",
+  "fonte": "Metropolis",
+  "data": "Fri, 11 Dec 2026 07:46:09 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T12:17:08+00:00"
  },
  {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/8JYUb4UY6CSe3jb10txmAijglWoby7FOPu3qZbgB.jpg",
