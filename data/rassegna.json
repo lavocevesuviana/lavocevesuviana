@@ -1,5 +1,463 @@
 [
  {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Capodanno-ad-Amalfi-1.jpeg",
+  "titolo": "#NYEAMALFI 2027: “Il Capodanno più lungo d’Italia” è ad Amalfi con Bianca Atzei, STE, Joshua e Dat Boi Dee",
+  "link": "https://www.laprovinciaonline.info/nyeamalfi-2027-il-capodanno-piu-lungo-ditalia-e-ad-amalfi-con-bianca-atzei-ste-joshua-e-dat-boi-dee/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 11 Dec 2026 07:56:43 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/LOCANDINA-PRESENTAZIONE-FINO-AL-GIORNO-PRIMA-18-DICEMBRE-FONDAZIONE-CIRCOLO-ARTISTICO-POLITECNICO.jpg",
+  "titolo": "Napoli: la Fondazione Circolo Artistico Politecnico ETS presenta due importanti appuntamenti",
+  "link": "https://www.laprovinciaonline.info/napoli-la-fondazione-circolo-artistico-politecnico-ets-presenta-due-importanti-appuntamenti/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 11 Dec 2026 07:50:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/8JYUb4UY6CSe3jb10txmAijglWoby7FOPu3qZbgB.jpg",
+  "titolo": "Un 16enne in scooter travolto da auto, è gravissimo",
+  "link": "https://www.ilfattovesuviano.it/2026/12/un-16enen-in-scooter-travolto-da-auto-e-gravissimo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 07:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/HbGRMNSao25Hba8XoMpD0Ol7BGiyWcFrAn9ncbsh.jpg",
+  "titolo": "Giovanni ucciso ai Quartieri dopo una lite: faceva da paciere",
+  "link": "https://www.ilfattovesuviano.it/2026/12/giovanni-ucciso-ai-quartieri-dopo-una-lite-faceva-da-paciere",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 07:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/621562789_10241511146626154_2184633592908805960_n-2-295x300.jpg",
+  "titolo": "“A modo mio”, ecco il nuovo libro di Ciro Castaldo che “capovolge” l’insegnamento della matematica e della fisica",
+  "link": "https://www.loravesuviana.it/news/a-modo-mio-buone-pratiche-costruttiviste-per-una-didattica-fruibile-e-integrata-di-matematica-e-fisica.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Fri, 11 Dec 2026 06:55:11 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/NOLAEVENTO-scaled.jpg",
+  "titolo": "A Nola l’evento “Da Filippo a Giordano – Da Nola agli Infiniti Mondi”",
+  "link": "https://www.ilmediano.com/a-nola-levento-da-filippo-a-giordano-da-nola-agli-infiniti-mondi/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 11 Dec 2026 06:50:04 +0000",
+  "comuni": [
+   "Nola"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/04/piazzapollena1.jpg",
+  "titolo": "Pollena Trocchia, al via gli eventi delle festività natalizie",
+  "link": "https://www.ilmediano.com/pollena-trocchia-al-via-gli-eventi-delle-festivita-natalizie/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 11 Dec 2026 06:36:26 +0000",
+  "comuni": [
+   "Pollena Trocchia"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/images-157-296x300.jpeg",
+  "titolo": "Il killer di Marigliano tradito dagli “occhi di ghiaccio” – Ucciso dopo aver reagito a rapina, fermato un 37enne dopo il lungo interrogatorio in Procura dove si era recato con l’ avvocato",
+  "link": "https://www.loravesuviana.it/news/raffaele-sommese-killer-marigliano.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Fri, 11 Dec 2026 06:16:14 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/09/rinascita-fest.jpeg",
+  "titolo": "Pomigliano d’Arco, dopo il successo estivo torna il Rinascita Winter Fest",
+  "link": "https://www.ilmediano.com/pomigliano-darco-dopo-il-successo-estivo-torna-il-rinascita-winter-fest/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 11 Dec 2026 06:10:38 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KFC0A0MB9KVGK2HW42WF8KAN.jpg",
+  "titolo": "Tony Colombo e la moglie assolti anche in Appello",
+  "link": "https://www.ilfattovesuviano.it/2026/12/tony-colombo-e-la-moglie-assolti-anche-in-appello",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 06:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/fulviobonavitacola.jpg",
+  "titolo": "Emergenza Stellantis – Trasnova ritira i licenziamenti in Campania, cassa integrazione fino ad aprile: la Regione sosterrà il passaggio dei lavoratori ad una nuova compagnia",
+  "link": "https://www.loravesuviana.it/news/emergenza-stellantis-trasnaova.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Fri, 11 Dec 2026 05:34:20 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/4z94IR0swVCmixOOvljsTfXtNWyj57cnO7iSbhOb.jpg",
+  "titolo": "Bus si ribalta sull'A2, 37 feriti e uno grave",
+  "link": "https://www.ilfattovesuviano.it/2026/12/bus-si-ribalta-sulla2-37-feriti-e-uno-grave",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Fri, 11 Dec 2026 05:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/omicidio-paolino-1024x848.png",
+  "titolo": "Castellammare | Ucciso 21 anni fa, condannato il killer dei D’Alessandro",
+  "link": "https://www.metropolisweb.it/2026/12/10/castellammare-ucciso-21-anni-fa-condannato-il-killer-dei-dalessandro/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 22:43:14 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2021/01/1leonardo-atr.jpg",
+  "titolo": "EMERGENZA LEONARDO – Il Sindaco di Pomigliano Lello Russo pronto a convocare un Consiglio straordinario su Leonardo: “il Gruppo faccia chiarezza. Inaccettabile il rischio di perdere vocazione manifatturiera”",
+  "link": "https://www.loravesuviana.it/news/emergenza-leonardo-pomigliano-darco.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Thu, 10 Dec 2026 22:41:40 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/02/gratteri.jpg",
+  "titolo": "Il capo della Procura di Napoli Nicola Gratteri: “Preoccupati dal condono tombale, non vogliamo essere complici ai funerali dello Stato di eventuali prossime vittime”",
+  "link": "https://www.loravesuviana.it/news/nicola-gratteri-su-condono.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Thu, 10 Dec 2026 22:36:21 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/Modello-foto-copertina.png",
+  "titolo": "TT Torre del Greco: partenza sprint in A1 Master, ora weekend di fuoco in casa",
+  "link": "https://www.vesuviolive.it/sport/548964-tt-torre-del-greco-partenza-sprint-in-a1-master-ora-weekend-di-fuoco-in-casa/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 22:30:48 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/maradona.jpg-300x300.webp",
+  "titolo": "POLITICA E PALLONE – Maglia 10 di Maradona a Salvini, Diego jr: “Si lucra per qualche voto”, Paipais e Pisani: “Simbolo della città, non gadget per una passerella politica”",
+  "link": "https://www.loravesuviana.it/news/politica-e-pallone-maglia-10-di-maradona-a-salvini-diego-jr-si-lucra-per-qualche-voto-paipais-e-pisani-simbolo-della-citta-non-gadget-per-una-passerella-politica.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Thu, 10 Dec 2026 22:21:33 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/LraZ2HaUaPoDnmhOOiJw0U8yreXqjNLmezyauwaR.jpg",
+  "titolo": "Bimba morta nell'incendio, la mamma al Cardarelli con ustioni e danni ai polmoni",
+  "link": "https://www.ilfattovesuviano.it/2026/12/bimba-morta-nellincendio-la-mamma-al-cardarelli-con-ustioni-e-danni-ai-polmoni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 22:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/CHIESADISANDOMENICO1.jpg",
+  "titolo": "La lezione di umiltà e di amore per Somma Vesuviana nel ricordo di Antonio De Simone",
+  "link": "https://www.ilmediano.com/la-lezione-di-umilta-e-di-amore-per-somma-vesuviana-nel-ricordo-di-antonio-de-simone/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 21:45:44 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG_0492.jpeg",
+  "titolo": "“Da Filippo a Giordano, da Nola agli Infiniti Mondi”: domani sera la cartapesta guarda alle stelle",
+  "link": "https://www.laprovinciaonline.info/da-filippo-a-giordano-da-nola-agli-infiniti-mondi-domani-sera-la-cartapesta-guarda-alle-stelle/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 21:31:53 +0000",
+  "comuni": [
+   "Nola"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fomicidio-marigliano-tutte-le-contraddizioni-del-killer-la-sua-versione-fa-acqua-da-tutte-le-parti%2F&action_name=Omicidio%20Marigliano%2C%20tutte%20le%20contraddizioni%20del%20killer%3A%20la%20sua%20versione%20fa%20acqua%20da%20tutte%20le%20parti&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Omicidio Marigliano, tutte le contraddizioni del killer: la sua versione fa acqua da tutte le parti",
+  "link": "https://internapoli.it/omicidio-marigliano-tutte-le-contraddizioni-del-killer-la-sua-versione-fa-acqua-da-tutte-le-parti/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 21:26:02 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2022/11/stellantis-sede.jpg",
+  "titolo": "Dramma alla Stellantis di Pomigliano, operaio muore a 47 anni dopo malore",
+  "link": "https://www.ilmediano.com/dramma-alla-stellantis-di-pomigliano-operaio-muore-a-47-anni-dopo-malore/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 10 Dec 2026 21:25:35 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/zJcNv4LHvdnfnsWOLMSBl3UWSNM2IkvOI3Nq09Hs.jpg",
+  "titolo": "Soldi per posti di lavoro mai dati, condannato avvocato",
+  "link": "https://www.ilfattovesuviano.it/2026/12/soldi-per-posti-di-lavoro-mai-dati-condannato-avvocato",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 21:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/k54LNwAJfpy5wR8OfImddwT7OtxlUj99JAnjODKf.jpg",
+  "titolo": "Blitz a San Gennaro Vesuviano, rifiuti abbandonati su un terreno confiscato ai Fabbrocino",
+  "link": "https://www.ilfattovesuviano.it/2026/12/blitz-a-san-gennaro-vesuviano-rifiuti-abbandonati-su-un-terreno-confiscato-ai-fabbrocino",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 20:00:00 +0000",
+  "comuni": [
+   "San Gennaro Vesuviano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/SGXWrweIT2TirAjcbLC2wLfxuz8Pp8SzQVoKsvud.jpg",
+  "titolo": "Violento incidente sull'A1 verso Napoli: un morto e un ferito grave",
+  "link": "https://www.ilfattovesuviano.it/2026/12/violento-incidente-sulla1-verso-napoli-un-morto-e-un-ferito-grave",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 19:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/omicidio-del-bidello-la-procura-smonta-la-confessione-di-occhi-di-ghiaccio-sommese-era-gia-sospettato-fvr2.jpg",
+  "titolo": "Omicidio del bidello, la Procura smonta la confessione di ‘occhi di ghiaccio’: Sommese era già sospettato",
+  "link": "https://www.cronachedellacampania.it/2026/12/omicidio-bidello-procura-smonta-confessione-occhi-ghiaccio/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 10 Dec 2026 19:10:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/LNXXcjhghYFzvq2K237wQplw9JNHPIfrVmXwCyLp.jpg",
+  "titolo": "Jalina uccisa a 10 anni dal rogo in casa, il nonno: \"Mi sono gettato nel fuoco\"",
+  "link": "https://www.ilfattovesuviano.it/2026/12/jalina-uccisa-a-10-anni-dal-rogo-in-casa-il-nonno-mi-sono-gettato-nel-fuoco",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 19:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/97-collaboratori-per-186-istituti-1068x601-2.jpg",
+  "titolo": "Scuole campane senza personale: 97 collaboratori scolastici per 186 istituti",
+  "link": "https://www.laprovinciaonline.info/scuole-campane-senza-personale-97-collaboratori-scolastici-per-186-istituti/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 18:48:36 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Y7wfpfHWnKUsYmgknyM6SIZC3ACR8uupZv3nMpEj.jpg",
+  "titolo": "Il ritiro del Napoli è l'evento più seguito dell'anno in Abruzzo",
+  "link": "https://www.ilfattovesuviano.it/2026/12/il-ritiro-del-napoli-e-levento-piu-seguito-dellanno-in-abruzzo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 18:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fomicidio-marigliano-menna-sorpreso-dal-killer-mentre-era-appartato-con-una-donna%2F&action_name=Omicidio%20di%20Marigliano%2C%20Menna%20sorpreso%20dal%20killer%20mentre%20era%20appartato%20con%20una%20donna&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Omicidio di Marigliano, Menna sorpreso dal killer mentre era appartato con una donna",
+  "link": "https://internapoli.it/omicidio-marigliano-menna-sorpreso-dal-killer-mentre-era-appartato-con-una-donna/",
+  "fonte": "Internapoli",
+  "data": "Thu, 10 Dec 2026 18:28:26 +0000",
+  "comuni": [
+   "Marigliano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Leonardo-Cruciano-scaled.jpeg",
+  "titolo": "Gli effetti speciali del cinema raccontati dal vivo: l’Open Day del Master SFX Make-Up con Leonardo Cruciano",
+  "link": "https://www.laprovinciaonline.info/gli-effetti-speciali-del-cinema-raccontati-dal-vivo-lopen-day-del-master-sfx-make-up-con-leonardo-cruciano/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 18:09:46 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1796923849084-1-1227x1536.jpg",
+  "titolo": "Omicidio Menna a Marigliano: nuovi rilievi sul luogo del delitto dopo il fermo di Raffaele Sommese, 40enne di Somma Vesuviana",
+  "link": "https://www.laprovinciaonline.info/omicidio-menna-a-marigliano-nuovi-rilievi-sul-luogo-del-delitto-dopo-il-fermo-di-raffaele-sommese-40enne-di-somma-vesuviana/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 18:00:42 +0000",
+  "comuni": [
+   "Somma Vesuviana",
+   "Marigliano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/QWEgPfXzGRL3phiIKe1X3oWFlj2nEKkW3381Lu00.jpg",
+  "titolo": "Cagnolina trovata senza vita in strada ed a testa in giù",
+  "link": "https://www.ilfattovesuviano.it/2026/12/cagnolina-trovata-senza-vita-in-strada-ed-a-testa-in-giu",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 18:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Yak0gPDGQNoG8sNFKjHiMTvFRzRAOGO630ZcPbAp.jpg",
+  "titolo": "Smontano auto rubate, due arresti a Striano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/smontano-auto-rubate-due-arresti-a-striano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 17:30:00 +0000",
+  "comuni": [
+   "Striano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/dRGRH6QAZFzyPfKQFXkG5k7QUVEQ7C7vO8mNiGLG.jpg",
+  "titolo": "Travolge scooter, preso il pirata della strada",
+  "link": "https://www.ilfattovesuviano.it/2026/12/travolge-scooter-preso-il-pirata-della-strada",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 17:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/immacolata-2026.jpeg",
+  "titolo": "Migliaia di fedeli in strada, oltre un milione online: l’Immacolata di Torre del Greco fa il giro del mondo",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-del-greco/549018-migliaia-di-fedeli-in-strada-oltre-un-milione-online-limmacolata-di-torre-del-greco-fa-il-giro-del-mondo/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 16:46:36 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-alle-09.55.00-1024x563.png",
+  "titolo": "Sanità territoriale, Campania in ritardo nonostante il Pnrr",
+  "link": "https://www.metropolisweb.it/2026/12/10/sanita-territoriale-campania-in-ritardo-nonostante-il-pnrr/",
+  "fonte": "Metropolis",
+  "data": "Thu, 10 Dec 2026 16:45:14 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/97-collaboratori-per-186-istituti-1068x601-1.jpg",
+  "titolo": "Taglio alle scuole campane, la beffa dei fondi ATA: briciole per i collaboratori e zero risorse per il personale amministrativo",
+  "link": "https://www.laprovinciaonline.info/taglio-alle-scuole-campane-la-beffa-dei-fondi-ata-briciole-per-i-collaboratori-e-zero-risorse-per-il-personale-amministrativo/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 16:44:15 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/sordita-impianti-cocleari-smart-invisibili-chirurgia-robotica-caserta.jpg",
+  "titolo": "Sordità, dagli impianti cocleari smart e invisibili alla chirurgia robotica: a Caserta le nuove frontiere della cura",
+  "link": "https://www.laprovinciaonline.info/sordita-impianti-cocleari-smart-invisibili-chirurgia-robotica-caserta/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 16:40:20 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/sviluppo-territoriale-identita-futuro-legalita-768x1152.jpg",
+  "titolo": "Napoli. Sviluppo territoriale, identità, futuro e legalità: il territorio come motore di sviluppo, cultura e comunità",
+  "link": "https://www.laprovinciaonline.info/sviluppo-territoriale-identita-futuro-legalita/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 16:38:18 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/rifiuti-agricoli-terra-fuochi-1068x801.jpg",
+  "titolo": "Terra dei Fuochi: sequestri di 700 mc di rifiuti da filiere agricole tra Caivano e Villa Literno",
+  "link": "https://www.laprovinciaonline.info/rifiuti-agricoli-terra-fuochi/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 10 Dec 2026 16:36:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/ae5cb77fd8def27a293140944636be2b.jpg",
+  "titolo": "Alla Reggia di Portici 'La lingua del vero. Napoli dal pittoresco al reale'",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/10/alla-reggia-di-portici-la-lingua-del-vero.-napoli-dal-pittoresco-al-reale_20824df0-3e9e-4eac-8cb5-82e3872d662e.html",
+  "fonte": "ANSA Campania",
+  "data": "Thu, 10 Dec 2026 17:17:17 +0100",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-10T16:00:10+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/58602236358233/polizia-13-30.jpg",
+  "titolo": "Furgone parcheggiato sulla rampa di un garage con il portellone aperto: la polizia interviene e arresta due persone",
+  "link": "https://www.napolitoday.it/cronaca/arresti-auto-smontate-striano.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 10 Dec 2026 17:15:00 +0100",
+  "comuni": [
+   "Striano"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/cranio-marcus-venerius.jpg",
+  "titolo": "Chi era Marcus Venerius, la “mummia” di Pompei: veniva dall’Iran ed era tra i più ricchi dell’epoca",
+  "link": "https://www.vesuviolive.it/eventi/549001-pompei-i-resti-di-marcus-venerius-in-mostra-dopo-2000/",
+  "fonte": "VesuvioLive",
+  "data": "Thu, 10 Dec 2026 16:03:10 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/4F5DE2kCtVZJ8YywfUk4E06bLsj27dAfCOXLuNc3.jpg",
+  "titolo": "Accerchiato da 16 giovani e copito in testa con una mazza",
+  "link": "https://www.ilfattovesuviano.it/2026/12/accerchiato-da-16-giovani-e-copito-in-testa-con-una-mazza",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 16:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
+ },
+ {
   "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Foto-di-repertorio-1068x885.jpg",
   "titolo": "Napoli. Controlli dei Carabinieri Forestali ad Agnano. Sequestrato fondo di 1.500 mq e denunciato un uomo per reati ambientali ed edilizi",
   "link": "https://www.laprovinciaonline.info/napoli-controlli-dei-carabinieri-forestali-ad-agnano-sequestrato-fondo-di-1-500-mq-e-denunciato-un-uomo-per-reati-ambientali-ed-edilizi/",
@@ -8,6 +466,15 @@
   "comuni": [],
   "visto": "2026-12-10T16:00:10+00:00",
   "img_provata": true
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/26695643981998/sarah_jane_morris.jpg",
+  "titolo": "DiVino Jazz Festival: torna l’evento che celebra l’incontro tra jazz, vino e territorio alle falde del Vesuvio",
+  "link": "https://www.napolitoday.it/eventi/divino-jazz-festival-2026.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 10 Dec 2026 16:49:38 +0100",
+  "comuni": [],
+  "visto": "2026-12-11T08:00:29+00:00"
  },
  {
   "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/12/giocattoli.jpg",
@@ -36,18 +503,6 @@
   "data": "Thu, 10 Dec 2026 15:30:00 +0000",
   "comuni": [],
   "visto": "2026-12-10T16:00:10+00:00"
- },
- {
-  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/ae5cb77fd8def27a293140944636be2b.jpg",
-  "titolo": "Alla Reggia di Portici 'La lingua del vero. Napoli dal pittoresco al reale'",
-  "link": "https://www.ansa.it/campania/notizie/2026/12/10/alla-reggia-di-portici-la-lingua-del-vero.-napoli-dal-pittoresco-al-reale_20824df0-3e9e-4eac-8cb5-82e3872d662e.html",
-  "fonte": "ANSA Campania",
-  "data": "Thu, 10 Dec 2026 16:19:05 +0100",
-  "comuni": [
-   "Portici"
-  ],
-  "visto": "2026-12-10T16:00:10+00:00",
-  "img_provata": true
  },
  {
   "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/07/Festa-dei-Quattro-Altari.jpg",
@@ -126,8 +581,8 @@
   "img_provata": true
  },
  {
-  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-15.38.12-1024x577.png",
-  "titolo": "Castellammare. Svelati gli affreschi inediti di Villa San Marco",
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-174751-1024x632.png",
+  "titolo": "Il mito di Eracle e dello Scoglio di Rovigliano in un affresco del Museo Archeologico di Stabia",
   "link": "https://www.metropolisweb.it/2026/12/10/castellammare-svelati-gli-affreschi-inediti-di-villa-san-marco/",
   "fonte": "Metropolis",
   "data": "Thu, 10 Dec 2026 14:39:27 +0000",
@@ -135,6 +590,17 @@
    "Castellammare di Stabia"
   ],
   "visto": "2026-12-10T16:00:10+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/y9gwkK4ixPgBDS7GExDnVoCvoe23EX3dYWKQgfdn.jpg",
+  "titolo": "Poggiomarino, “Natale in allegria”: una mattinata di festa e solidarietà dedicata ai bambini del territorio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/poggiomarino-natale-in-allegria-una-mattinata-di-festa-e-solidarieta-dedicata-ai-bambini-del-territorio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 10 Dec 2026 14:30:00 +0000",
+  "comuni": [
+   "Poggiomarino"
+  ],
+  "visto": "2026-12-11T08:00:29+00:00"
  },
  {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/ssrqBwOJRpyeDqOY8K5ctimwjsM6sSA1NjjZJIfy.jpg",
@@ -682,7 +1148,7 @@
  },
  {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-10-alle-15.24.22-1024x742.png",
-  "titolo": "Giovane pestato con le mazze in strada a Meta, ci sono 16 indagati | I nomi",
+  "titolo": "Giovane pestato con le mazze in strada a Meta, ci sono 14 indagati | I nomi",
   "link": "https://www.metropolisweb.it/2026/12/10/pestato-con-le-mazze-in-strada-a-meta-ci-sono-16-indagati-i-nomi/",
   "fonte": "Metropolis",
   "data": "Thu, 10 Dec 2026 10:01:54 +0000",
