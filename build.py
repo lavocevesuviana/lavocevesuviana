@@ -52,8 +52,15 @@ def md(testo):
         b = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', b)
         b = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", b)
         b = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", b)
+        righe = b.split("\n")
         if b.startswith("## "):
             out.append("<h2>%s</h2>" % b[3:])
+        elif all(r.strip().startswith("- ") for r in righe):
+            # Un blocco in cui ogni riga comincia con un trattino e' un elenco
+            # puntato: lo rendiamo come tale invece di appiattirlo in un unico
+            # paragrafo pieno di trattini.
+            voci = "".join("<li>%s</li>" % r.strip()[2:].strip() for r in righe)
+            out.append("<ul>%s</ul>" % voci)
         else:
             # un a-capo singolo dentro un paragrafo e' solo spazio: chi scrive
             # manda a capo per comodita', non per andare a capo davvero.
