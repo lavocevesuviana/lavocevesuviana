@@ -1,5 +1,626 @@
 [
  {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/07/logo.jpg",
+  "titolo": "Anche la Regione Emilia-Romagna propone il ricorso sulle Intese",
+  "link": "https://www.vesuvianonews.it/anche-la-regione-emilia-romagna-propone-il-ricorso-sulle-intese/",
+  "fonte": "Vesuviano News",
+  "data": "Wed, 23 Dec 2026 15:36:56 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/QWEZEO7pWnzlXhkCU2mm140n7pvCIjCuGOfsruZF.jpg",
+  "titolo": "Pericolosi per i consumatori: panettoni ritirati dagli scaffali",
+  "link": "https://www.ilfattovesuviano.it/2026/12/pericolosi-per-i-consumatori-panettoni-ritirati-dagli-scaffali",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 15:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-16.16.20-1024x660.png",
+  "titolo": "Castellammare | Ecco la Ztl per lo Struscio: vietati i brindisi",
+  "link": "https://www.metropolisweb.it/2026/12/23/castellammare-ecco-la-ztl-per-lo-struscio-vietati-i-brindisi/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 15:20:46 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "",
+  "titolo": "Formazione professionale a Napoli: oltre la teoria, la spinta dei laboratori e dei tutor sul campo",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549577-formazione-professionale-napoli/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 15:12:49 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/tribunale-torre-1-1024x683.jpg",
+  "titolo": "Pompei. Falso carabiniere e perito, sottraggono a una donna 10mila euro",
+  "link": "https://www.metropolisweb.it/2026/12/23/pompei-falso-carabiniere-e-perito-sottraggono-a-una-donna-10mila-euro/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 15:11:59 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/lavori-vasche-sarno-1024x668.png",
+  "titolo": "Partono i lavori a Sarno per recuperare le vasche distrutte dalla frana del 1998",
+  "link": "https://www.metropolisweb.it/2026/12/23/partono-i-lavori-a-sarno-per-recuperare-le-vasche-distrutte-dalla-frana-del-1998/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 15:05:54 +0000",
+  "comuni": [
+   "Sarno"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/S5bmzVaQ0yWFeEb7ZtR2kJM9v56IMPoYKj25sz7Z.jpg",
+  "titolo": "Rubato tutto il rame dal Parcheggio Brin: non funziona più nulla",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rubato-tutto-il-rame-dal-parcheggio-brin-non-funziona-piu-nulla",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 15:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG_0889-300x200.jpeg",
+  "titolo": "POMPEI, UNA CITTÀ DA VIVERE E NON SOLO DA VISITARE: PRESENTATO IL PROGETTO “POMPEI DESTINATION DEVELOPMENT” A ISTITUZIONI, IMPRENDITORI, PROFESSIONISTI E MONDO DELLA CULTURA",
+  "link": "https://www.laprovinciaonline.info/pompei-una-citta-da-vivere-e-non-solo-da-visitare-presentato-il-progetto-pompei-destination-development-a-istituzioni-imprenditori-professionisti-e-mondo-della-cultura/",
+  "fonte": "La Provincia Online",
+  "data": "Wed, 23 Dec 2026 14:48:04 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/06/Screenshot-2026-06-03-alle-20.30.38-1024x754.png",
+  "titolo": "Ucciso e fatto sparire, la moglie di Vorraro: «Ora voglio giustizia»",
+  "link": "https://www.metropolisweb.it/2026/12/23/ucciso-e-fatto-sparire-la-moglie-di-vorraro-ora-voglio-giustizia/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 14:45:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/al-teatro-karol-arriva-a-figliata-omaggio-a-raffaele-viviani-16x9-1.jpg",
+  "titolo": "Al Teatro Karol arriva «’A figliata», omaggio a Raffaele Viviani",
+  "link": "https://www.cronachedellacampania.it/2026/12/al-teatro-karol-arriva-a-figliata-omaggio-a-raffaele-viviani/",
+  "fonte": "Cronache della Campania",
+  "data": "Wed, 23 Dec 2026 14:20:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-15.03.32-1024x567.png",
+  "titolo": "Studenti chiamano il 112, sventato raid in una scuola",
+  "link": "https://www.metropolisweb.it/2026/12/23/studenti-chiamano-il-112-sventato-raid-in-una-scuola/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 14:05:55 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-14.34.58-1024x628.png",
+  "titolo": "Tragedia a un giorno dalla Vigilia: colto da malore in strada, muore a 63 anni",
+  "link": "https://www.metropolisweb.it/2026/12/23/tragedia-a-un-giorno-dalla-vigilia-colto-da-malore-in-strada-muore-a-63-anni/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 14:02:11 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/4hUqWvVYm2343PUdZBIfcppQM3G1kfCgaWrBgGf1.jpg",
+  "titolo": "Intubatp per 5 mesi al Santobono: ora sta bene",
+  "link": "https://www.ilfattovesuviano.it/2026/12/intubatp-per-5-mesi-al-santobono-ora-sta-bene",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 14:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-14.22.28-1024x535.png",
+  "titolo": "Casola | il 28-29-30 dicembre arriva il Villaggio di Natale presso il Giardino di Dodò",
+  "link": "https://www.metropolisweb.it/2026/12/23/casola-il-28-29-30-dicembre-arriva-il-villaggio-di-natale-presso-il-giardino-di-dodo/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 13:32:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/2MknsC9VxxGGMB1WVHJBRTugZJCMwt4LFSvXYtUz.jpg",
+  "titolo": "Droga e musica alta al rave party: scatta il blitz",
+  "link": "https://www.ilfattovesuviano.it/2026/12/droga-e-musica-alta-al-rave-party-scatta-il-blitz",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 13:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/Concerto-Di-Natale-Duomo.jpg",
+  "titolo": "Meraviglia a Napoli, arriva il Concerto di Natale al Duomo di Napoli: l’ingresso è gratis",
+  "link": "https://www.vesuviolive.it/eventi/549563-concerto-natale-duomo-napoli-dicembre-2026-gratis/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 13:27:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-14.17.03-1024x696.png",
+  "titolo": "Lettere | Un presepe vivente a Borgo San Nicola",
+  "link": "https://www.metropolisweb.it/2026/12/23/lettere-un-presepe-vivente-a-borgo-san-nicola/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 13:17:59 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-14.06.23-1.png",
+  "titolo": "Gragnano | Scrive libro sulla lotta al cancro e dona 4mila euro alla ricerca",
+  "link": "https://www.metropolisweb.it/2026/12/23/gragnano-scrive-libro-sulla-lotta-al-cancro-e-dona-4mila-euro-alla-ricerca/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 13:07:43 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2021/07/Palazzo-mediceo1.jpg",
+  "titolo": "“Amore e Bellezza”, le voci del San Carlo incantano Ottaviano: concerto gratuito al Palazzo Mediceo",
+  "link": "https://www.vesuviolive.it/eventi/549562-ottaviano-amore-e-bellezza-il-coro-del-san-carlo-celebra-napoli/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 13:02:06 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/g0QjgKlKlaLyrdItd3p0QKBp8ZfujC9OqDytNu53.jpg",
+  "titolo": "Cenone della Vigilia, i Nas sospendono tre attività",
+  "link": "https://www.ilfattovesuviano.it/2026/12/cenone-della-vigilia-i-nas-sospendono-tre-attivita",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 13:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-alle-13.50.30-1024x544.png",
+  "titolo": "Scippato il telefono a una donna incinta con le foto del figlioletto morto: «È l’unico ricordo che ho»",
+  "link": "https://www.metropolisweb.it/2026/12/23/scippato-il-telefono-a-una-donna-incinta-con-le-foto-del-figlio-morto-e-lunico-ricordo-che-ho/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 12:55:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/11/c996b92fd36fb214f5d8204c7de06610.jpg",
+  "titolo": "Sant’Antonio Abate: Alfa, Corona e Circo Nero per la vigilia di Capodanno",
+  "link": "https://www.metropolisweb.it/2026/12/23/santantonio-abate-alfa-corona-e-circo-nero-per-la-vigilia-di-capodanno/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 12:50:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-13.38.03-1024x874.png",
+  "titolo": "Vico Equense | L’allarme di Europa Verde: «Rischio sicurezza a Seiano»",
+  "link": "https://www.metropolisweb.it/2026/12/23/vico-equense-lallarme-di-europa-verde-rischio-sicurezza-a-seiano/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 12:41:50 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn.positanonews.it/photogallery_new/images/2026/12/giuseppe-ercolano-presepe-penisola-sorrentina-3477961.jpg",
+  "titolo": "Penisola Sorrentina, il maestro presepista Giuseppe Ercolano conquista Roma: le sue opere al Quirinale, a Montecitorio e alla Farnesina",
+  "link": "https://www.positanonews.it/2026/12/penisola-sorrentina-il-maestro-presepista-giuseppe-ercolano-conquista-roma-le-sue-opere-al-quirinale-a-montecitorio-e-alla-farnesina/3871251/",
+  "fonte": "Positano News",
+  "data": "Wed, 23 Dec 2026 12:41:00 +0000",
+  "comuni": [
+   "Ercolano"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/3HvIKvC51wxVDgMlOnqLPUeUdIK2Vp7mHbRTU4ZS.jpg",
+  "titolo": "Poggioreale, sequestrati 11 cellulari di ultima generazione in carcere",
+  "link": "https://www.ilfattovesuviano.it/2026/12/poggioreale-sequestrati-11-cellulari-di-ultima-generazione-in-carcere",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 12:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/07/carabinieri.jpg",
+  "titolo": "“Mi hanno rovinato la vita”, papà uccide la figlia in strada: è morta accoltellata a 22 anni",
+  "link": "https://www.vesuviolive.it/ultime-notizie/cronaca/549560-ragazza-uccisa-pescara-padre/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 12:26:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KN6S69B7KENPT5H50W5JSA08.jpg",
+  "titolo": "Parlamentare, ecco le classifica dei più presenti in Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/12/parlamentare-ecco-le-classifica-dei-piu-presenti-in-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-alle-12.55.54-1024x683.png",
+  "titolo": "Accoltellata in strada dal padre, muore a 22 anni",
+  "link": "https://www.metropolisweb.it/2026/12/23/accoltellata-in-strada-dal-padre-muore-a-22-anni/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:56:54 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-alle-12.46.53-1024x626.png",
+  "titolo": "Natale solidale, Il Cuore tra le Mani dona giocattoli ai bambini ricoverati",
+  "link": "https://www.metropolisweb.it/2026/12/23/natale-solidale-il-cuore-tra-le-mani-dona-giocattoli-e-dolcezze-ai-bambini-ricoverati/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:51:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/11/Carabinieri-a-Torre-del-Greco.jpeg",
+  "titolo": "Truffe a Torre del Greco, l’emergenza continua: ancora telefonate ad anziani e voci clonate con AI",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-del-greco/549555-truffe-a-torre-del-greco-lemergenza-continua-ancora-telefonate-ad-anziani-e-voci-clonate-con-ai/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 11:47:54 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-alle-12.44.41-1024x457.png",
+  "titolo": "Finto nipote al telefono, l’anziana gli consegna gioielli per 5mila euro",
+  "link": "https://www.metropolisweb.it/2026/12/23/finto-nipote-al-telefono-lanziana-gli-consegna-gioielli-per-5mila-euro/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:46:09 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/jhg-1024x683.jpeg",
+  "titolo": "Dalla celiachia alla genetica, Napoli celebra i pionieri della medicina",
+  "link": "https://www.metropolisweb.it/2026/12/23/dalla-celiachia-alla-genetica-napoli-celebra-i-pionieri-della-medicina/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:40:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/slow-food-assessore-vitiello.jpg",
+  "titolo": "Mercato della Terra a Torre del Greco, i sapori vesuviani tornano in Villa: “Già a lavoro per il 2027”",
+  "link": "https://www.vesuviolive.it/eventi/549520-torna-il-mercato-della-terra-a-torre-del-greco/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 11:35:56 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1798024310528-scaled.jpg",
+  "titolo": "Rapido 904, 42 anni dopo la testimonianza di Olga Calvanese: «Da allora il Natale fu vestito a lutto»",
+  "link": "https://www.laprovinciaonline.info/rapido-904-42-anni-dopo-la-testimonianza-di-olga-calvanese-da-allora-il-natale-fu-vestito-a-lutto/",
+  "fonte": "La Provincia Online",
+  "data": "Wed, 23 Dec 2026 11:34:11 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-12.31.34-1024x682.png",
+  "titolo": "Natale a tavola, gli italiani spendono 3 miliardi",
+  "link": "https://www.metropolisweb.it/2026/12/23/natale-a-tavola-gli-italiani-spendono-3-miliardi/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:32:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KFT7A6XHQG761QM4DWJHACV0.jpg",
+  "titolo": "Il freddo polare è in arrivo a Capodanno",
+  "link": "https://www.ilfattovesuviano.it/2026/12/il-freddo-polare-e-in-arrivo-a-capodanno",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 11:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/Maradona-con-il-neurochirurgo-Leopoldo-Luque.jpg",
+  "titolo": "Maradona è stato ucciso, 6 condannati: “Diego fu abbandonato e lasciato morire”",
+  "link": "https://www.vesuviolive.it/ultime-notizie/cronaca/549547-maradona-e-stato-ucciso-3-condannati-diego-fu-abbandonato-e-lasciato-morire/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 11:28:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/santobono.jpeg",
+  "titolo": "L’eccellenza a Napoli, curata per la prima volta malattia rarissima: salvo bimbo di 5 mesi",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549542-malattia-genetica-rara-bambino-santobono-napoli/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 11:21:18 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-alle-12.05.29-1024x605.png",
+  "titolo": "Melfi, inaugurata la mostra su Ruggero I d’Altavilla: il sarcofago in prestito da Napoli",
+  "link": "https://www.metropolisweb.it/2026/12/23/melfi-inaugurata-la-mostra-su-ruggero-i-daltavilla-il-sarcofago-in-prestito-da-napoli/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:13:30 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Torre-Annunziata-Vigilia-Via-Gino-Alfani-1024x555.webp",
+  "titolo": "Torre Annunziata: Vigilia blindata, Ztl e divieto di bottiglie di vetro",
+  "link": "https://www.metropolisweb.it/2026/12/23/torre-annunziata-vigilia-ztl-via-gino-alfani/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 11:02:56 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/ZwAW6HYEjFflkP1HfGsHwez85ubRWC1SWVGTe1ua.jpg",
+  "titolo": "I ladri entrano in palestra e rubano i regali di Natale dei bambini",
+  "link": "https://www.ilfattovesuviano.it/2026/12/i-ladri-entrano-i-palestra-e-rubano-i-regali-di-natale-dei-bambini",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/protezione-civile-campi-flegrei.jpeg",
+  "titolo": "Terremoto nel Napoletano, scosse di 4.0 e 3.8. Accertamenti in corso: cosa è emerso",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549538-terremoto-campi-flegrei-accertamenti-23-dicembre-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 10:54:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Foto-Apertura-Dolci-di-Natale-1024x757.jpg",
+  "titolo": "La tradizione natalizia resiste nelle vetrine delle pasticcerie della costiera sorrentina",
+  "link": "https://www.metropolisweb.it/2026/12/23/la-tradizione-natalizia-resiste-nelle-vetrine-delle-pasticcerie-della-costiera-sorrentina/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:53:44 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/259527fa-db16-4bdf-9fd1-7cb360dee592-1024x1024.jpeg",
+  "titolo": "Santobono, a Napoli una diagnosi rarissima salva la vita a un neonato di cinque mesi",
+  "link": "https://www.metropolisweb.it/2026/12/23/santobono-a-napoli-una-diagnosi-rarissima-salva-la-vita-a-un-neonato-di-cinque-mesi/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:49:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/07/garzia-antonietta-2026.jpg",
+  "titolo": "Ercolano, bufera sulle nomine nel Nucleo di Valutazione: «Garzia faccia chiarezza»",
+  "link": "https://www.metropolisweb.it/2026/12/23/ercolano-bufera-sulle-nomine-nel-nucleo-di-valutazione-garzia-faccia-chiarezza/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:46:28 +0000",
+  "comuni": [
+   "Ercolano"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/PHOTO-2026-12-22-15-06-08-619x1024.jpeg",
+  "titolo": "Un’arma “su misura” per curare i nostri gatti: la sfida della Federico II contro il carcinoma squamoso",
+  "link": "https://www.metropolisweb.it/2026/12/23/unarma-su-misura-per-curare-i-nostri-gatti-la-sfida-della-federico-ii-contro-il-carcinoma-squamoso/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:35:06 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/poggio.jpg",
+  "titolo": "Blitz a Poggioreale: sequestrati 11 smartphone",
+  "link": "https://www.metropolisweb.it/2026/12/23/blitz-a-poggioreale-sequestrati-11-smartphone/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:22:29 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/bc7c6b0a-110f-4da9-86f5-dde4392b0438-1024x937.jpeg",
+  "titolo": "Pompei, rinasce il Parco della Mamma e del Bambino",
+  "link": "https://www.metropolisweb.it/2026/12/23/pompei-rinasce-il-parco-della-mamma-e-del-bambino/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:21:51 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_7366-1024x768.jpeg",
+  "titolo": "Torre del Greco, inaugurato murale dedicato alla memoria di Vincenzo Ciaravolo | VIDEO",
+  "link": "https://www.metropolisweb.it/2026/12/23/torre-del-greco-inaugurato-murale-dedicato-alla-memoria-di-vincenzo-ciaravolo-video/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 10:19:40 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/covid.jpg",
+  "titolo": "Perijove in aumento. I sintomi: come distinguere la variante Covid di Natale dall’influenza",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549513-variante-covid-perijove-sintomi-influenza/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 10:07:30 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/JJ2DXb4HSfmcrRxpv89sNENzcPaGwdBBabsjKoYq.jpg",
+  "titolo": "Frigo lanciato dal balcone, la scena è virale",
+  "link": "https://www.ilfattovesuviano.it/2026/12/frigo-lanciato-dal-balcone-la-scena-e-virale",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/01/truffa-anziani-1-1024x573.png",
+  "titolo": "Sorrento, truffa da 40mila euro, preso il finto carabiniere",
+  "link": "https://www.metropolisweb.it/2026/12/23/sorrento-truffa-da-40mila-euro-preso-il-finto-carabiniere/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 09:55:15 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-10.40.11-1024x643.png",
+  "titolo": "Castel dell’Ovo riapre al racconto: al via «OVUM»",
+  "link": "https://www.metropolisweb.it/2026/12/23/castel-dellovo-riapre-al-racconto-al-via-ovum/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 09:41:04 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/IMG_2559-1024x737.jpeg",
+  "titolo": "Campi Flegrei, notte di paura: sciame sismico da oltre 70 scosse",
+  "link": "https://www.metropolisweb.it/2026/12/23/campi-flegrei-notte-di-paura-sciame-sismico-da-oltre-70-scosse/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 09:30:23 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/fe0IQds1xWD46taI3YDV5ZinsnHCBWNRZKoQ0c7T.jpg",
+  "titolo": "Forti scosse di magnitudo 4 nella notte: ci sono danni",
+  "link": "https://www.ilfattovesuviano.it/2026/12/forti-scosse-di-magnitudo-4-nella-notte-ci-sono-danni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/06/carabinieri-scientifica.jpg",
+  "titolo": "Ennesimo femminicidio, accoltellata in strada dal marito: è morta una ragazza di 22 anni",
+  "link": "https://www.vesuviolive.it/ultime-notizie/cronaca/549503-femminicidio-pescara-morta-ragazza-accoltellata/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 09:20:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-23-alle-10.16.58-1024x627.png",
+  "titolo": "Scafati, la morte del piccolo Giuseppe: spunta un messaggio dello zio 15enne. «Non l’ho fatto apposta»",
+  "link": "https://www.metropolisweb.it/2026/12/23/scafati-la-morte-del-piccolo-giuseppe-spunta-un-messaggio-dello-zio-15enne-non-lho-fatto-apposta/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 09:17:49 +0000",
+  "comuni": [
+   "Scafati"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/EzeQNGwfXURMHu9FQPJw5mk8KbAGBlxkTnnhmN5N.jpg",
+  "titolo": "Non si ferma all'Alt sull'A16, poi scappa a piedi",
+  "link": "https://www.ilfattovesuviano.it/2026/12/non-si-ferma-allalt-sulla16-poi-scappa-a-piedi",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-133127-1024x613.png",
+  "titolo": "Pompei, Confcommercio lancia l’allarme: «Servono eventi di qualità e parcheggi gratis»",
+  "link": "https://www.metropolisweb.it/2026/12/23/pompei-confcommercio-lancia-lallarme-servono-eventi-di-qualita-e-parcheggi-gratis/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 08:27:03 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fscossa-terremoto-campi-flegrei-pozzuoli-sgombero%2F&action_name=Scosse%20di%20terremoto%20ai%20Campi%20Flegrei%2C%20sgomberato%20un%20palazzo%20a%20Pozzuoli&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Scosse di terremoto ai Campi Flegrei, sgomberato un palazzo a Pozzuoli",
+  "link": "https://internapoli.it/scossa-terremoto-campi-flegrei-pozzuoli-sgombero/",
+  "fonte": "Internapoli",
+  "data": "Wed, 23 Dec 2026 08:17:26 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/terremoto-campi-flegrei.gif",
+  "titolo": "ULTIM’ORA. Altre forti scosse di terremoto ai Campi Flegrei: magnitudo 4.0 e 3.1",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549493-scossa-terremoto-campi-flegrei-oggi-23-dicembre-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 08:15:46 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/terremoto.gif",
+  "titolo": "Trema la terra nel Napoletano, 71 scosse e una sul Vesuvio: la più forte di magnitudo 3.8",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549490-terremoto-campi-flegrei-vesuvio-oggi-22-23-dicembre-2026/",
+  "fonte": "VesuvioLive",
+  "data": "Wed, 23 Dec 2026 08:00:07 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/TCjWmcWTJfcFeujLNThshLFljJEwuvZGGHVLJ9Sw.jpg",
+  "titolo": "Neonato di Scafati morto: si indaga sullo zio di 15 anni",
+  "link": "https://www.ilfattovesuviano.it/2026/12/neonato-di-scafati-morto-si-indaga-sullo-zio-di-15-anni",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Wed, 23 Dec 2026 08:00:00 +0000",
+  "comuni": [
+   "Scafati"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_6600-1024x683.jpeg",
+  "titolo": "La fiera della vergogna non può essere il nuovo neorealismo",
+  "link": "https://www.metropolisweb.it/2026/12/23/svergognata/",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 07:59:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-23T15:42:18+00:00"
+ },
+ {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/01KNPFGW44EZWZAZXK6HYJ1DKS.jpg",
   "titolo": "Cucciolo sbranato da due grossi cani, ferite la padrona e la sorella",
   "link": "https://www.ilfattovesuviano.it/2026/12/cucciolo-sbranato-da-due-grossi-cani-feriti-la-padrona-e-la-sorella",
@@ -36,6 +657,17 @@
   "comuni": [],
   "visto": "2026-12-23T07:54:33+00:00",
   "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/consiglio-comunale-mennella-luigi-ottobre-2026-1024x772.jpg",
+  "titolo": "Bilancio, il giorno della verità a Torre del Greco: In aula 9 sfide a Mennella",
+  "link": "https://www.metropolisweb.it/2026/12/23/bilancio-il-giorno-della-verita-a-torre-del-greco-in-aula-9-sfide-a-mennella/?ta_paidstory",
+  "fonte": "Metropolis",
+  "data": "Wed, 23 Dec 2026 07:01:33 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-23T15:42:18+00:00"
  },
  {
   "img": "https://cdn13.webmaster360.it/2026/12/covers/ERKPyKUlFDSRpMgTN9O3cdnhe9LmicEELiD7JQm4.jpg",
@@ -17525,7 +18157,7 @@
   "visto": "2026-12-09T00:20:29+00:00"
  },
  {
-  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-1-1024x576.jpg",
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-1.jpg",
   "titolo": "Dionisio, l’acustica diventa sostenibile",
   "link": "https://www.metropolisweb.it/2026/12/08/dionisio-lacustica-diventa-sostenibile/",
   "fonte": "Metropolis",
