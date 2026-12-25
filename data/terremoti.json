@@ -1,5 +1,25 @@
 [
  {
+  "data": "2026-12-24T23:24:32.180000",
+  "lat": 40.818667,
+  "lon": 14.431667,
+  "prof": 0.0,
+  "magnitudo": 1.0,
+  "luogo": "Vesuvio",
+  "link": "https://terremoti.ingv.it/event/48402192",
+  "visto": "2026-12-25T00:51:00+00:00"
+ },
+ {
+  "data": "2026-12-24T23:15:37.480000",
+  "lat": 40.819,
+  "lon": 14.430833,
+  "prof": 0.0,
+  "magnitudo": 1.4,
+  "luogo": "Vesuvio",
+  "link": "https://terremoti.ingv.it/event/48402062",
+  "visto": "2026-12-25T00:51:00+00:00"
+ },
+ {
   "data": "2026-12-22T21:03:23.549000",
   "lat": 40.8175,
   "lon": 14.419833,
