@@ -1,5 +1,392 @@
 [
  {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/villaggio-natale-Casola.jpeg",
+  "titolo": "Apre il Villaggio di Natale nel Napoletano con vista sul mare: tra casette e scene da sogno",
+  "link": "https://www.vesuviolive.it/eventi/549613-villaggio-natale-2026-dicembre-casola-informazioni/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 11:36:20 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/ny5GvOcpoSDQJP18yJ05QA6yyHEzgfJmfDX0wLCG.jpg",
+  "titolo": "Gioiellerie svaligiate in 60 secondi: 13 arresti",
+  "link": "https://www.ilfattovesuviano.it/2026/12/gioiellerie-svaligiate-in-60-secondi-13-arresti",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 11:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2022/12/ospedale-santobono.jpg",
+  "titolo": "Auto fuori strada nel giorno di Natale, la tragedia: morto un bimbo di un mese a Napoli",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549620-incidente-neonato-morto-santobono-napoli-cervino/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 11:24:25 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/08/Screenshot-2026-08-11-alle-15.23.01.png",
+  "titolo": "Fiamme in un casolare a Striano, giallo sulle cause del rogo",
+  "link": "https://www.metropolisweb.it/2026/12/28/fiamme-in-un-casolare-a-striano-giallo-sulle-cause-del-rogo/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 11:23:50 +0000",
+  "comuni": [
+   "Striano"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Vincenzo-Barretta-centro-Noesis-1024x768.jpeg",
+  "titolo": "I buoni propositi saranno mai rispettati? Il parere dello psichiatra",
+  "link": "https://www.metropolisweb.it/2026/12/28/i-buoni-propositi-saranno-mai-rispettati-i-parere-dello-psichiatra/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 11:11:36 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/pizzeria-plinio.jpg",
+  "titolo": "Torre Annunziata risponde alle intimidazioni, la Pizzeria Plinio riapre dopo la bomba carta: «La solidarietà della città ci ha dato forza»",
+  "link": "https://www.vesuviolive.it/aree-locali/notizie-di-torre-annunziata/549615-torre-annunziata-riapre-pizzeria-plinio-esplosione/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 11:04:29 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/982302424_4028863790588041_6313393181840234538_n-e1798455791572-1024x650.jpg",
+  "titolo": "Torre Annunziata, la pizzeria riparte dopo la bomba: «Grazie a tutti»",
+  "link": "https://www.metropolisweb.it/2026/12/28/torre-annunziata-la-pizzeria-riparte-dopo-la-bomba-grazie-a-tutti/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 11:00:23 +0000",
+  "comuni": [
+   "Torre Annunziata"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/06/696c3ee3fdaeec163b48414366be7d02.jpg",
+  "titolo": "Caso Sonrisa, dipendenti in cassa integrazione: la pagherà l’Inps",
+  "link": "https://www.metropolisweb.it/2026/12/28/caso-sonrisa-dipendenti-in-cassa-integrazione-la-paghera-linps/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 11:00:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/lYC9cf22DI85evtQ5Dug2rakCDwadVmyxyInhtpd.jpg",
+  "titolo": "Incendio a Striano, brucia un casolare",
+  "link": "https://www.ilfattovesuviano.it/2026/12/incendio-a-striano-brucia-un-casolare",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 11:00:00 +0000",
+  "comuni": [
+   "Striano"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/361785-1024x821.jpeg",
+  "titolo": "“Non sarebbe arrivata a Natale”: ha vissuto altri cinque anni, la memoria di Cira al Pascale",
+  "link": "https://www.metropolisweb.it/2026/12/28/non-sarebbe-arrivata-a-natale-ha-vissuto-altri-cinque-anni-la-memoria-di-cira-al-pascale/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 10:56:11 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "",
+  "titolo": "“Napoli continente africa” la mostra d’arte contemporanea che celebra Neapolis 2500 a Ercolano",
+  "link": "https://www.napolitoday.it/napoli-continente-africa-la-mostra-d-arte-contemporanea-che-celebra-neapolis-2500-a-ercolano-15780830.html",
+  "fonte": "NapoliToday",
+  "data": "Mon, 28 Dec 2026 11:46:43 +0100",
+  "comuni": [
+   "Ercolano"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/PHOTO-2026-12-28-11-31-14-722x1024.jpeg",
+  "titolo": "Gragnano tra storia e religione: guida al culto di San Sebastiano",
+  "link": "https://www.metropolisweb.it/2026/12/28/gragnano-tra-storia-e-religione-guida-al-culto-di-san-sebastiano/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 10:43:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/genitori-concetta-neonata-morta.jpg",
+  "titolo": "Perde la figlia appena nata e il lavoro, l’appello per papà Roberto: “Aiutiamolo a lavorare”",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549610-neonata-morta-villa-betania-papa-lavoro/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 10:34:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/BJcw910sJ57XOR7A0UxJSLFc3YiXrnUVY02f8FIU.jpg",
+  "titolo": "Lorenzo ucciso a 21 anni: una bolletta dietro l'omicidio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/lorenzo-ucciso-a-21-anni-una-bolletta-dietro-lomicidio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 10:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/31523150350531/vigili-del-fuoco-incendio-striano.jpg",
+  "titolo": "Vasto incendio in un casolare nel napoletano: Vigili del fuoco in azione per spegnere le fiamme | VIDEO",
+  "link": "https://www.napolitoday.it/cronaca/incendio-casolare-striano-video.html",
+  "fonte": "NapoliToday",
+  "data": "Mon, 28 Dec 2026 11:20:00 +0100",
+  "comuni": [
+   "Striano"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/wvY4tDEUmNbqRRVwWJ3I2F4ncBnazIUxFappfpIP.jpg",
+  "titolo": "Incidente alla Vigilia, neonato muore al Santobono",
+  "link": "https://www.ilfattovesuviano.it/2026/12/incidente-alla-vigilia-neonato-muore-al-santobono",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/01/epifania-piazza-mercato.jpg",
+  "titolo": "Apre il Villaggio della Befana a Napoli: notte bianca, parata Disney e Fiorellino in concerto",
+  "link": "https://www.vesuviolive.it/eventi/549608-befana-piazza-mercato-2027-villaggio-concerto-gianni-fiorellino/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 09:34:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/carabinieri-1024x667.png",
+  "titolo": "Donna trovata morta in un B&b, fermato un 42enne",
+  "link": "https://www.metropolisweb.it/2026/12/28/donna-trovata-morta-in-un-bb-fermato-un-42enne/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 09:31:28 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/ZoxS08tsPXN2SeTlXMKHfirBoe3TH1zyeuUktZKp.jpg",
+  "titolo": "Minacciati al belvedere del Vesuvio: «Andate via o vi sparo»",
+  "link": "https://www.ilfattovesuviano.it/2026/12/minacciati-al-belvedere-del-vesuvio-andate-via-o-vi-sparo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/vesuvio-e-pizza-ai-pomodorini-del-piennolo-il-vulcano-entra-nel-piatto-16x9-1.jpg",
+  "titolo": "Vesuvio e pizza con pomodorini del Piennolo: il territorio nel piatto",
+  "link": "https://www.cronachedellacampania.it/2026/12/vesuvio-pizza-pomodorini-piennolo-vulcano-entra-piatto/",
+  "fonte": "Cronache della Campania",
+  "data": "Mon, 28 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2015/12/logo-2.png",
+  "titolo": "Capodanno: perché i buoni propositi per l’anno nuovo restano quasi sempre solo propositi? Lo psichiatra risponde",
+  "link": "https://www.laprovinciaonline.info/capodanno-perche-i-buoni-propositi-per-lanno-nuovo-restano-quasi-sempre-solo-propositi-lo-psichiatra-risponde/",
+  "fonte": "La Provincia Online",
+  "data": "Mon, 28 Dec 2026 09:20:51 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Alessandro-Iacovelli-1536x1536.jpeg",
+  "titolo": "L’uomo delle grandi indagini arriva a Frosinone: il maggiore Alessandro Iacovelli alla guida del Nucleo Investigativo dei carabinieri",
+  "link": "https://www.laprovinciaonline.info/luomo-delle-grandi-indagini-arriva-a-frosinone-il-maggiore-alessandro-iacovelli-alla-guida-del-nucleo-investigativo-dei-carabinieri/",
+  "fonte": "La Provincia Online",
+  "data": "Mon, 28 Dec 2026 09:14:26 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/kPR55EIhwKYA1THX28DBMM0xE7z2lIeMn45Hi2gi.jpg",
+  "titolo": "Rave party clandestino, fermati 35 giovani",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rave-party-clandestina-fermati-35-giovani",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2023/06/notte-bianca-concerto.jpg",
+  "titolo": "Arriva la Notte Bianca: 3 giorni di shopping, street food, spettacoli e concerti gratis",
+  "link": "https://www.vesuviolive.it/eventi/549605-notte-bianca-caserta-2027-programma/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 08:50:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/furto-farmacia-terzigno-1024x742.png",
+  "titolo": "Il colpo durante le feste, ladri assaltano la farmacia di Terzigno",
+  "link": "https://www.metropolisweb.it/2026/12/28/il-colpo-durante-le-feste-ladri-assaltano-la-farmacia-di-terzigno/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 08:44:27 +0000",
+  "comuni": [
+   "Terzigno"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/11/e747c0d6a9085e90160ad1ecc129093c.jpg",
+  "titolo": "Smantellata la banda delle rapine lampo: 13 indagati tra Napoli e la Puglia",
+  "link": "https://www.metropolisweb.it/2026/12/28/smantellata-la-banda-delle-rapine-lampo-13-indagati-tra-napoli-e-la-puglia/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 08:35:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/06/Screenshot-2026-06-23-alle-08.55.51-1024x728.png",
+  "titolo": "La pista delle scommesse clandestine dietro l’omicidio di un 21enne a Napoli",
+  "link": "https://www.metropolisweb.it/2026/12/28/la-pista-delle-scommesse-clandestine-dietro-lomicidio-di-un-21enne-a-napoli/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 08:13:14 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/06/lorenzo-spasiano-ucciso.png",
+  "titolo": "Lorenzo ucciso sotto casa a 21 anni, svolta sull’omicidio: si indaga su scommesse illegali",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549603-lorenzo-spasiano-ucciso-miano-scommesse/",
+  "fonte": "VesuvioLive",
+  "data": "Mon, 28 Dec 2026 08:10:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/DKC7wbMdIwk5LcYPqQNgXe5sUBXPO3UXbkaIgNBy.jpg",
+  "titolo": "Ruben sparito da agosto, ipotesi sequestro di persona",
+  "link": "https://www.ilfattovesuviano.it/2026/12/ruben-sparito-da-agosto-ipotesi-sequestro-di-persona",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 08:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/09/Schermata-2025-09-09-alle-13.59.31.png",
+  "titolo": "Torre del Greco, il brindisi delle Forze Civiche a villa Macrina: focus sulle periferie",
+  "link": "https://www.metropolisweb.it/2026/12/28/torre-del-greco-il-brindisi-delle-forze-civiche-a-villa-macrina-focus-sulle-periferie/",
+  "fonte": "Metropolis",
+  "data": "Mon, 28 Dec 2026 07:47:26 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/STRUFFOLIPIATTO.jpg",
+  "titolo": "La storia complicata di un dolce natalizio: gli struffoli",
+  "link": "https://www.ilmediano.com/la-storia-complicata-di-un-dolce-natalizio-gli-struffoli/",
+  "fonte": "Il Mediano",
+  "data": "Mon, 28 Dec 2026 07:39:29 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KBP1XRMC7H8JTKNCDJ16FDNB.jpg",
+  "titolo": "Rapina anziana, arrestata una 21enne in Campania",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rapina-anziana-arrestata-una-21enne-in-campania",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 07:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/VETROMILEGIU.jpg",
+  "titolo": "Pollena Trocchia conferisce la cittadinanza onoraria a Giuseppe Vetromile",
+  "link": "https://www.ilmediano.com/pollena-trocchia-conferisce-la-cittadinanza-onoraria-a-giuseppe-vetromile/",
+  "fonte": "Il Mediano",
+  "data": "Mon, 28 Dec 2026 07:28:51 +0000",
+  "comuni": [
+   "Pollena Trocchia"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/FB_IMG_1798404353781.jpg",
+  "titolo": "Riecco i mitici anni ’80 e ’90, a San Giorgio a Cremano Mixed by Erry",
+  "link": "https://www.vesuvianonews.it/riecco-i-mitici-anni-80-e-90-a-san-giorgio-a-cremano-mixed-by-erry/",
+  "fonte": "Vesuviano News",
+  "data": "Mon, 28 Dec 2026 07:10:56 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/UG7FKZebTNN4ap2fabNYK7iuQQwRfGij9g3ZYTdA.jpg",
+  "titolo": "Auto si ribalta sull'A30, ci sono due feriti",
+  "link": "https://www.ilfattovesuviano.it/2026/12/auto-si-ribalta-sulla30-ci-sono-due-feriti",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 07:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/qlKL7GTfrcHUH1bxJxz1idjYoSRWMoejG1vo5LDi.jpg",
+  "titolo": "Il Capodanno a Napoli con Angelina e Mengoni: il programma completo",
+  "link": "https://www.ilfattovesuviano.it/2026/12/il-capodanno-a-napoli-con-angelina-e-mengoni-il-programma-completo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 06:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/7UUfqOcMOBzBcHIOVSm8SjCLYEmRPdiCc290HxpD.jpg",
+  "titolo": "\"Padre Pio era un truffatore\": scoppia la bufera",
+  "link": "https://www.ilfattovesuviano.it/2026/12/padre-pio-era-un-truffatore-scoppia-la-bufera",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Mon, 28 Dec 2026 05:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/962175420_1997864421657122_7408388773482625600_n-1024x683.jpg",
+  "titolo": "Pollena Trocchia conferisce la cittadinanza onoraria a Giuseppe Vetromile. La cerimonia domani alle 18 in aula consiliare.",
+  "link": "https://www.loravesuviana.it/news/pollena-trocchia-conferisce-la-cittadinanza-onoraria-a-giuseppe-vetromile-la-cerimonia-domani-alle-18-in-aula-consiliare.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Mon, 28 Dec 2026 04:25:31 +0000",
+  "comuni": [
+   "Pollena Trocchia"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/farroni2.avif_-300x198.jpeg",
+  "titolo": "A Portici, Fernando Farroni da Casa Riformista passa a Forza Italia: è polemica politica",
+  "link": "https://www.loravesuviana.it/news/fernando-farroni-a-portici-da-casa-riformista-passa-forza-italia.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Mon, 28 Dec 2026 04:13:39 +0000",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-28T11:58:22+00:00"
+ },
+ {
   "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1798411488580-1227x1536.jpg",
   "titolo": "Spaccio nella notte di Natale, arrestata coppia di fidanzati in flagranza",
   "link": "https://www.laprovinciaonline.info/spaccio-nella-notte-di-natale-arrestata-coppia-di-fidanzati-in-flagranza/",
