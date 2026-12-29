@@ -1,5 +1,584 @@
 [
  {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-29-alle-13.44.43-1024x555.png",
+  "titolo": "Napoli, esplosione in un’abitazione per una sospetta fuga di gas: ferito un 62enne, immobile inagibile",
+  "link": "https://www.metropolisweb.it/2026/12/29/napoli-esplosione-via-rua-catalana-fuga-gas-ferito/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 12:47:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-29-alle-13.35.57-1024x573.png",
+  "titolo": "Napoli, bara e trattori in piazza del Plebiscito: gli allevatori bufalini celebrano il «funerale del settore»",
+  "link": "https://www.metropolisweb.it/2026/12/29/napoli-protesta-allevatori-bufalini-funerale-settore-prezzo-latte/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 12:42:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2024/04/Concerto-Piazza-del-Plebiscito-1.jpeg",
+  "titolo": "Capodanno in piazza a Napoli con Peppe Iodice, Sayf e il live di Mengoni: il programma",
+  "link": "https://www.vesuviolive.it/eventi/549666-capodanno-napoli-2027-plebiscito-cantanti-programma/",
+  "fonte": "VesuvioLive",
+  "data": "Tue, 29 Dec 2026 12:38:17 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Cr0uI0Vqjl3A7JUsrM65nIqaRB3PCtjcmWjfdJkE.jpg",
+  "titolo": "Niente carrozzina adatta per Noemi: è bloccata in casa",
+  "link": "https://www.ilfattovesuviano.it/2026/12/niente-carrozzina-adatta-per-noemi-e-bloccata-in-casa",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 12:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/SCAFATI--1024x575.jpeg",
+  "titolo": "Strade colabrodo e cantieri senza controlli, la denuncia di Carotenuto (Scafati Arancione)",
+  "link": "https://www.metropolisweb.it/2026/12/29/strade-colabrodo-e-cantieri-senza-controlli-la-denuncia-di-carotenuto-scafati-arancione/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 12:28:12 +0000",
+  "comuni": [
+   "Scafati"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/tipo-1024x668.jpeg",
+  "titolo": "Capodanno, appello SIMEUP: non lasciare maneggiare fuochi ai bambini",
+  "link": "https://www.metropolisweb.it/2026/12/29/capodanno-appello-simeup-non-lasciare-maneggiare-fuochi-ai-bambini/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 12:15:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/IWQt7zTE1Zxni9NY9PIMfvwV9TjzBylXIH1hzYDy.jpg",
+  "titolo": "Bimba di due anni dona le staminali alla sorella di 5 con la leucemia",
+  "link": "https://www.ilfattovesuviano.it/2026/12/bimba-di-due-anni-dona-le-staminali-alla-sorella-di-5-con-la-leucemia",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 12:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2020/10/Vincenzo-Piscitelli--1210x1536.jpg",
+  "titolo": "Forza Italia spaccata a Somma Vesuviana, Piscitelli sbotta: «Senza confronto con la base non si è leader»",
+  "link": "https://www.laprovinciaonline.info/forza-italia-spaccata-a-somma-vesuviana-piscitelli-sbotta-senza-confronto-con-la-base-non-si-e-leader/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 29 Dec 2026 11:56:35 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/antonio-starita.png",
+  "titolo": "L’arte di Napoli fino a Bangkok e New York, addio al maestro pizzaiolo Starita: i funerali",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549663-napoli-funerali-antonio-starita-pizzaiolo-materdei/",
+  "fonte": "VesuvioLive",
+  "data": "Tue, 29 Dec 2026 11:42:17 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/finanza-caffe.jpg",
+  "titolo": "Caffè rubato e venduto alle torrefazioni con sconti del 35%: scattano 15 misure cautelari",
+  "link": "https://www.ilmediano.com/caffe-rubato-e-venduto-alle-torrefazioni-con-sconti-del-35-scattano-15-misure-cautelari/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 29 Dec 2026 11:37:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-9-1024x576.jpg",
+  "titolo": "Eazze D1 Air, cinema ovunque senza presa",
+  "link": "https://www.metropolisweb.it/2026/12/29/eazze-d1-air-cinema-ovunque-senza-presa/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:30:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/5RbrV3gd25hARCxGIfq8YZ8w7uy56yq6ewY5gUVa.jpg",
+  "titolo": "Rubate dieci tonnellate di caffè: 15 misure cautelari",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rubate-dieci-tonnellate-di-caffe-15-misure-cautelari",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 11:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Foto-Apertura-1024x575.jpg",
+  "titolo": "Com’è cambiata la notte di San Silvestro",
+  "link": "https://www.metropolisweb.it/2026/12/29/come-e-cambiata-la-notte-di-san-silvestro/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:20:39 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/vasca-1024x768.png",
+  "titolo": "Patto tra Comune di Terzigno e Parco Vesuvio per il recupero della vasca antincendio",
+  "link": "https://www.metropolisweb.it/2026/12/29/patto-tra-comune-di-terzigno-e-parco-vesuvio-per-il-recupero-della-vasca-antincendio/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:16:46 +0000",
+  "comuni": [
+   "Terzigno"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2015/12/logo-2.png",
+  "titolo": "Napoli, Sistema Trasporti: «Pochi controlli su chi trasporta senza autorizzazione»",
+  "link": "https://www.laprovinciaonline.info/napoli-sistema-trasporti-pochi-controlli-su-chi-trasporta-senza-autorizzazione/",
+  "fonte": "La Provincia Online",
+  "data": "Tue, 29 Dec 2026 11:16:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-8-1024x576.jpg",
+  "titolo": "F800, la dashcam con quattro occhi sempre di guardia",
+  "link": "https://www.metropolisweb.it/2026/12/29/f800-dashcam/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:16:30 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Concerto-per-un-Giorno-di-Festa-1024x576.jpg",
+  "titolo": "Si chiude con successo la rassegna Autunno Musicale",
+  "link": "https://www.metropolisweb.it/2026/12/29/si-chiude-con-successo-la-rassegna-autunno-musicale/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:06:42 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/09/terra-dei-fuochi-1024x576.jpg",
+  "titolo": "Terra dei Fuochi, da Città Metropolitana 800mila euro per la videosorveglianza",
+  "link": "https://www.metropolisweb.it/2026/12/29/terra-dei-fuochi-da-citta-metropolitana-800mila-euro-per-la-videosorveglianza/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:04:54 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/sito-pan-7-1024x576.jpg",
+  "titolo": "PD200W, tripla identità sonora",
+  "link": "https://www.metropolisweb.it/2026/12/29/pd200w-tripla-identita-sonora/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 11:00:23 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/UC5qomr1zbQ3a1JQqesbmckZgLjPEeJKVzTmrVTf.jpg",
+  "titolo": "Crolla l'albero che reggeva le luminarie di Natale",
+  "link": "https://www.ilfattovesuviano.it/2026/12/crolla-lalbero-che-reggeva-le-luminarie-di-natale",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 11:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/aglianico-taburno-1024x533-1-1024x580.jpg",
+  "titolo": "Presentato il “Manuale d’uso del territorio” e il marchio “Sannio Sostenibile”",
+  "link": "https://www.metropolisweb.it/2026/12/29/presentato-il-manuale-duso-del-territorio-e-il-marchio-sannio-sostenibile/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 10:57:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/andrea-cellule-staminali-santobono.jpg",
+  "titolo": "A Napoli il regalo più bello: Andrea a 2 anni dona le cellule alla sorella malata di leucemia",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549660-santobono-napoli-cellule-staminali-donate-sorella-leucemia/",
+  "fonte": "VesuvioLive",
+  "data": "Tue, 29 Dec 2026 10:46:59 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/5022F19C-36DD-4A05-8411-FA3D6F7E9E76-1024x768.png",
+  "titolo": "Sulle strade italiane 25 morti nel weekend di Natale: uno in Campania",
+  "link": "https://www.metropolisweb.it/2026/12/29/sulle-strade-italiane-25-morti-nel-weekend-di-natale-uno-in-campania/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 10:39:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/11/VINCPISCITELLI-scaled.jpg",
+  "titolo": "FI a Somma, Piscitelli: «La mancata ricomposizione certifica il fallimento della leadership»",
+  "link": "https://www.ilmediano.com/fi-a-somma-piscitelli-la-mancata-ricomposizione-certifica-il-fallimento-della-leadership/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 29 Dec 2026 10:37:50 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/95731ee0d6ffe32d4691cc65a3a05bce.jpg",
+  "titolo": "Da pozzi domestici a simbolo di status, nuova ricerca a Pompei",
+  "link": "https://www.ansa.it/campania/notizie/2026/12/29/da-pozzi-domestici-a-simbolo-di-status-nuova-ricerca-a-pompei_0411d37e-adb5-4add-ab26-5be6b50056fa.html",
+  "fonte": "ANSA Campania",
+  "data": "Tue, 29 Dec 2026 11:31:42 +0100",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/SmJrwWnlXESeNKpknXk5R4OcXzrm9JjPSoAICx9F.jpg",
+  "titolo": "Bombe da mortaio per Capodanno: la scoperta nel Nolano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/bombe-da-mortaio-per-capodanno-la-scoperta-nel-nolano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 10:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Immagine-puteale-fittile.jpg-1024x681.jpeg",
+  "titolo": "I puteali fittili e la vita quotidiana dell’antica Pompei",
+  "link": "https://www.metropolisweb.it/2026/12/29/i-puteali-fittili-e-la-vita-quotidiana-dellantica-pompei/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 10:18:26 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/turisti-napoli-3-1024x593.jpg",
+  "titolo": "Confturismo: 6,9 milioni di italiani in viaggio a Capodanno. Campania in testa alle preferenze",
+  "link": "https://www.metropolisweb.it/2026/12/29/confturismo-69-milioni-di-italiani-in-viaggio-a-capodanno-campania-in-testa-alle-preferenze/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 10:03:40 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/phw8DPk1yGoVqVNBK7xQrnvXwQr2GJJk1pX5ohnv.jpg",
+  "titolo": "Vincenzo malato di Sla, ma gli tolgono l'assegno di cura",
+  "link": "https://www.ilfattovesuviano.it/2026/12/vincenzo-malato-di-sla-ma-gli-tolgono-lassegno-di-cura",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2025/09/Controlli-dei-carabinieri.jpeg",
+  "titolo": "“Vi sciolgo nell’acido”, follia nel Napoletano: uomo insegue figlio e genero con il coltello",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549658-pozzuoli-insegue-coltello-figlio-genero/",
+  "fonte": "VesuvioLive",
+  "data": "Tue, 29 Dec 2026 09:36:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/lm6CPPvJxtXgFFcojvMfQMLUPzkQnjujgMVjxOfV.jpg",
+  "titolo": "Rogo distrugge deposito e due mezzi, ustionato il guardiano",
+  "link": "https://www.ilfattovesuviano.it/2026/12/rogo-distrugge-deposito-e-due-mezzi-ustionato-il-guardiano",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Team-Space-Factory.-Al-centro-Norberto-Salza-Presidente-1024x701.jpg",
+  "titolo": "Space Factory: 2,4 milioni di aumento di capitali da Graded Holding ed Epm",
+  "link": "https://www.metropolisweb.it/2026/12/29/space-factory-24-milioni-di-aumento-di-capitali-da-graded-holding-ed-epm/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 09:29:49 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/festival-dei-bambini-e-delle-culture-san-giuseppe-vesuviano-1024x620.png",
+  "titolo": "Emozioni e successo per il “Festival dei bambini e delle culture” a San Giuseppe Vesuviano",
+  "link": "https://www.metropolisweb.it/2026/12/29/emozioni-e-successo-per-il-festival-dei-bambini-e-delle-culture-a-san-giuseppe-vesuviano/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 09:23:42 +0000",
+  "comuni": [
+   "San Giuseppe Vesuviano"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/1a4f9e26-dfb2-4d70-a1ea-d521861b779e-scaled.jpeg",
+  "titolo": "“La bufala non deve morire”: a Napoli il funerale della mozzarella contro il caro latte",
+  "link": "https://www.ilmediano.com/la-bufala-non-deve-morire-a-napoli-il-funerale-della-mozzarella-contro-il-caro-latte/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 29 Dec 2026 09:12:24 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/05/IMG_0234-1024x563.jpeg",
+  "titolo": "Al Monaldi migrazione si inverte, 200 pazienti da fuori regione per curarsi a Napoli",
+  "link": "https://www.metropolisweb.it/2026/12/29/al-monaldi-migrazione-si-inverte-200-pazienti-da-fuori-regione-per-curarsi-a-napoli/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 09:00:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KBQDRP55SXJDEJXP9ZEND04J.jpg",
+  "titolo": "Scappa contromano al posto di blocco e provoca incidente",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scappa-contromano-al-posto-di-blocco-e-provoca-incidente",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/12/Screenshot-2025-12-17-100135.png",
+  "titolo": "Napoli: due ordigni esplosi davanti abitazione a Scampia, nessun ferito",
+  "link": "https://www.metropolisweb.it/2026/12/29/napoli-due-ordigni-esplosi-davanti-abitazione-a-scampia-nessun-ferito/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 08:58:55 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/Ordigni-brusciano-29.12.2026.jpg",
+  "titolo": "Brusciano, cercano la “bomba 100” e scoprono un arsenale di Capodanno: arrestato 41enne",
+  "link": "https://www.ilmediano.com/brusciano-cercano-la-bomba-100-e-scoprono-un-arsenale-di-capodanno-arrestato-41enne/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 29 Dec 2026 08:57:18 +0000",
+  "comuni": [
+   "Brusciano"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Ordigni-brusciano-29.12.2026-1024x735.jpg",
+  "titolo": "Botti Capodanno: la bomba Napoli 100 in casa, arrestato",
+  "link": "https://www.metropolisweb.it/2026/12/29/botti-capodanno-la-bomba-napoli-100-in-casa-arrestato/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 08:53:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/cc-1024x769.jpg",
+  "titolo": "“Vi devo scannare”: e insegue con coltello il figlio ed il genero",
+  "link": "https://www.metropolisweb.it/2026/12/29/vi-devo-scannare-e-insegue-con-coltello-il-figlio-ed-il-genero/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 08:50:12 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.vesuviolive.it/wp-content/uploads/sites/6/2026/12/starita.png",
+  "titolo": "Napoli perde un altro pezzo di storia: è morto il maestro pizzaiolo Antonio Starita",
+  "link": "https://www.vesuviolive.it/ultime-notizie/549655-napoli-morto-antonio-starita-pizzaiolo/",
+  "fonte": "VesuvioLive",
+  "data": "Tue, 29 Dec 2026 08:49:03 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/A-modo-mio-web.jpeg",
+  "titolo": "A modo mio: una scuola che insegna a imparare senza paura",
+  "link": "https://www.ilmediano.com/a-modo-mio-una-scuola-che-insegna-a-imparare-senza-paura/",
+  "fonte": "Il Mediano",
+  "data": "Tue, 29 Dec 2026 08:43:06 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/20261228_151205-1798480969603.jpg-mcdonald_s__nuova_apertura__80_posti_di_lavoro_e_doppio_mcdrive-300x225.webp",
+  "titolo": "Apre il nuovo ristorante McDonald’s di San Giorgio a Cremano: 40 nuove assunzioni provenienti dal territorio",
+  "link": "https://www.loravesuviana.it/news/apre-il-nuovo-ristorante-mcdonalds-di-san-giorgio-a-cremano.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 08:42:16 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/06/Screenshot-2026-06-11-alle-18.11.43.png",
+  "titolo": "Pompei, la sicurezza che resta nei comunicati: l’affondo del Comitato contro Tortora",
+  "link": "https://www.metropolisweb.it/2026/12/29/pompei-la-sicurezza-che-resta-nei-comunicati-laffondo-del-comitato-contro-tortora/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 08:15:40 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/001-1024x726.png",
+  "titolo": "L’Unione delle Forze Civiche di Torre del Greco illumina Villa Macrina: flash mob simbolico contro il buio delle periferie",
+  "link": "https://www.metropolisweb.it/2026/12/29/lunione-delle-forze-civiche-di-torre-del-greco-illumina-villa-macrina-flash-mob-simbolico-contro-il-buio-delle-periferie/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 08:07:42 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/y0hL4FfMnB3JfzW96Tl58xU6mGP6ClFpM0uEArzn.jpg",
+  "titolo": "Campo Rom demolito: 2,6 milioni di aiuti per affittare case",
+  "link": "https://www.ilfattovesuviano.it/2026/12/campo-rom-demolito-26-milioni-di-aiuti-per-gli-affitti-di-case",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 08:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/Invito-corteo-napoli_29.12.26-847x476-1-300x169.png",
+  "titolo": "Mozzarella di Bufala, il 29 dicembre il corteo funebre degli allevatori a Napoli: sfileranno da Piazza Matteotti per arrivare a Piazza del Plebiscito",
+  "link": "https://www.loravesuviana.it/news/mozzarella-di-bufala-il-29-dicembre-il-corteo-funebre-degli-allevatori-a-napoli-sfileranno-da-piazza-matteotti-per-arrivare-a-piazza-del-plebiscito.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 07:43:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/Presepe-vivente-Pollena-Trocchia-2-300x225.jpeg",
+  "titolo": "Grande successo per la prima edizione del Presepe Vivente nell’incantevole location di Villa di Axius Felix a Pollena Trocchia",
+  "link": "https://www.loravesuviana.it/news/grande-successo-per-la-prima-edizione-del-presepe-vivente-nellincantevole-location-di-villa-di-axius-felix-a-pollena-trocchia.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 07:33:51 +0000",
+  "comuni": [
+   "Pollena Trocchia"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/5fYlPX4kA6FiauvZbI1jRVe1lb7NvT6AOw9eCuqu.jpg",
+  "titolo": "Scatta la cassa integrazione per i dipendenti del Castello delle Cerimonie",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scatta-la-cassa-integrazione-per-i-dipendenti-del-castello-delle-cerimonie",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 07:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/25ea212217496ae1c918054cdb5734b6-1024x683.webp",
+  "titolo": "Canale 21 compie 50 anni, il sindaco Manfredi consegna una targa commemorativa: “E’ un’presidio democratico fondamentale per il territorio”",
+  "link": "https://www.loravesuviana.it/news/canale-21.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 07:27:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/manfredi_4.jpg",
+  "titolo": "Massimiliano Manfredi stila un report di un anno di consiliatura in Regione: “Abbiamo avvicinato i cittadini alle istituzioni e puntato al rilancio dei territori”. Nel 2007 in aula la legge sul “fine vita”",
+  "link": "https://www.loravesuviana.it/news/nel-2007-in-aula-la-legge-sul-fine-vita.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 07:24:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/via-sangennariello-vesuvio-2023-e1798467523988-1024x560.jpg",
+  "titolo": "Torre del Greco, lite in strada a colpi di casco: sfondato il parabrezza di un’auto",
+  "link": "https://www.metropolisweb.it/2026/12/29/torre-del-greco-lite-in-strada-a-colpi-di-casco-sfondato-il-parabrezza-di-unauto/?ta_paidstory",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 07:16:48 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fun-arsenale-da-guerra-pronto-per-capodanno-41enne-aveva-le-bombe-da-mortaio-in-casa%2F&action_name=Un%20arsenale%20da%20guerra%20pronto%20per%20Capodanno%2C%2041enne%20aveva%20le%20%26%238220%3Bbombe%20da%20mortaio%26%238221%3B%20in%20casa&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Un arsenale da guerra pronto per Capodanno, 41enne aveva le “bombe da mortaio” in casa",
+  "link": "https://internapoli.it/un-arsenale-da-guerra-pronto-per-capodanno-41enne-aveva-le-bombe-da-mortaio-in-casa/",
+  "fonte": "Internapoli",
+  "data": "Tue, 29 Dec 2026 07:07:22 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-28-alle-15.14.49-1024x850.png",
+  "titolo": "La vita di un’edicola: «Per 45 anni un presidio di cultura»",
+  "link": "https://www.metropolisweb.it/2026/12/29/la-vita-di-unedicola-per-45-anni-un-presidio-di-cultura/",
+  "fonte": "Metropolis",
+  "data": "Tue, 29 Dec 2026 07:03:51 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/fKQEx1V9Yhi7xUVyvviuAY38yw1uR7SdxPef89Bs.jpg",
+  "titolo": "Il cantiere si allaga: è il Fiume Sebeto",
+  "link": "https://www.ilfattovesuviano.it/2026/12/il-cantiere-si-allaga-e-il-fiume-sebeto",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 07:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/cercavano-la-bomba-100-in-casa-spuntano-bombe-da-mortaio-e-cinque-tipi-di-droga-arrestato-41enne-xonw.jpg",
+  "titolo": "Cercavano la ‘bomba 100’, in casa spuntano ‘bombe da mortaio’ e 5 tipi di droga: arrestato 41enne",
+  "link": "https://www.cronachedellacampania.it/2026/12/cercavano-bomba-100-casa-spuntano-bombe-mortaio-5-tipi-droga/",
+  "fonte": "Cronache della Campania",
+  "data": "Tue, 29 Dec 2026 06:51:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/8497591755552/fuochi-illegali.jpeg",
+  "titolo": "Cercavano la \"bomba 100\", spuntano bombe da mortaio e droga",
+  "link": "https://www.napolitoday.it/cronaca/arresto-sequestro-bombe-droga-brusciano.html",
+  "fonte": "NapoliToday",
+  "data": "Tue, 29 Dec 2026 07:37:40 +0100",
+  "comuni": [
+   "Brusciano"
+  ],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/gqQLxC1hHxDKkSX6YZ0Ode9OnUIg5vZ2lkg4fWU9.jpg",
+  "titolo": "Roxana morta a Nocera: in un video i dubbi sul suicidio",
+  "link": "https://www.ilfattovesuviano.it/2026/12/roxana-morta-a-nocera-in-un-video-i-dubbi-sul-suicidio",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 06:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/rRdxVKkThMjA0kXjGPg0iVrRUPIcfuTw62YpNybf.jpg",
+  "titolo": "Scoperti 800 chili di botti killer in un box auto",
+  "link": "https://www.ilfattovesuviano.it/2026/12/scoperti-800-chili-di-botti-killer-in-un-box-auto",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Tue, 29 Dec 2026 05:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
+  "img": "https://www.loravesuviana.it/wp-content/uploads/2023/11/Giuseppe_Antonio_Starita-300x190.jpg",
+  "titolo": "È morto all’età di 85 anni il maestro pizzaiolo napoletano Antonio Starita, storico titolare dell’omonima pizzeria di Materdei e presidente onorario dell’Unione Pizzerie Centenarie di Napoli",
+  "link": "https://www.loravesuviana.it/news/e-morto-alleta-di-85-anni-il-maestro-pizzaiolo-napoletano-antonio-starita.html/",
+  "fonte": "L'Ora Vesuviana",
+  "data": "Tue, 29 Dec 2026 02:42:21 +0000",
+  "comuni": [],
+  "visto": "2026-12-29T12:52:16+00:00"
+ },
+ {
   "img": "https://www.loravesuviana.it/wp-content/uploads/2026/12/trump_cuba-690x388-1-300x169.jpg",
   "titolo": "In centinaia al presidio di Napoli contro le bombe Usa a Cuba: Sit-in con sindacati e associazioni, slogan contro Trump. Poi un corteo lungo via Toledo",
   "link": "https://www.loravesuviana.it/news/trump-attacca-cuba.html/",
