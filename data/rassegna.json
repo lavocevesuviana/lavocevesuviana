@@ -1,5 +1,63 @@
 [
  {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/Schermata-2026-01-01-alle-14.39.00-1024x621.png",
+  "titolo": "Sant’Antonio Abate, boom di presenze al concertone con Alfa",
+  "link": "https://www.metropolisweb.it/2027/01/01/santantonio-abate-boom-di-presenze-al-concertone-con-alfa/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 13:46:41 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T14:10:06+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2021/08/pistola-fonte-foto-google.jpg",
+  "titolo": "Festeggiamenti con le pistole a salve a Casoria: ragazzini sparano in aria, 35enne denunciato ad Arpino",
+  "link": "https://www.laprovinciaonline.info/festeggiamenti-con-le-pistole-a-salve-a-casoria-ragazzini-sparano-in-aria-35enne-denunciato-ad-arpino/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 13:43:43 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T14:10:06+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/00d5eb8c9d07c66c677597e7da47cfc4.jpg",
+  "titolo": "Il capodanno degli incivili: ragazzini sparano in aria 50 colpi di pistola",
+  "link": "https://www.metropolisweb.it/2027/01/01/il-capodanno-degli-incivili-ragazzini-sparano-in-aria-50-colpi-di-pistola/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 13:24:49 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T14:10:06+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2027/01/Messenger_creation_8BBD97FB-41C1-4D19-8872-E7630B59D19C-scaled.jpeg",
+  "titolo": "Sant’Anastasia, per l’Epifania la Rassegna Poetica Anastasiana celebra il Dono",
+  "link": "https://www.laprovinciaonline.info/santanastasia-per-lepifania-la-rassegna-poetica-anastasiana-celebra-il-dono/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 13:11:56 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T14:10:06+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/IMG-20270101-WA0001-1024x768.jpg",
+  "titolo": "Sede della Società Operaia chiusa: l’English Inn ospita la Canzone de lo Capodanno",
+  "link": "https://www.metropolisweb.it/2027/01/01/sede-della-societa-operaia-chiusa-lenglish-inn-ospita-la-canzone-de-lo-capodanno/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 12:59:32 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T14:10:06+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fschianto-in-provincia-di-napoli-auto-travolge-ragazzi-fermi-fuori-un-bar-cinque-feriti%2F&action_name=Schianto%20in%20provincia%20di%20Napoli%2C%20auto%20travolge%20ragazzi%20fermi%20fuori%20un%20bar%3A%20cinque%20feriti&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Schianto in provincia di Napoli, auto travolge ragazzi fermi fuori un bar: cinque feriti",
+  "link": "https://internapoli.it/schianto-in-provincia-di-napoli-auto-travolge-ragazzi-fermi-fuori-un-bar-cinque-feriti/",
+  "fonte": "Internapoli",
+  "data": "Fri, 01 Jan 2027 12:44:05 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T14:10:06+00:00"
+ },
+ {
   "img": "https://www.laprovinciaonline.info/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-13.24.13-768x1024.jpeg",
   "titolo": "Rientrano dai festeggiamenti e trovano la casa svaligiata: furto a Capodanno a Pomigliano",
   "link": "https://www.laprovinciaonline.info/rientrano-dai-festeggiamenti-e-trovano-la-casa-svaligiata-furto-a-capodanno-a-pomigliano/",
@@ -112,7 +170,7 @@
  },
  {
   "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/copertina-1024x573.png",
-  "titolo": "San Gennaro Vesuviano, auto sulla folla durante gli aperitivi: cinque feriti",
+  "titolo": "San Gennaro Vesuviano, auto sulla folla durante gli aperitivi: tre feriti",
   "link": "https://www.metropolisweb.it/2027/01/01/san-gennaro-vesuviano-auto-sulla-folla-durante-gli-aperitivi-cinque-feriti/",
   "fonte": "Metropolis",
   "data": "Fri, 01 Jan 2027 09:46:05 +0000",
