@@ -1,5 +1,954 @@
 [
  {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-13.24.13-768x1024.jpeg",
+  "titolo": "Rientrano dai festeggiamenti e trovano la casa svaligiata: furto a Capodanno a Pomigliano",
+  "link": "https://www.laprovinciaonline.info/rientrano-dai-festeggiamenti-e-trovano-la-casa-svaligiata-furto-a-capodanno-a-pomigliano/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 12:24:57 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/10/Screenshot-2026-10-29-131041.png",
+  "titolo": "Sedil Dominova, inchiesta chiusa: commissari prefettizi indagati",
+  "link": "https://www.metropolisweb.it/2027/01/01/caso-sedil-dominova-a-sorrento-chiuse-le-indagini-indagati-i-commissari-prefettizi/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 11:36:01 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2024/07/ospedale-maresca.jpg",
+  "titolo": "Torre del Greco, 24enne ferito al labbro dall’esplosione di fuochi d’artificio",
+  "link": "https://www.cronachedellacampania.it/2027/01/torre-greco-24enne-ferito-labbro-dallesplosione-fuochi-dartificio/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 01 Jan 2027 11:20:13 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2027/01/amministrazione_capodanno.jpg",
+  "titolo": "Carbone e il rebus giunta: chi governa davvero ? Partita aperta tra politici e dirigenti",
+  "link": "https://www.vesuvianonews.it/carbone-e-il-rebus-giunta-chi-governa-davvero-partita-aperta-tra-politici-e-dirigenti/",
+  "fonte": "Vesuviano News",
+  "data": "Fri, 01 Jan 2027 11:19:14 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/112-1024x717.jpeg",
+  "titolo": "‘112 Campania’, 2.381 eventi gestiti nella notte di Capodanno (+132,4%)",
+  "link": "https://www.metropolisweb.it/2027/01/01/112-campania-2-381-eventi-gestiti-nella-notte-di-capodanno-1324/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 11:16:27 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/Screenshot-2027-01-01-alle-12.11.12-1024x672.png",
+  "titolo": "Intossicati dai fumi per esplosione di petardi a Napoli, otto i più gravi",
+  "link": "https://www.metropolisweb.it/2027/01/01/intossicati-dai-fumi-per-esplosione-di-petardi-a-napoli-otto-i-piu-gravi/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 11:11:40 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-03-alle-12.31.09-1024x614.png",
+  "titolo": "Aumenta il pedaggio autostradale sulla Salerno-Pompei-Napoli",
+  "link": "https://www.metropolisweb.it/2027/01/01/aumento-il-pedaggio-autostradale-sulla-salerno-pompei-napoli/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 11:10:12 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/04/villa-gabola-.png",
+  "titolo": "Castellammare | Il villaggio della befana a Villa Gabola: il programma",
+  "link": "https://www.metropolisweb.it/2027/01/01/castellammare-il-villaggio-della-befana-a-villa-gabola-il-progrmma/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 10:58:50 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2027/01/7d3b4d92-a8cc-490c-bec8-72d3b5e0844e.jpeg",
+  "titolo": "Sant’Anastasia, accoltellato 22enne di Pollena durante i brindisi ai baretti",
+  "link": "https://www.laprovinciaonline.info/santanastasia-accoltellato-22enne-di-pollena-durante-i-brindisi-ai-baretti/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 10:56:05 +0000",
+  "comuni": [
+   "Pollena Trocchia",
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2024/05/carabiiie.jpeg",
+  "titolo": "Lite con il compagno, 25enne si rifugia in ospedale: lui sfonda il vetro con un pugno",
+  "link": "https://www.metropolisweb.it/2027/01/01/lite-con-il-compagno-25enne-si-rifugia-in-ospedale-lui-sfonda-il-vetro-con-un-pugno/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 10:27:08 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/GI_Eugenio_Bennato-1024x698.jpg",
+  "titolo": "Il 4 Eugenio Bennato in concerto alla Basilica di Sant’Antonino",
+  "link": "https://www.metropolisweb.it/2027/01/01/il-4-eugenio-bennato-in-concerto-alla-basilica-di-santantonino/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:57:55 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/copertina-1024x573.png",
+  "titolo": "San Gennaro Vesuviano, auto sulla folla durante gli aperitivi: cinque feriti",
+  "link": "https://www.metropolisweb.it/2027/01/01/san-gennaro-vesuviano-auto-sulla-folla-durante-gli-aperitivi-cinque-feriti/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:46:05 +0000",
+  "comuni": [
+   "San Gennaro Vesuviano"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/Foto-Box-Befana-Diego-1024x768.jpg",
+  "titolo": "Epifania: dalla tradizione contadina alle calze del terzo millennio di Diego",
+  "link": "https://www.metropolisweb.it/2027/01/01/epifania-dalla-tradizione-contadina-alle-calze-del-terzo-millennio-di-diego/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:43:41 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/carabinieri-sorrento-1024x683.jpg",
+  "titolo": "Sorrento | accoltella due ragazzi al Fauno: arrestato un 25enne",
+  "link": "https://www.metropolisweb.it/2027/01/01/sorrento-accoltella-due-ragazzi-al-fauno-arrestato-un-25enne/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:30:41 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2025/10/ambulanza-carabinieri.jpg",
+  "titolo": "Castello di Cisterna. 51enne investito da auto: é in pericolo di vita",
+  "link": "https://www.laprovinciaonline.info/castello-di-cisterna-51enne-investito-da-auto-e-in-pericolo-di-vita/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 09:24:35 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2027/01/castello-di-cisterna-51enne-investito-da-una-fiat-panda-e-in-pericolo-di-vita-16x9-1.jpg",
+  "titolo": "Castello di Cisterna, 51enne investito da una Fiat Panda: è in pericolo di vita",
+  "link": "https://www.cronachedellacampania.it/2027/01/castello-cisterna-51enne-investito-fiat-panda-pericolo-vita/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 01 Jan 2027 09:22:35 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2024/01/carabinieri.jpeg",
+  "titolo": "Furto in casa e spari, 28enne ferito con un piede di porco",
+  "link": "https://www.metropolisweb.it/2027/01/01/furto-in-casa-28enne-ferito-con-un-piede-di-porco-e-sparano/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:22:22 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/01/concorso-comune-acerra-45-posti-diversi-profili-768x512-1.jpg",
+  "titolo": "Acerra, accende la batteria di fuochi tenendola in mano: 48enne ferito al volto",
+  "link": "https://www.laprovinciaonline.info/acerra-accende-la-batteria-di-fuochi-tenendola-in-mano-48enne-ferito-al-volto/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 09:18:34 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/IMG_20261231_220858960_HDRok-1024x894.jpg",
+  "titolo": "Il cenone solidale dell’English Inn",
+  "link": "https://www.metropolisweb.it/2027/01/01/il-cenone-solidale-dellenglish-inn/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:17:58 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2017/04/cardarelli_napoli.jpg",
+  "titolo": "Botti di Capodanno a Napoli, tre feriti: 16enne con ustioni al Cardarelli",
+  "link": "https://www.laprovinciaonline.info/botti-di-capodanno-a-napoli-tre-feriti-16enne-con-ustioni-al-cardarelli/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 09:09:51 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/carabinieri-generica-ansa-1024x640.jpg",
+  "titolo": "16enne accoltellato e rapinato per un cellulare",
+  "link": "https://www.metropolisweb.it/2027/01/01/16enne-accoltellato-e-rapinato-per-un-cellulare/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 09:06:19 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2027/01/Screenshot_20270101_100210_ChatGPT.jpg",
+  "titolo": "Sant’Anastasia, giovane accoltellato al collo la notte di Capodanno",
+  "link": "https://www.ilmediano.com/santanastasia-giovane-accoltellato-al-collo-la-notte-di-capodanno/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 01 Jan 2027 09:02:46 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/07/ambulanza.jpg",
+  "titolo": "Sant’Anastasia, giovane accoltellato al collo: denunciato un 19enne",
+  "link": "https://www.metropolisweb.it/2027/01/01/santanastasia-giovane-accoltellato-al-collo-denunciato-un-19enne/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 08:57:09 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2020/04/clinica-villa-dei-fiori-acerra.jpg",
+  "titolo": "Capodanno di paura ad Acerra, batteria pirotecnica esplode vicino al viso: uomo finisce in clinica",
+  "link": "https://www.ilmediano.com/capodanno-di-paura-acerra-batteria-pirotecnica-esplode-vicino-al-viso-uomo-finisce-in-clinica/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 01 Jan 2027 08:54:36 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2027/01/IMG_0982.jpeg",
+  "titolo": "Aggressione a Sant’Anastasia: 22enne ferito al collo, denunciato un 19enne",
+  "link": "https://www.laprovinciaonline.info/aggressione-a-santanastasia-22enne-ferito-al-collo-denunciato-un-19enne/",
+  "fonte": "La Provincia Online",
+  "data": "Fri, 01 Jan 2027 08:45:33 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/f1d676f6f4e799b31758aca1c1675cf3-1024x689.jpg",
+  "titolo": "Botti: 56 feriti a Napoli e provincia, bimba colpita da un proiettile",
+  "link": "https://www.metropolisweb.it/2027/01/01/botti-56-feriti-a-napoli-e-provincia-bimba-colpita-da-un-proiettile/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 08:33:21 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2027/01/torre-del-greco-botti-di-capodanno-provocano-incendio-nel-cantiere-del-depuratore-qcif.jpg",
+  "titolo": "Torre del Greco, botti di Capodanno provocano incendio nel cantiere del depuratore",
+  "link": "https://www.cronachedellacampania.it/2027/01/torre-greco-botti-capodanno-provocano-incendio-cantiere/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 01 Jan 2027 08:31:24 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/63718026763315/vigili_del_fuoco_notte07-2.jpg",
+  "titolo": "Incendio causato dai botti: in fiamme il cantiere",
+  "link": "https://www.napolitoday.it/cronaca/incendio-botti-capodanno-torre-del-greco.html",
+  "fonte": "NapoliToday",
+  "data": "Fri, 01 Jan 2027 09:23:30 +0100",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.ansa.it/webimages/img_1280x720/2013/2/26/f377cb0597b7224c7594e2ae5731af92.jpg",
+  "titolo": "Esplosione fuochi pirotecnici provoca incendio sterpaglie a Torre del Greco",
+  "link": "https://www.ansa.it/campania/notizie/2027/01/01/esplosione-fuochi-pirotecnici-provoca-incendio-sterpaglie-a-torre-del-greco_ba4ca89f-705d-4f29-9613-e17fc2441e77.html",
+  "fonte": "ANSA Campania",
+  "data": "Fri, 1 Jan 2027 09:22:24 +0100",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2027/01/PRIMOGENNAIO.png",
+  "titolo": "Il nuovo anno, l’occasione per guardare il mondo con occhi nuovi",
+  "link": "https://www.ilmediano.com/il-nuovo-anno-loccasione-per-guardare-il-mondo-con-occhi-nuovi/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 01 Jan 2027 08:16:33 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T12:39:28+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/39145180223096/carabinieri-in-azione-3.jpeg",
+  "titolo": "Sant'Anastasia, 22enne ferito al collo prima del cenone",
+  "link": "https://www.napolitoday.it/cronaca/ferito-al-collo-sant-anastasia.html",
+  "fonte": "NapoliToday",
+  "data": "Fri, 01 Jan 2027 08:53:57 +0100",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2027/01/santanastasia-22enne-ferito-al-collo-con-unarma-da-taglio-16x9-1.jpg",
+  "titolo": "Sant’Anastasia, 22enne ferito al collo con un’arma da taglio",
+  "link": "https://www.cronachedellacampania.it/2027/01/santanastasia-22enne-ferito-al-collo-con-unarma-da-taglio/",
+  "fonte": "Cronache della Campania",
+  "data": "Fri, 01 Jan 2027 07:39:09 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2027-01-01T12:39:28+00:00"
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-22.58.58.jpeg",
+  "titolo": "San Gennaro Vesuviano, auto sul marciapiede davanti a un bar: sei persone ferite",
+  "link": "https://www.vesuvianonews.it/incidente-san-gennaro-vesuviano-auto-bar-sei-feriti/",
+  "fonte": "Vesuviano News",
+  "data": "Thu, 31 Dec 2026 22:04:12 +0000",
+  "comuni": [
+   "San Gennaro Vesuviano"
+  ],
+  "visto": "2026-12-31T23:46:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.vesuvianonews.it/wp-content/uploads/2026/12/Locandina.jpg",
+  "titolo": "Pollena Trocchia, Capodanno in piazza con Franco Ricciardi: il concerto il 1° gennaio",
+  "link": "https://www.vesuvianonews.it/franco-ricciardi-pollena-trocchia-concerto-capodanno/",
+  "fonte": "Vesuviano News",
+  "data": "Thu, 31 Dec 2026 20:20:15 +0000",
+  "comuni": [
+   "Pollena Trocchia"
+  ],
+  "visto": "2026-12-31T23:46:08+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/lungomare-di-napoli-e-castel-dellovo-la-pizza-incontra-il-piennolo-16x9-1.jpg",
+  "titolo": "Lungomare di Napoli e Castel dell’Ovo: la pizza incontra il Piennolo",
+  "link": "https://www.cronachedellacampania.it/2026/12/lungomare-napoli-castel-dellovo-pizza-incontra-piennolo/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 31 Dec 2026 18:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T23:46:08+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/11/00d5eb8c9d07c66c677597e7da47cfc4.jpg",
+  "titolo": "Follia di fine anno ad Afragola, spari in strada per «festeggiare»",
+  "link": "https://www.metropolisweb.it/2026/12/31/follia-di-fine-anno-ad-afragola-spari-in-strada-per-festeggiare/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 18:00:36 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T04:05:35+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/IMG-20261231-WA0058-1.jpg",
+  "titolo": "Calzaretta premiato al Senato: un’eccellenza italiana della ristorazione all’estero",
+  "link": "https://www.ilmediano.com/calzaretta-premiato-al-senato-uneccellenza-italiana-della-ristorazione-allestero/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 17:48:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/giunta-Ottaviano-1024x682.png",
+  "titolo": "Bufera sulla giunta di Ottaviano, il sindaco revoca l’assessore",
+  "link": "https://www.metropolisweb.it/2026/12/31/bufera-sulla-giunta-di-ottaviano-il-sindaco-revoca-lassessore/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 17:37:19 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2027-01-01T04:05:35+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Neonata-1024x618.png",
+  "titolo": "Neonata morta a Villa Betania, tre indagati per la tragedia di Natale",
+  "link": "https://www.metropolisweb.it/2026/12/31/neonata-morta-a-villa-betania-tre-indagati-per-la-tragedia-di-natale/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 17:30:48 +0000",
+  "comuni": [],
+  "visto": "2027-01-01T04:05:35+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/EDITORIALE2627.jpg",
+  "titolo": "Gentilezza e lentezza, il coraggio di essere comunità",
+  "link": "https://www.ilmediano.com/gentilezza-e-lentezza-il-coraggio-di-essere-comunita/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 17:04:08 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Michele-Musa.jpg",
+  "titolo": "Somma. Il consigliere Musa: “Un anno di impegno condiviso: gli auguri alla città per il 2027”",
+  "link": "https://www.laprovinciaonline.info/somma-il-consigliere-musa-un-anno-di-impegno-condiviso-gli-auguri-alla-citta-per-il-2027/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 16:22:57 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2025/09/Screenshot-2025-09-26-152441.png",
+  "titolo": "Inferno trasporti di Capodanno: treni in ritardo e traghetti bloccati",
+  "link": "https://www.metropolisweb.it/2026/12/31/inferno-trasporti-di-capodanno-treni-in-ritardo-e-traghetti-bloccati/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 15:37:20 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2024/03/comune-ottaviano-1.jpg",
+  "titolo": "Ottaviano, revocato l’incarico all’assessora Romano. Il sindaco Federico: “Querele puntuali per chi ha diffuso falsità”",
+  "link": "https://www.ilmediano.com/ottaviano-revocato-lincarico-allassessora-romano-il-sindaco-federico-querele-puntuali-per-chi-ha-diffuso-falsita/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 14:33:56 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/FB_IMG_1798726972372.jpg",
+  "titolo": "Ottaviano, revocato l’incarico all’assessora Anna Romano. Il sindaco Federico: «Querele puntuali per chi ha diffuso falsità»",
+  "link": "https://www.laprovinciaonline.info/ottaviano-revocato-lincarico-allassessora-anna-romano-il-sindaco-federico-querele-puntuali-per-chi-ha-diffuso-falsita/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 14:27:22 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261230-WA0064.jpg-1068x801.jpeg",
+  "titolo": "Napoli, maxi blitz della Finanza: sequestrate 46 bottiglie di champagne falso e un milione di articoli natalizi non sicuri",
+  "link": "https://www.laprovinciaonline.info/napoli-maxi-blitz-della-finanza-sequestrate-46-bottiglie-di-champagne-falso-e-un-milione-di-articoli-natalizi-non-sicuri/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 13:52:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Giuseppe-Nocerino-1152x1536.jpg",
+  "titolo": "Sale scommesse a Somma Vesuviana, la replica di Nocerino: «I 1.000 metri sono una scelta illiberale e fuori tempo»",
+  "link": "https://www.laprovinciaonline.info/sale-scommesse-a-somma-vesuviana-la-replica-di-nocerino-i-1-000-metri-sono-una-scelta-illiberale-e-fuori-tempo/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 13:20:20 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/somma-ves-scommesse-1024x576.jpg",
+  "titolo": "Somma Vesuviana, stretta sul gioco d’azzardo: le sale scommesse restano a mille metri da scuole e chiese",
+  "link": "https://www.metropolisweb.it/2026/12/31/somma-vesuviana-stretta-sul-gioco-dazzardo-le-sale-scommesse-restano-a-mille-metri-da-scuole-e-chiese/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 13:05:33 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/09/IMG_1030.jpeg",
+  "titolo": "Cardinale Battaglia: “Maledico le armi, basta guerre d’aggressione”",
+  "link": "https://www.metropolisweb.it/2026/12/31/cardinale-battaglia-maledico-le-armi-basta-guerre-daggressione/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 12:57:48 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/02/Screenshot-2026-02-22-190240.png",
+  "titolo": "Antigone, nel 2026 nelle carceri cresciuto il sovraffollamento e i suicidi",
+  "link": "https://www.metropolisweb.it/2026/12/31/antigone-nel-2026-nelle-carceri-cresciuto-il-sovraffollamento-e-i-suicidi/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 12:54:51 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1798720873378-1068x1336.jpg",
+  "titolo": "Ottaviano, caso Romano: l’affondo di Ragosta e Simonetti contro il sindaco Federico",
+  "link": "https://www.laprovinciaonline.info/ottaviano-caso-romano-laffondo-di-ragosta-e-simonetti-contro-il-sindaco-federico/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 12:44:06 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261231-WA0103.jpg",
+  "titolo": "47^ edizione del “Carnevale…se chiammava 2027”. Si parte il 16 gennaio con l’accensione del fucarone",
+  "link": "https://www.laprovinciaonline.info/47-edizione-del-carnevalese-chiammava-2027-si-parte-il-16-gennaio-con-laccensione-del-fucarone/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 12:27:27 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Screenshot_20261231_125506_Facebook-768x1029.jpg",
+  "titolo": "Gioco d’azzardo, a Somma Vesuviana restano i 1.000 metri da scuole e chiese",
+  "link": "https://www.laprovinciaonline.info/gioco-azzardo-somma-vesuviana-restano-1-000-metri/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 12:09:21 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/VIRIBUSPORTICI2-scaled.jpg",
+  "titolo": "Viribus, giustizia è fatta: battuto ancora il Portici",
+  "link": "https://www.ilmediano.com/viribus-giustizia-e-fatta-battuto-ancora-il-portici/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 12:07:37 +0000",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2023/06/loading.jpg",
+  "titolo": "Sant’Anastasia Loading traccia il bilancio del 2026 e rilancia: “Al fianco di Caserta, con lealtà e autonomia di pensiero”",
+  "link": "https://www.ilmediano.com/santanastasia-loading-traccia-il-bilancio-del-2026-e-rilancia-al-fianco-di-caserta-con-lealta-e-autonomia-di-pensiero/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 11:55:54 +0000",
+  "comuni": [
+   "Sant'Anastasia"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/Screenshot_20261231_124651_ChatGPT.jpg",
+  "titolo": "Tragedia nel Vesuviano, operaio muore travolto mentre va a lavoro",
+  "link": "https://www.ilmediano.com/tragedia-nel-vesuviano-operaio-muore-travolto-mentre-va-a-lavoro/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 11:47:43 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2026/12/CENTROSCOMMESSE.jpg",
+  "titolo": "Centro scommesse, a Somma Vesuviana restano i 1.000 metri da scuole e chiese",
+  "link": "https://www.ilmediano.com/gioco-dazzardo-a-somma-vesuviana-restano-i-1-000-metri-da-scuole-e-chiese/",
+  "fonte": "Il Mediano",
+  "data": "Thu, 31 Dec 2026 11:41:06 +0000",
+  "comuni": [
+   "Somma Vesuviana"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/kobra-1024x552.jpeg",
+  "titolo": "Capodanno, la polizia sequestra 70 chili di fuochi d’artificio: trovato anche il Kobra 11",
+  "link": "https://www.metropolisweb.it/2026/12/31/capodanno-la-polizia-sequestra-70-chili-di-fuochi-dartificio-trovato-anche-il-kobra-11/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 11:14:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/nas-1024x576.jpeg",
+  "titolo": "Controlli dei Nas per Capodanno, chiusi 3 ristoranti e un deposito alimenti",
+  "link": "https://www.metropolisweb.it/2026/12/31/controlli-dei-nas-per-capodanno-chiusi-3-ristoranti-e-un-deposito-alimenti/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 11:12:38 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1798714322750-scaled.jpg",
+  "titolo": "Ottaviano, terremoto in giunta: il sindaco Ferdinando Federico revoca l’assessora Anna Romano",
+  "link": "https://www.laprovinciaonline.info/ottaviano-terremoto-in-giunta-il-sindaco-ferdinando-federico-revoca-lassessora-anna-romano/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 11:11:17 +0000",
+  "comuni": [
+   "Ottaviano"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/karol-1024x768.jpeg",
+  "titolo": "Tutto esaurito al Teatro Karol per «‘A figliata» di Viviani: applausi per la compagnia del Circolo Nautico Stabia",
+  "link": "https://www.metropolisweb.it/2026/12/31/tutto-esaurito-al-teatro-karol-per-a-figliata-di-viviani-applausi-per-la-compagnia-del-circolo-nautico-stabia/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 11:00:18 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/cenone-1024x576.jpeg",
+  "titolo": "Capodanno: Campania, gusto e scaramanzia da cenone a serenate",
+  "link": "https://www.metropolisweb.it/2026/12/31/capodanno-campania-gusto-e-scaramanzia-da-cenone-a-serenate/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 10:33:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/H1P8op15mDSV2YVDSwcINzgRTgvN280sBcxLdYs6.jpg",
+  "titolo": "Trecento botti \"100\" pronti a finire sul mercato: scatta il sequestro",
+  "link": "https://www.ilfattovesuviano.it/2026/12/trecento-botti-100-pronti-a-finire-sul-mercato-scatta-il-sequestro",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 10:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-31-alle-11.22.51-1024x685.png",
+  "titolo": "Vento forte, collegamenti marittimi irregolari nel golfo di Napoli",
+  "link": "https://www.metropolisweb.it/2026/12/31/vento-forte-collegamenti-marittimi-irregolari-nel-golfo-di-napoli/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 10:23:45 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/pedaggi-autostradali-2027-richiesta-di-aumento-del-21-sulla-a30-incognita-sulla-napoli-pompei-salerno-gy0x.jpg",
+  "titolo": "Pedaggi autostradali 2027, richiesta di aumento del 2,1% sulla A30: incognita sulla Napoli-Pompei-Salerno",
+  "link": "https://www.cronachedellacampania.it/2026/12/pedaggi-autostradali-2027-richiesta-aumento-21-a30-incognita/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 31 Dec 2026 10:23:14 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/oss-1-1024x576.jpeg",
+  "titolo": "Concorso Oss in Campania, 8mila idonei in attesa delle graduatorie.",
+  "link": "https://www.metropolisweb.it/2026/12/31/concorso-oss-in-campania-8mila-idonei-in-attesa-delle-graduatorie/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 10:11:44 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/a3-1024x684.jpeg",
+  "titolo": "Pedaggi 2027, scattano le richieste di aumento sulla Napoli-Salerno",
+  "link": "https://www.metropolisweb.it/2026/12/31/pedaggi-2027-scattano-le-richieste-di-aumento-sulla-napoli-salerno/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 10:05:37 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/pesce-1024x471.jpeg",
+  "titolo": "Maxisequestro della Guardia Costiera: via dal mercato 14 tonnellate di pesce e sanzioni per oltre 250mila euro",
+  "link": "https://www.metropolisweb.it/2026/12/31/maxisequestro-della-guardia-costiera-via-dal-mercato-14-tonnellate-di-pesce-e-sanzioni-per-oltre-250mila-euro/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 10:04:58 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/UG7FKZebTNN4ap2fabNYK7iuQQwRfGij9g3ZYTdA.jpg",
+  "titolo": "Serata di paura: 35enne gambizzato in strada",
+  "link": "https://www.ilfattovesuviano.it/2026/12/serata-di-paura-35enne-gambizzato-in-strada",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 10:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/topolino-1024x728.jpeg",
+  "titolo": "Morto a Napoli ‘Topolino’, il neomelodico che cantava dal balcone",
+  "link": "https://www.metropolisweb.it/2026/12/31/morto-a-napoli-topolino-il-neomelodico-che-cantava-dal-balcone/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 09:57:32 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/tidois--1024x578.jpeg",
+  "titolo": "Tifoso in coma, ai domiliciari due dei tre ultras arrestati il 18 dicembre",
+  "link": "https://www.metropolisweb.it/2026/12/31/tifoso-in-coma-ai-domiliciari-due-dei-tre-ultras-arrestati-il-18-dicembre/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 09:52:53 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/5452499680220/tribunale-toga-2.jpg",
+  "titolo": "Tifoso ferito durante Portici-Puteolana: scarcerati due indagati",
+  "link": "https://www.napolitoday.it/cronaca/tifosi-scarcerati-portici-puteolana.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 31 Dec 2026 10:39:30 +0100",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-31T18:13:58+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/5cvB0pcB8OrGoQg3kpMcnDRju61Jviumll2KXulN.jpg",
+  "titolo": "Covid, nell'Asl Napoli 3 tornano le mascherine negli ospedali",
+  "link": "https://www.ilfattovesuviano.it/2026/12/covid-nellasl-napoli-3-tornano-le-mascherine-negli-ospedali",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 09:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/IMG_3934-911x1024.jpeg",
+  "titolo": "Tra primato,inseguimento e riscatto: il girone d’andata di Sarnese,Paganese e Nocerina",
+  "link": "https://www.metropolisweb.it/2026/12/31/tra-primatoinseguimento-e-riscatto-il-girone-dandata-di-sarnesepaganese-e-nocerina/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 09:25:08 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/botti-1024x687.jpeg",
+  "titolo": "Maxisequestro di botti: oltre 800 chili di fuochi d’artificio scoperti: tre denunciati",
+  "link": "https://www.metropolisweb.it/2026/12/31/maxisequestro-di-botti-oltre-800-chili-di-fuochi-dartificio-scoperti-tre-denunciati/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 09:25:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Saldi-1024x650.jpeg",
+  "titolo": "Saldi: Confesercenti, giro affari invernali da 6 mld, budget medio 226 euro",
+  "link": "https://www.metropolisweb.it/2026/12/31/saldi-confesercenti-giro-affari-invernali-da-6-mld-budget-medio-226-euro/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 09:03:02 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/GrfZd8qaBTnjdpNVuI6MfDhhLSaenaI7qgMWNuGe.jpg",
+  "titolo": "Spara botti in strada e aggredisce i carabinieri",
+  "link": "https://www.ilfattovesuviano.it/2026/12/spara-botti-in-strada-e-aggredisce-i-carabinieri",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 09:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Finanza-1024x708.jpeg",
+  "titolo": "Napoli: champagne contraffatto, scatta il sequestro di bottiglie da 17mila euro",
+  "link": "https://www.metropolisweb.it/2026/12/31/napoli-champagne-contraffatto-scatta-il-sequestro-di-bottiglie-da-17mila-euro/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 08:43:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fcapodanno-maxi-sequestro-di-botti-nel-napoletano-668-ordigni-tolti-dalla-strada-arrestato-un-72enne%2F&action_name=Capodanno%2C%20maxi%20sequestro%20di%20botti%20nel%20Napoletano%3A%20668%20ordigni%20tolti%20dalla%20strada%2C%20arrestato%20un%2072enne&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Capodanno, maxi sequestro di botti nel Napoletano: 668 ordigni tolti dalla strada, arrestato un 72enne",
+  "link": "https://internapoli.it/capodanno-maxi-sequestro-di-botti-nel-napoletano-668-ordigni-tolti-dalla-strada-arrestato-un-72enne/",
+  "fonte": "Internapoli",
+  "data": "Thu, 31 Dec 2026 08:13:52 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/Rzs3s25Y8eXg9Aro0gIEnob0Zw1qeIY68xIjJML2.jpg",
+  "titolo": "Concorso del Comune di Napoli per 42 assunzioni con una sola prova",
+  "link": "https://www.ilfattovesuviano.it/2026/12/concorso-del-comune-di-napoli-per-42-assunzioni-con-una-sola-prova",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 08:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/01KKXG8XVN8X1V158WNVHSW7VS.jpg",
+  "titolo": "Telefoni in carcere con il drone, arrestati due piloti",
+  "link": "https://www.ilfattovesuviano.it/2026/12/telefoni-in-carcere-con-il-drone-arrestati-due-piloti",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 07:30:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/2852657f-58b2-4137-a2ca-afc68c48b2a4-1152x1536.jpeg",
+  "titolo": "S.Anastasia. Al Santuario Madonna dell’Arco il concerto del Coro Monti Pallidi di Laives",
+  "link": "https://www.laprovinciaonline.info/s-anastasia-al-santuario-madonna-dellarco-il-concerto-del-coro-monti-pallidi-di-laives/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 07:23:52 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fscontri-dopo-puteolana-portici-scarcerato-il-giovane-che-ha-colpito-mario-spedaliere%2F&action_name=Scontri%20dopo%20Puteolana-Portici%2C%20scarcerato%20il%20giovane%20che%20ha%20colpito%20Mario%20Spedaliere&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Scontri dopo Puteolana-Portici, scarcerato il giovane che ha colpito Mario Spedaliere",
+  "link": "https://internapoli.it/scontri-dopo-puteolana-portici-scarcerato-il-giovane-che-ha-colpito-mario-spedaliere/",
+  "fonte": "Internapoli",
+  "data": "Thu, 31 Dec 2026 07:17:57 +0000",
+  "comuni": [
+   "Portici"
+  ],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/Schermata-2026-12-30-alle-14.44.18-1024x766.png",
+  "titolo": "Abusivismo edilizio a Torre del Greco, il Comune sconfitto al Tar: cancellata maxi-multa",
+  "link": "https://www.metropolisweb.it/2026/12/31/abusivismo-edilizio-a-torre-del-greco-il-comune-sconfitto-al-tar-cancellata-maxi-multa/?ta_paidstory",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 07:10:16 +0000",
+  "comuni": [
+   "Torre del Greco"
+  ],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/u1Vt4QL5MwBDsHP7oVwcVbQxw8GVEnE5oKGLQryo.jpg",
+  "titolo": "Sigilli al famoso pub, vigili in azione",
+  "link": "https://www.ilfattovesuviano.it/2026/12/sigilli-al-famoso-pub-vigili-in-azione",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 07:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/16396546128132/botti-3.jpeg",
+  "titolo": "I pericolosi ordigni con la plastica dipinta d'azzurro: scoperti 300 esemplari",
+  "link": "https://www.napolitoday.it/cronaca/botti-plastica-azzurra-castellammare.html",
+  "fonte": "NapoliToday",
+  "data": "Thu, 31 Dec 2026 07:58:45 +0100",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/07ebeacb-b316-4d25-8445-9676c8c112fd.jpeg",
+  "titolo": "300 “bombe 100”: sequestrati 668 botti illegali, nei guai anche un 16enne a Vico Equense",
+  "link": "https://www.laprovinciaonline.info/300-bombe-100-sequestrati-668-botti-illegali-nei-guai-anche-un-16enne-a-vico-equense/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 06:55:09 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2026/12/b70c7c07-dbbf-4e1d-8fc7-0c466c762cba-1024x576.jpeg",
+  "titolo": "Castellammare | Maxi sequestro di botti: 2 arresti",
+  "link": "https://www.metropolisweb.it/2026/12/31/castellammare-maxi-sequestro-di-botti-2-arresti/",
+  "fonte": "Metropolis",
+  "data": "Thu, 31 Dec 2026 06:03:57 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/tUnoAcgCBZAgzMHAkO3bk6slmZXK9ouA52bHYjIR.jpg",
+  "titolo": "La mamma di Roxana: \"Voglio sapere come è morta\"",
+  "link": "https://www.ilfattovesuviano.it/2026/12/la-mamma-di-roxana-voglio-sapere-come-e-morta",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 06:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.cronachedellacampania.it/wp-content/uploads/2026/12/castellammare-aveva-300-bombe-100-nel-garage-ai-domiciliari-72enne-6aac.jpg",
+  "titolo": "Castellammare, aveva 300 ‘bombe 100’ nel garage: ai domiciliari 72enne",
+  "link": "https://www.cronachedellacampania.it/2026/12/castellammare-aveva-300-bombe-100-garage-domiciliari-72enne/",
+  "fonte": "Cronache della Campania",
+  "data": "Thu, 31 Dec 2026 05:49:16 +0000",
+  "comuni": [
+   "Castellammare di Stabia"
+  ],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://cdn13.webmaster360.it/2026/12/covers/iChIxpDnWgVRY8hSnFSXwAvCN6rDPflZFtkbbhq9.jpg",
+  "titolo": "Diventa mamma a 48 anni con concepimento spontaneo",
+  "link": "https://www.ilfattovesuviano.it/2026/12/diventa-mamma-a-48-anni-con-concepimento-spontaneo",
+  "fonte": "Il Fatto Vesuviano",
+  "data": "Thu, 31 Dec 2026 05:00:00 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T10:38:45+00:00"
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261230-WA0140-864x1536.jpg",
+  "titolo": "Saviano punta al record mondiale con il migliaccio più lungo: 200 metri di dolce e solidarietà",
+  "link": "https://www.laprovinciaonline.info/saviano-punta-al-record-mondiale-con-il-migliaccio-piu-lungo-200-metri-di-dolce-e-solidarieta/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 01:05:10 +0000",
+  "comuni": [
+   "Saviano"
+  ],
+  "visto": "2026-12-31T03:06:24+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20261230-WA0359-1536x1152.jpg",
+  "titolo": "San Vitaliano saluta il 2026 con musica e cabaret: successo per il brindisi augurale tra tradizione e spettacolo",
+  "link": "https://www.laprovinciaonline.info/san-vitaliano-saluta-il-2026-con-musica-e-cabaret-successo-per-il-brindisi-augurale-tra-tradizione-e-spettacolo/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 01:01:10 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T03:06:24+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/Pasquale-Mosca.jpg",
+  "titolo": "​La Fanfara dei Carabinieri e il Maestro Pasquale Mosca incantano il Teatro San Carlo: virtuosismo e cuore per il Concerto di fine anno",
+  "link": "https://www.laprovinciaonline.info/la-fanfara-dei-carabinieri-e-il-maestro-pasquale-mosca-incantano-il-teatro-san-carlo-virtuosismo-e-cuore-per-il-concerto-di-fine-anno/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 00:53:27 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T03:06:24+00:00",
+  "img_provata": true
+ },
+ {
+  "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/1798676465750-1227x1536.jpg",
+  "titolo": "Dall’Albania con il cuore azzurro: la storia di Bledar e del suo tatuaggio dedicato a Napoli",
+  "link": "https://www.laprovinciaonline.info/dallalbania-con-il-cuore-azzurro-la-storia-di-bledar-e-del-suo-tatuaggio-dedicato-a-napoli/",
+  "fonte": "La Provincia Online",
+  "data": "Thu, 31 Dec 2026 00:23:34 +0000",
+  "comuni": [],
+  "visto": "2026-12-31T03:06:24+00:00",
+  "img_provata": true
+ },
+ {
   "img": "https://www.laprovinciaonline.info/wp-content/uploads/2026/12/IMG-20251022-WA0007.jpg",
   "titolo": "Sant’Anastasia Loading: «Dopo la vittoria di maggio, il 2027 sia l’anno della partecipazione attiva»",
   "link": "https://www.laprovinciaonline.info/santanastasia-loading-dopo-la-vittoria-di-maggio-il-2027-sia-lanno-della-partecipazione-attiva/",
