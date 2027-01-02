@@ -1,5 +1,24 @@
 [
  {
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/carabinieri-sorrento-1024x683.jpg",
+  "titolo": "Sorrento, accoltellati al Fauno: 2 indagati | I nomi",
+  "link": "https://www.metropolisweb.it/2027/01/01/sorrento-giovani-accoltellati-al-fauno-2-indagati/",
+  "fonte": "Metropolis",
+  "data": "Fri, 01 Jan 2027 22:45:19 +0000",
+  "comuni": [],
+  "visto": "2027-01-02T01:42:22+00:00"
+ },
+ {
+  "img": "https://www.ilmediano.com/wp-content/uploads/2027/01/Screenshot_20270101_213640_Gallery.jpg",
+  "titolo": "Il Cenone dello chef campano premiato al Senato",
+  "link": "https://www.ilmediano.com/il-cenone-dello-chef-campano-premiato-al-senato/",
+  "fonte": "Il Mediano",
+  "data": "Fri, 01 Jan 2027 20:53:02 +0000",
+  "comuni": [],
+  "visto": "2027-01-02T01:42:22+00:00",
+  "img_provata": true
+ },
+ {
   "img": "https://www.ilmediano.com/wp-content/uploads/2027/01/Screenshot_20270101_212621_Gallery-1.jpg",
   "titolo": "Capodanno tragico, muore a 28 anni per petardo esploso dopo pranzo",
   "link": "https://www.ilmediano.com/capodanno-tragico-muore-a-28-anni-per-petardo-esploso-dopo-pranzo/",
@@ -66,7 +85,7 @@
   "img_provata": true
  },
  {
-  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/61004571284518/cadavere-4.jpg",
+  "img": "https://citynews-napolitoday.stgy.ovh/~media/original-hi/14034722349186/lngobardo.jpg",
   "titolo": "Tragedia di Capodanno: 29enne muore per l'esplosione di un petardo tra le mani",
   "link": "https://www.napolitoday.it/cronaca/morti-capodanno-napoli-pompei-fuochi-artificio.html",
   "fonte": "NapoliToday",
@@ -75,6 +94,17 @@
    "Pompei"
   ],
   "visto": "2027-01-01T20:31:19+00:00"
+ },
+ {
+  "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fpompei-il-2027-inizia-con-una-tragedia-muore-un-ragazzo-di-28-anni-per-lesplosione-di-un-capodanno-di-sangue-a-pompei-muore-a-28-anni-giuseppe-longobardi-per-lesplosione-di-un-petardo%2F&action_name=Capodanno%20di%20sangue%20a%20Pompei%3A%20muore%20a%2028%20anni%20Giuseppe%20Longobardi%20per%20l%E2%80%99esplosione%20di%20un%20petardo&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
+  "titolo": "Capodanno di sangue a Pompei: muore a 28 anni Giuseppe Longobardi per l’esplosione di un petardo",
+  "link": "https://internapoli.it/pompei-il-2027-inizia-con-una-tragedia-muore-un-ragazzo-di-28-anni-per-lesplosione-di-un-capodanno-di-sangue-a-pompei-muore-a-28-anni-giuseppe-longobardi-per-lesplosione-di-un-petardo/",
+  "fonte": "Internapoli",
+  "data": "Fri, 01 Jan 2027 18:48:31 +0000",
+  "comuni": [
+   "Pompei"
+  ],
+  "visto": "2027-01-02T01:42:22+00:00"
  },
  {
   "img": "https://internapoli.it/mato.clanto.cloud/piwik.php?idsite=6&rec=1&url=https%3A%2F%2Finternapoli.it%2Fpompei-il-2027-inizia-con-una-tragedia-muore-un-ragazzo-di-28-anni-per-lesplosione-di-un-ordigno%2F&action_name=Pompei%2C%20il%202027%20inizia%20con%20una%20tragedia%3A%20muore%20un%20ragazzo%20di%2028%20anni%20per%20l%E2%80%99esplosione%20di%20un%20ordigno&urlref=https%3A%2F%2Finternapoli.it%2Ffeed%2F",
@@ -98,7 +128,7 @@
   "img_provata": true
  },
  {
-  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/Schermata-2026-01-01-alle-20.29.42-1024x930.png",
+  "img": "https://www.metropolisweb.it/metropolisweb/news/wp-content/uploads/sites/2/2027/01/Schermata-2026-01-01-alle-22.11.30-1-1024x684.png",
   "titolo": "Pompei | Botti, morto un ragazzo di 28 anni",
   "link": "https://www.metropolisweb.it/2027/01/01/pompei-botti-morto-un-ragazzo-di-30-anni/",
   "fonte": "Metropolis",
